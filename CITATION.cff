@@ -7,9 +7,13 @@ type: software
 authors:
   - family-names: Nabi
     given-names: Deedar
+    orcid: "https://orcid.org/0000-0002-4651-6235"
 version: 1.0.0
 date-released: 2026-08-07
 license: MIT
+doi: "10.5281/zenodo.21843527"
+repository-code: "https://github.com/deedarnabi/chempartition-atlas"
+url: "https://chempartition-atlas.streamlit.app/"
 abstract: >-
   An interactive research application for estimating and exploring selected
   partitioning, biological, dermal, sensory, neuroactivity, and passive-
