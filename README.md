@@ -1,6 +1,8 @@
 # ChemPartition Atlas
 **Live application:** [Open ChemPartition Atlas](https://chempartition-atlas.streamlit.app/)
 
+[![DOI](https://zenodo.org/badge/1326969283.svg)](https://doi.org/10.5281/zenodo.21843526)
+
 ChemPartition Atlas is a Streamlit research application for
 estimating selected properties of neutral organic chemicals from either:
 
