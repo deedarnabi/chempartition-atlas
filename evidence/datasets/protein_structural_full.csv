@@ -1,0 +1,52 @@
+source_row,compound,casrn,smiles,observed_log_kpw,log_kow,log_kaw,role
+1,n-Nonane,111-84-2,CCCCCCCCC,3.77,5.65,2.142965517971385,full_calibration
+2,Cyclooctane,292-64-8,C1CCCCCCC1,2.88,4.45,1.18,full_calibration
+3,Cycloheptane,291-64-5,C1CCCCCC1,2.245,4.0,0.5799695494830651,full_calibration
+4,Non-1-ene,124-11-8,CCCCCCCC=C,3.53,5.15,1.5140333802431214,full_calibration
+5,Hept-1-yne,628-71-7,CCCCCC#C,1.685,3.44,0.4609060147260294,full_calibration
+6,1-Chlorooctane,111-85-3,CCCCCCCCCl,2.905,3.64,0.1912701975459401,full_calibration
+7,Di-n-butyl ether,142-96-1,CCCCOCCCC,1.62,3.21,-0.6103621486872264,full_calibration
+8,Octan-2-one,111-13-7,CCCCCCC(=O)C,1.46,2.37,-2.11435554980719,full_calibration
+9,Nonan-2-one,821-55-6,CCCCCCCC(=O)C,1.67,3.14,-1.8238473348187807,full_calibration
+10,Decan-2-one,693-54-9,CCCCCCCCC(=O)C,2.035,3.73,-1.91,full_calibration
+11,1-Nitrohexane,646-14-0,CCCCCCN(=O)=O,1.34,2.7,-2.03,full_calibration
+12,Tri-n-butyl phosphate,126-73-8,CCCCOP(=O)(OCCCC)OCCCC,1.76,4.0,-4.2392942864154906,full_calibration
+13,Hexan-1-ol,111-27-3,CCCCCCO,0.55,2.03,-3.155517288678716,full_calibration
+14,Octan-1-ol,111-87-5,CCCCCCCCO,1.485,3.0,-2.9993473147063376,full_calibration
+15,Nonan-1-ol,143-08-8,CCCCCCCCCO,1.98,3.77,-2.899962682570426,full_calibration
+16,4-Ethyl-3-hexanol,19780-44-0,CCC(C(CC)O)CC,0.75,2.78,-2.85,full_calibration
+17,n-Propylbenzene,103-65-1,CCCc1ccccc1,1.965,3.69,-0.3673241000009319,full_calibration
+18,n-Pentylbenzene,538-68-1,CCCCCc1ccccc1,2.74,4.9,0.0163203175490679,full_calibration
+19,n-Hexylbenzene,1077-16-3,CCCCCCc1ccccc1,3.215,5.52,0.067852634058173,full_calibration
+20,"1,2,4-Trimethylbenzene",95-63-6,Cc1ccc(c(c1)C)C,1.885,3.63,-0.5989326869064446,full_calibration
+21,"1,2-Dichlorobenzene",95-50-1,Clc1ccccc1Cl,2.03,3.43,-1.1052121703673203,full_calibration
+22,"1,2,3,4-Tetrachlorobenzene",634-66-2,Clc1c(Cl)ccc(c1Cl)Cl,2.83,4.6,-1.5076998067900786,full_calibration
+23,"1,2,4,5-Tetrachlorobenzene",95-94-3,Clc1cc(Cl)c(cc1Cl)Cl,2.97,4.64,-1.38851339907087,full_calibration
+24,Pentachlorobenzene,608-93-5,Clc1cc(Cl)c(c(c1Cl)Cl)Cl,3.38,5.17,-1.5415580740510462,full_calibration
+25,"1,4-Dibromobenzene",106-37-6,Brc1ccc(cc1)Br,2.23,3.79,-1.4376619401823236,full_calibration
+26,Dibenzothiophene,132-65-0,c1ccc2c(c1)sc1c2cccc1,3.43,4.38,-2.859596698793215,full_calibration
+27,Phenanthrene,85-01-8,c1ccc2c(c1)c1ccccc1cc2,3.1950000000000003,4.46,-2.762173031695828,full_calibration
+28,Pyrene,129-00-0,c1cc2ccc3c4c2c(c1)ccc4ccc3,3.715,4.88,-3.312966437678339,full_calibration
+29,Chrysene,218-01-9,c1ccc2c(c1)c1ccc3c(c1cc2)cccc3,4.470000000000001,5.81,-3.670011710203596,full_calibration
+30,Benzo[a]pyrene,50-32-8,c1ccc2c(c1)c1ccc3c4c1c(c2)ccc4ccc3,4.925,6.13,-4.72859719900102,full_calibration
+31,4-Nitroanisole,100-17-4,COc1ccc(cc1)N(=O)=O,1.38,2.03,-4.21,full_calibration
+32,Valerophenone,1009-14-9,CCCCC(=O)c1ccccc1,1.745,3.29,-2.98,full_calibration
+33,Benzophenone,119-61-9,O=C(c1ccccc1)c1ccccc1,2.0,3.18,-4.46,full_calibration
+34,Ethyl benzoate,93-89-0,CCOC(=O)c1ccccc1,1.27,2.64,-2.523409424429742,full_calibration
+35,di-n-propyl phthalate,131-16-8,CCCOC(=O)c1ccccc1C(=O)OCCC,1.92,3.27,-4.78320835292976,full_calibration
+36,2-Nitrotoluene,88-72-2,O=N(=O)c1ccccc1C,1.295,2.3,-3.2916033860628136,full_calibration
+37,"2,4-Dinitrotoluene",121-14-2,O=N(=O)c1ccc(c(c1)N(=O)=O)C,1.245,1.98,-5.656119639247901,full_calibration
+38,1-Nitronaphthalene,86-57-7,O=N(=O)c1cccc2c1cccc2,2.16,3.19,-4.14300073125672,full_calibration
+39,4-n-Propylphenol,645-56-7,CCCc1ccc(cc1)O,1.66,3.2,-4.3316085477343975,full_calibration
+40,4-Fluorophenol,371-41-5,Oc1ccc(cc1)F,1.14,1.77,-4.540324282079471,full_calibration
+41,3-Chlorophenol,108-43-0,Oc1cccc(c1)Cl,1.56,2.5,-4.850694303997596,full_calibration
+42,4-Chlorophenol,106-48-9,Oc1ccc(cc1)Cl,1.5,2.39,-4.591245858240153,full_calibration
+43,4-Bromophenol,106-41-2,Oc1ccc(cc1)Br,1.66,2.59,-5.2095364517777005,full_calibration
+44,4-Iodophenol,540-38-5,Oc1ccc(cc1)I,1.885,2.91,-5.41,full_calibration
+45,2-Phenylphenol,90-43-7,Oc1ccccc1c1ccccc1,2.0,3.09,-4.367324100000932,full_calibration
+46,4-Chloroaniline,106-47-8,Nc1ccc(cc1)Cl,1.19,1.83,-4.324055409843951,full_calibration
+47,4-Iodoaniline,540-37-4,Nc1ccc(cc1)I,1.66,2.34,-5.14,full_calibration
+48,4-Nitroaniline,100-01-6,Nc1ccc(cc1)N(=O)=O,0.84,1.39,-7.288142853953307,full_calibration
+49,"N,N-Diethylaniline",91-66-7,CCN(c1ccccc1)CC,1.56,3.31,-2.105212170367321,full_calibration
+50,Indole,120-72-9,c1ccc2c(c1)[nH]cc2,1.685,2.14,-4.665879476537058,full_calibration
+51,Diazepam,439-14-5,Clc1ccc2c(c1)C(=NCC(=O)N2C)c1ccccc1,2.055,2.82,-8.59,full_calibration

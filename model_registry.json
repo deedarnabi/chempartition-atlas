@@ -1,0 +1,857 @@
+{
+  "release": "1.0.0",
+  "scope": "Neutral organic chemicals; model-specific applicability limits apply.",
+  "references": [
+    {
+      "id": "naseem_2021_skin",
+      "short": "Naseem et al. (2021)",
+      "citation": "Naseem, S.; Zushi, Y.; Nabi, D. Development and Evaluation of Two-Parameter Linear Free Energy Models for the Prediction of Human Skin Permeability Coefficient of Neutral Organic Chemicals. Journal of Cheminformatics 2021, 13, Article 25. https://doi.org/10.1186/s13321-021-00503-5",
+      "doi": "https://doi.org/10.1186/s13321-021-00503-5"
+    },
+    {
+      "id": "khawar_2022_lipid",
+      "short": "Khawar et al. (2022)",
+      "citation": "Khawar, M. I.; Mahmood, A.; Nabi, D. Exploring the Role of Octanol-Water Partition Coefficient and Henry's Law Constant in Predicting the Lipid-Water Partition Coefficients of Organic Chemicals. Scientific Reports 2022, 12, Article 14936. https://doi.org/10.1038/s41598-022-19452-6",
+      "doi": "https://doi.org/10.1038/s41598-022-19452-6"
+    },
+    {
+      "id": "khawar_2024_protein",
+      "short": "Khawar et al. (2024)",
+      "citation": "Khawar, M. I.; Arshad, M.; Achterberg, E. P.; Nabi, D. Streamlining Linear Free Energy Relationships of Proteins through Dimensionality Analysis and Linear Modeling. Journal of Chemical Information and Modeling 2024, 64 (24), 9327-9340. https://doi.org/10.1021/acs.jcim.4c01289",
+      "doi": "https://doi.org/10.1021/acs.jcim.4c01289"
+    },
+    {
+      "id": "endo_2013_tissue",
+      "short": "Endo et al. (2013)",
+      "citation": "Endo, S.; Brown, T. N.; Goss, K.-U. General Model for Estimating Partition Coefficients to Organisms and Their Tissues Using the Biological Compositions and Polyparameter Linear Free Energy Relationships. Environmental Science & Technology 2013, 47 (12), 6630-6639. https://doi.org/10.1021/es401772m",
+      "doi": "https://doi.org/10.1021/es401772m"
+    },    {
+      "id": "aakash_2023_blood",
+      "short": "Aakash et al. (2023)",
+      "citation": "Aakash, A.; Kulsoom, R.; Khan, S.; Siddiqui, M. S.; Nabi, D. Novel Models for Accurate Estimation of Air-Blood Partitioning: Applications to Individual Compounds and Complex Mixtures of Neutral Organic Compounds. Journal of Chemical Information and Modeling 2023, 63 (22), 7056-7066. https://doi.org/10.1021/acs.jcim.3c01288",
+      "doi": "https://doi.org/10.1021/acs.jcim.3c01288"
+    },
+    {
+      "id": "aakash_nabi_2023_sensory",
+      "short": "Aakash and Nabi (2023)",
+      "citation": "Aakash, A.; Nabi, D. Reliable Prediction of Sensory Irritation Threshold Values of Organic Compounds Using New Models Based on Linear Free Energy Relationships and GCxGC Retention Parameters. Chemosphere 2023, 313, Article 137339. https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "doi": "https://doi.org/10.1016/j.chemosphere.2022.137339"
+    },
+    {
+      "id": "khawar_nabi_2021_pe",
+      "short": "Khawar and Nabi (2021)",
+      "citation": "Khawar, M. I.; Nabi, D. Relook on the Linear Free Energy Relationships Describing the Partitioning Behavior of Diverse Chemicals for Polyethylene-Water Passive Samplers. ACS Omega 2021, 6, 5221-5232. https://doi.org/10.1021/acsomega.0c05179",
+      "doi": "https://doi.org/10.1021/acsomega.0c05179"
+    }
+  ],
+  "models": [
+    {
+      "id": "tp_skin",
+      "name": "Human skin permeability",
+      "category": "Dermal exposure",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(Kp)",
+      "result_column": "log_Kp_skin",
+      "output_type": "log_partition",
+      "units": "Kp in cm h-1",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -5.41,
+      "coefficients": {
+        "log_kow": 0.46,
+        "log_kaw": 0.14
+      },
+      "n": 175,
+      "r2": 0.82,
+      "rmse": 0.47,
+      "source_id": "naseem_2021_skin",
+      "model_location": "Equation 5",
+      "applicability": "Neutral organic chemicals; use within the source calibration domain."
+    },
+    {
+      "id": "tp_storage_lipid",
+      "name": "Storage lipid-water partitioning",
+      "category": "Biological partitioning",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(Klw)",
+      "result_column": "log_Klw_storage_lipid",
+      "output_type": "log_partition",
+      "units": "dimensionless partition coefficient",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -0.236,
+      "coefficients": {
+        "log_kow": 1.102,
+        "log_kaw": 0.069
+      },
+      "n": 305,
+      "r2": 0.971,
+      "rmse": 0.375,
+      "source_id": "khawar_2022_lipid",
+      "model_location": "Main two-parameter model",
+      "applicability": "Neutral organic chemicals represented in the source dataset."
+    },
+    {
+      "id": "tp_phospholipid",
+      "name": "Phospholipid-water partitioning",
+      "category": "Biological partitioning",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(Kpw)",
+      "result_column": "log_Kpw_phospholipid",
+      "output_type": "log_partition",
+      "units": "dimensionless partition coefficient",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -0.247,
+      "coefficients": {
+        "log_kow": 1.07,
+        "log_kaw": -0.056
+      },
+      "n": 131,
+      "r2": 0.953,
+      "rmse": 0.414,
+      "source_id": "khawar_2022_lipid",
+      "model_location": "Main two-parameter model",
+      "applicability": "Neutral organic chemicals represented in the source dataset."
+    },
+    {
+      "id": "tp_structural_protein",
+      "name": "Combined structural protein-water partitioning",
+      "category": "Biological partitioning",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(Kpw)",
+      "result_column": "log_Kpw_structural_protein",
+      "output_type": "log_partition",
+      "units": "dimensionless partition coefficient",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -1.08,
+      "coefficients": {
+        "log_kow": 0.851,
+        "log_kaw": -0.092
+      },
+      "n": 51,
+      "r2": 0.878,
+      "rmse": 0.334,
+      "source_id": "khawar_2024_protein",
+      "model_location": "Table 1, combined structural proteins",
+      "applicability": "Neutral chemicals within the combined chicken/fish structural-protein calibration domain."
+    },
+    {
+      "id": "tp_bsa",
+      "name": "Bovine serum albumin-water partitioning",
+      "category": "Biological partitioning",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(KBSA)",
+      "result_column": "log_KBSA",
+      "output_type": "log_partition",
+      "units": "dimensionless partition coefficient",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": 0.0,
+      "coefficients": {
+        "log_kow": 0.788,
+        "log_kaw": -0.053
+      },
+      "n": 83,
+      "r2": 0.76,
+      "rmse": 0.422,
+      "source_id": "khawar_2024_protein",
+      "model_location": "Table 1, bovine serum albumin",
+      "applicability": "Neutral chemicals within the source BSA calibration domain."
+    },
+    {
+      "id": "tp_air_blood",
+      "name": "Air-blood partitioning",
+      "category": "Biological partitioning",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(Kab)",
+      "result_column": "log_Kab",
+      "output_type": "log_partition",
+      "units": "blood concentration divided by air concentration",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -0.494,
+      "coefficients": {
+        "log_kow": 0.478,
+        "log_kaw": -0.894
+      },
+      "species_offsets": {
+        "human": 0.0,
+        "rat": 0.161,
+        "pig": -0.333,
+        "mouse": 0.291
+      },
+      "default_species": "human",
+      "n": 344,
+      "r2": 0.933,
+      "rmse": 0.338,
+      "source_id": "aakash_2023_blood",
+      "model_location": "Supporting Information, Section S3, mixed-input model",
+      "applicability": "Neutral organic chemicals; species offsets are available only for species represented in the published calibration."
+    },
+    {
+      "id": "ab_pe_esabv",
+      "name": "Polyethylene-water partitioning (ESABV)",
+      "category": "Passive sampling",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(KPE-water)",
+      "result_column": "log_Kpew_ESABV",
+      "output_type": "log_partition",
+      "units": "dimensionless partition coefficient",
+      "required_inputs": [
+        "E",
+        "S",
+        "A",
+        "B",
+        "V"
+      ],
+      "intercept": 0.0,
+      "coefficients": {
+        "E": 1.002,
+        "S": -1.296,
+        "A": -1.82,
+        "B": -4.037,
+        "V": 3.399
+      },
+      "n": 214,
+      "r2": 0.9966,
+      "rmse": 0.333,
+      "source_id": "khawar_nabi_2021_pe",
+      "model_location": "Equation 8",
+      "applicability": "Neutral chemicals within the source PE-water calibration domain; experimental descriptors are preferred."
+    },
+    {
+      "id": "ab_pe_sabvl",
+      "name": "Polyethylene-water partitioning (SABVL)",
+      "category": "Passive sampling",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(KPE-water)",
+      "result_column": "log_Kpew_SABVL",
+      "output_type": "log_partition",
+      "units": "dimensionless partition coefficient",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "V",
+        "L"
+      ],
+      "intercept": 0.0,
+      "coefficients": {
+        "S": -0.943,
+        "A": -2.945,
+        "B": -4.06,
+        "V": 2.035,
+        "L": 0.459
+      },
+      "n": 214,
+      "r2": 0.9962,
+      "rmse": 0.35,
+      "source_id": "khawar_nabi_2021_pe",
+      "model_location": "Equation 10",
+      "applicability": "Neutral chemicals within the source PE-water calibration domain; experimental descriptors are preferred."
+    },
+    {
+      "id": "ab_air_blood_esabl",
+      "name": "Air-blood partitioning (ESABL)",
+      "category": "Biological partitioning",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(Kab)",
+      "result_column": "log_Kab_ESABL",
+      "output_type": "log_partition",
+      "units": "blood concentration divided by air concentration",
+      "required_inputs": [
+        "E",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -1.19,
+      "coefficients": {
+        "E": 0.469,
+        "S": 1.086,
+        "A": 3.668,
+        "B": 2.811,
+        "L": 0.373
+      },
+      "species_offsets": {
+        "human": 0.0,
+        "rat": 0.172,
+        "pig": -0.312,
+        "mouse": 0.314,
+        "horse": -0.459
+      },
+      "default_species": "human",
+      "n": 358,
+      "r2": 0.952,
+      "rmse": 0.287,
+      "source_id": "aakash_2023_blood",
+      "model_location": "Supporting Information, Equation 2",
+      "applicability": "Neutral organic chemicals; respect UFZ descriptor provenance and applicability-domain flags."
+    },
+    {
+      "id": "ab_air_blood_sabvl",
+      "name": "Air-blood partitioning (SABVL)",
+      "category": "Biological partitioning",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(Kab)",
+      "result_column": "log_Kab_SABVL",
+      "output_type": "log_partition",
+      "units": "blood concentration divided by air concentration",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "V",
+        "L"
+      ],
+      "intercept": -0.713,
+      "coefficients": {
+        "S": 0.76,
+        "A": 3.385,
+        "B": 2.86,
+        "V": -1.433,
+        "L": 0.731
+      },
+      "species_offsets": {
+        "human": 0.0,
+        "rat": 0.155,
+        "pig": -0.22,
+        "mouse": 0.26,
+        "horse": -0.337
+      },
+      "default_species": "human",
+      "n": 358,
+      "r2": 0.957,
+      "rmse": 0.273,
+      "source_id": "aakash_2023_blood",
+      "model_location": "Supporting Information, Equation 4",
+      "applicability": "Neutral organic chemicals; respect UFZ descriptor provenance and applicability-domain flags."
+    },
+    {
+      "id": "tp_sensory_eit",
+      "name": "Eye irritation threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/EIT)",
+      "result_column": "log_inverse_EIT",
+      "native_result_column": "EIT_ppm",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -6.9,
+      "coefficients": {
+        "log_kow": 0.928,
+        "log_kaw": -0.776
+      },
+      "n": 23,
+      "r2": 0.864,
+      "rmse": 0.423,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Supporting Information, sheet S7, individual partition model",
+      "applicability": "Neutral organic chemicals within the endpoint-specific calibration domain."
+    },
+    {
+      "id": "tp_sensory_draize",
+      "name": "Draize eye irritation ratio",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(D/P0)",
+      "result_column": "log_Draize_ratio",
+      "native_result_column": "Draize_inverse_response_ppm",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -7.036,
+      "coefficients": {
+        "log_kow": 0.942,
+        "log_kaw": -1.123
+      },
+      "n": 72,
+      "r2": 0.947,
+      "rmse": 0.448,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 2",
+      "applicability": "Interpret the response definition exactly as documented in the source."
+    },
+    {
+      "id": "tp_sensory_npt",
+      "name": "Nasal pungency threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/NPT)",
+      "result_column": "log_inverse_NPT",
+      "native_result_column": "NPT_ppm",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -7.202,
+      "coefficients": {
+        "log_kow": 0.933,
+        "log_kaw": -0.919
+      },
+      "n": 48,
+      "r2": 0.852,
+      "rmse": 0.381,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Supporting Information, sheet S9, individual partition model",
+      "applicability": "Neutral organic chemicals within the endpoint-specific calibration domain."
+    },
+    {
+      "id": "tp_sensory_odt",
+      "name": "Odor detection threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/ODT)",
+      "result_column": "log_inverse_ODT",
+      "native_result_column": "ODT_ppm",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -4.119,
+      "coefficients": {
+        "log_kow": 0.806,
+        "log_kaw": -0.868
+      },
+      "n": 44,
+      "r2": 0.725,
+      "rmse": 0.535,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 2",
+      "applicability": "Lower R2 than most other sensory endpoints; treat as screening evidence."
+    },
+    {
+      "id": "tp_sensory_mac",
+      "name": "Minimum alveolar concentration",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/MAC)",
+      "result_column": "log_inverse_MAC",
+      "native_result_column": "MAC_atm",
+      "output_type": "inverse_threshold",
+      "units": "atm",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -0.254,
+      "coefficients": {
+        "log_kow": 0.792,
+        "log_kaw": -0.986
+      },
+      "n": 147,
+      "r2": 0.967,
+      "rmse": 0.28,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 2",
+      "applicability": "Neutral organic chemicals within the endpoint-specific calibration domain."
+    },
+    {
+      "id": "tp_sensory_rd50",
+      "name": "Upper respiratory irritation (RD50)",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/RD50)",
+      "result_column": "log_inverse_RD50",
+      "native_result_column": "RD50_ppm",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": 6.755,
+      "coefficients": {
+        "log_kow": -0.928,
+        "log_kaw": 0.855
+      },
+      "n": 94,
+      "r2": 0.698,
+      "rmse": 0.591,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 2",
+      "applicability": "Lower R2 than most other sensory endpoints; treat as screening evidence."
+    },
+    {
+      "id": "tp_sensory_vol",
+      "name": "Inhalation anesthesia (VOL)",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/VOL)",
+      "result_column": "log_inverse_VOL",
+      "native_result_column": "VOL_percent",
+      "output_type": "inverse_threshold",
+      "units": "volume percent",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -2.118,
+      "coefficients": {
+        "log_kow": 0.842,
+        "log_kaw": -0.776
+      },
+      "n": 45,
+      "r2": 0.833,
+      "rmse": 0.221,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 2",
+      "applicability": "Neutral organic chemicals within the endpoint-specific calibration domain."
+    },
+    {
+      "id": "tp_sensory_c",
+      "name": "Gaseous anesthesia in tadpoles",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/C)",
+      "result_column": "log_inverse_C",
+      "native_result_column": "C_mol_L",
+      "output_type": "inverse_threshold",
+      "units": "mol L-1",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": 0.799,
+      "coefficients": {
+        "log_kow": 0.845,
+        "log_kaw": -1.091
+      },
+      "n": 126,
+      "r2": 0.973,
+      "rmse": 0.535,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 2",
+      "applicability": "Neutral organic chemicals within the endpoint-specific calibration domain."
+    },
+    {
+      "id": "tp_sensory_con",
+      "name": "Convulsant activity threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(1/CON)",
+      "result_column": "log_inverse_CON",
+      "native_result_column": "CON_atm",
+      "output_type": "inverse_threshold",
+      "units": "atm",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -0.609,
+      "coefficients": {
+        "log_kow": 0.993,
+        "log_kaw": -0.932
+      },
+      "n": 44,
+      "r2": 0.933,
+      "rmse": 0.282,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 2",
+      "applicability": "Neutral organic chemicals within the endpoint-specific calibration domain."
+    },
+    {
+      "id": "ab_sensory_eit",
+      "name": "Eye irritation threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/EIT)",
+      "result_column": "log_inverse_EIT_Abraham",
+      "native_result_column": "EIT_ppm_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -7.144,
+      "coefficients": {
+        "S": 0.257,
+        "A": 1.684,
+        "B": 1.498,
+        "L": 0.809
+      },
+      "n": 23,
+      "r2": 0.903,
+      "rmse": 0.377,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Supporting Information, sheet S7, individual SABL model",
+      "applicability": "Neutral organic chemicals; experimental Abraham descriptors are preferred."
+    },
+    {
+      "id": "ab_sensory_draize",
+      "name": "Draize eye irritation ratio",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(D/P0)",
+      "result_column": "log_Draize_ratio_Abraham",
+      "native_result_column": "Draize_inverse_response_ppm_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -7.278,
+      "coefficients": {
+        "S": 1.728,
+        "A": 3.629,
+        "B": 1.25,
+        "L": 0.753
+      },
+      "n": 72,
+      "r2": 0.943,
+      "rmse": 0.473,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 1, SABL model",
+      "applicability": "Interpret the response definition exactly as documented in the source."
+    },
+    {
+      "id": "ab_sensory_npt",
+      "name": "Nasal pungency threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/NPT)",
+      "result_column": "log_inverse_NPT_Abraham",
+      "native_result_column": "NPT_ppm_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -7.869,
+      "coefficients": {
+        "S": 1.833,
+        "A": 3.548,
+        "B": 0.734,
+        "L": 0.809
+      },
+      "n": 48,
+      "r2": 0.89,
+      "rmse": 0.336,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 1, SABL model",
+      "applicability": "Neutral organic chemicals; experimental Abraham descriptors are preferred."
+    },
+    {
+      "id": "ab_sensory_odt",
+      "name": "Odor detection threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/ODT)",
+      "result_column": "log_inverse_ODT_Abraham",
+      "native_result_column": "ODT_ppm_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -4.79,
+      "coefficients": {
+        "S": 2.075,
+        "A": 1.754,
+        "B": 1.348,
+        "L": 0.656
+      },
+      "n": 44,
+      "r2": 0.811,
+      "rmse": 0.455,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 1, SABL model",
+      "applicability": "Lower R2 than most other sensory endpoints; treat as screening evidence."
+    },
+    {
+      "id": "ab_sensory_mac",
+      "name": "Minimum alveolar concentration",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/MAC)",
+      "result_column": "log_inverse_MAC_Abraham",
+      "native_result_column": "MAC_atm_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "atm",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -0.726,
+      "coefficients": {
+        "S": 1.55,
+        "A": 3.526,
+        "B": 1.381,
+        "L": 0.673
+      },
+      "n": 147,
+      "r2": 0.983,
+      "rmse": 0.204,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 1, SABL model",
+      "applicability": "Neutral organic chemicals; experimental Abraham descriptors are preferred."
+    },
+    {
+      "id": "ab_sensory_rd50",
+      "name": "Upper respiratory irritation (RD50)",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/RD50)",
+      "result_column": "log_inverse_RD50_Abraham",
+      "native_result_column": "RD50_ppm_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "ppm",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": 6.982,
+      "coefficients": {
+        "S": -1.762,
+        "A": -2.1,
+        "B": -0.266,
+        "L": -0.733
+      },
+      "n": 94,
+      "r2": 0.845,
+      "rmse": 0.429,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Supporting Information, sheet S15, individual SABL model",
+      "applicability": "Neutral organic chemicals within the endpoint-specific calibration domain."
+    },
+    {
+      "id": "ab_sensory_vol",
+      "name": "Inhalation anesthesia (VOL)",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/VOL)",
+      "result_column": "log_inverse_VOL_Abraham",
+      "native_result_column": "VOL_percent_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "volume percent",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -2.275,
+      "coefficients": {
+        "S": 0.497,
+        "A": 2.362,
+        "B": 0.367,
+        "L": 0.771
+      },
+      "n": 45,
+      "r2": 0.901,
+      "rmse": 0.174,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 1, SABL model",
+      "applicability": "Neutral organic chemicals; experimental Abraham descriptors are preferred."
+    },
+    {
+      "id": "ab_sensory_c",
+      "name": "Gaseous anesthesia in tadpoles",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/C)",
+      "result_column": "log_inverse_C_Abraham",
+      "native_result_column": "C_mol_L_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "mol L-1",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": 0.115,
+      "coefficients": {
+        "S": 1.568,
+        "A": 3.444,
+        "B": 2.079,
+        "L": 0.74
+      },
+      "n": 126,
+      "r2": 0.983,
+      "rmse": 0.424,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 1, SABL model",
+      "applicability": "Neutral organic chemicals; experimental Abraham descriptors are preferred."
+    },
+    {
+      "id": "ab_sensory_con",
+      "name": "Convulsant activity threshold",
+      "category": "Sensory and neuroactivity",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(1/CON)",
+      "result_column": "log_inverse_CON_Abraham",
+      "native_result_column": "CON_atm_Abraham",
+      "output_type": "inverse_threshold",
+      "units": "atm",
+      "required_inputs": [
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -0.543,
+      "coefficients": {
+        "S": 0.966,
+        "A": 3.762,
+        "B": 3.462,
+        "L": 0.769
+      },
+      "n": 44,
+      "r2": 0.974,
+      "rmse": 0.181,
+      "source_id": "aakash_nabi_2023_sensory",
+      "model_location": "Table 1, SABL model",
+      "applicability": "Neutral organic chemicals; experimental Abraham descriptors are preferred."
+    }
+  ],
+  "evidence_audit": {
+    "date": "2026-08-01",
+    "summary": "Source-linked row tables were normalized and model coefficients were checked against published formulas and datasets.",
+    "report": "evidence/reproducibility_audit.csv",
+    "manifest": "evidence/dataset_manifest.json"
+  }
+}
+

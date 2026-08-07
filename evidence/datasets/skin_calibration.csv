@@ -1,0 +1,141 @@
+source_row,compound,log_kow,log_kaw,observed_log_kp,reported_prediction,role
+2,1-methoxy-2-propanol,-0.12,-4.98,-6.2,-6.19,calibration
+3,"2,4,6-trichlorophenol",3.67,-3.65,-4.3,-4.23,calibration
+4,"2,4-dichlorophenol",3.09,-3.65,-4.3,-4.51,calibration
+5,2-amino-4-nitrophenol,1.39,-9.82,-6.54,-6.14,calibration
+6,2-chlorophenol,2.0,-3.69,-4.56,-5.02,calibration
+7,2-ethoxyethanol,-0.17,-4.94,-6.68,-6.21,calibration
+8,2-hydroxypropyl nicotinate,0.24,-8.92,-7.55,-6.55,calibration
+9,2-naphthol,2.81,-5.91,-4.65,-4.94,calibration
+10,2-phenylethanol,1.44,-5.03,-5.2,-5.46,calibration
+11,3-nitrophenol,1.88,-6.92,-5.33,-5.51,calibration
+12,4-amino-2-nitrophenol,1.01,-7.05,-5.91,-5.94,calibration
+13,4-bromophenol,2.46,-5.27,-4.52,-5.02,calibration
+14,"4-chloro-3,5-dimethylphenol",3.27,-4.53,-4.31,-4.54,calibration
+15,4-chloro-m-phenylenediamine,0.86,-6.94,-6.54,-5.99,calibration
+16,4-chlorophenol,2.22,-5.04,-4.52,-5.1,calibration
+17,4-ethylphenol,2.4,-4.69,-4.53,-4.97,calibration
+18,4-hydroxybenzyl alcohol,0.3,-9.16,-6.26,-6.56,calibration
+19,4-hydroxyphenylacetamide,-0.19,-11.73,-6.89,-7.13,calibration
+20,4-hydroxyphenylacetic acid,0.93,-9.48,-6.16,-6.3,calibration
+21,4-nitrophenol,1.63,-7.57,-5.33,-5.72,calibration
+22,4-propoxyphenol,2.34,-6.08,-5.18,-5.18,calibration
+23,5-ethyl-5-(3-methylbutyl)barbital,2.16,-9.0,-5.98,-5.66,calibration
+24,5-fluorouracil,-0.97,-8.01,-6.82,-6.99,calibration
+25,8-methoxypsoralen,1.97,-6.89,-5.12,-5.47,calibration
+26,aldosterone,1.52,-17.35,-7.45,-7.09,calibration
+27,alprenolol,2.9,-8.18,-5.3,-5.2,calibration
+28,atenolol,0.21,-14.99,-7.35,-7.39,calibration
+29,benzaldehyde,1.48,-3.16,-4.51,-5.19,calibration
+30,benzene,2.13,-0.74,-4.27,-4.56,calibration
+31,benzoic acid,1.74,-5.1,-5.68,-5.33,calibration
+32,benzyl alcohol,1.19,-5.09,-5.3,-5.59,calibration
+33,bromoacetic acid,0.44,-6.25,-6.01,-6.1,calibration
+34,bromodichloromethane,2.11,-1.1,-4.41,-4.62,calibration
+35,butan-1-ol,0.91,-3.31,-5.7,-5.48,calibration
+36,butanoic acid,0.85,-4.62,-6.41,-5.69,calibration
+37,butyl nicotinate,2.36,-4.39,-4.86,-4.95,calibration
+38,butyl p-aminobenzoate,2.98,-6.08,-4.41,-4.89,calibration
+39,butyl paraben,3.51,-6.83,-4.34,-4.74,calibration
+40,C6H5(CH2)3COOH,2.37,-6.64,-4.85,-5.24,calibration
+41,C6H5(CH2)4COOH,2.87,-6.39,-4.3,-4.98,calibration
+42,C6H5(CH2)7COOH,3.85,-6.33,-3.86,-4.51,calibration
+43,caffeine,-0.1,-9.69,-6.85,-6.82,calibration
+44,chloral hydrate,0.95,-6.12,-5.97,-5.84,calibration
+45,chloroacetic acid,0.3,-6.08,-5.97,-6.14,calibration
+46,chloroacetonitrile,0.48,-3.74,-4.56,-5.74,calibration
+47,chlorpheniramine,3.26,-7.97,-5.93,-5.01,calibration
+48,cortexolone,2.46,-15.65,-7.2,-6.42,calibration
+49,corticosterone,2.35,-15.87,-6.84,-6.5,calibration
+50,cortisone,1.56,-17.1,-7.38,-7.04,calibration
+51,decan-1-ol,4.12,-2.55,-4.15,-3.88,calibration
+52,"dibromoacetic acid, Fn = 0.15, log Kp(t) = 6.25",1.3,-6.93,-5.57,-5.79,calibration
+53,"dichloroacetic acid, Fn = 0.20, log Kp(t) = 6.39",0.94,-6.49,-5.75,-5.9,calibration
+54,diclofenac,4.24,-8.84,-5.3,-4.67,calibration
+55,diethylcarbamazine,0.3,-8.7,-6.15,-6.49,calibration
+56,diethylether,1.08,-1.21,-5.37,-5.12,calibration
+57,dihydrocodeine,1.66,-12.32,-6.0,-6.34,calibration
+58,dimethylethylamine,0.68,-1.95,-5.8,-5.41,calibration
+59,ephedrine,1.14,-6.84,-5.5,-5.85,calibration
+60,ethanol,-0.15,-3.57,-6.08,-6.01,calibration
+61,ethyl nicotinate,1.34,-4.62,-5.28,-5.46,calibration
+62,ethyl p-aminobenzoate,1.92,-6.33,-5.06,-5.41,calibration
+63,etodolac,3.42,-13.21,-5.48,-5.64,calibration
+64,"flurbiprofen, neutral, Fn = 0.01, log",3.78,-7.98,-4.72,-4.77,calibration
+65,glycerol trinitrate,1.74,-5.07,-5.21,-5.33,calibration
+66,griseofulvin,2.45,-11.64,-6.44,-5.88,calibration
+67,hexan-1-ol,1.98,-3.05,-4.92,-4.95,calibration
+68,hexanoic acid,1.94,-4.31,-5.48,-5.13,calibration
+69,hexyl nicotinate,3.41,-4.13,-4.83,-4.42,calibration
+70,hydrocodone,1.19,-12.19,-6.26,-6.55,calibration
+71,hydrocortisone,1.68,-18.55,-7.22,-7.18,calibration
+72,hydrocortisone methylpimelate,3.81,-19.92,-5.82,-6.37,calibration
+73,hydromorphone,1.23,-12.2,-7.83,-6.53,calibration
+74,hydroquinone,0.59,-8.94,-6.31,-6.39,calibration
+75,hydroxypregnenolone,3.18,-14.79,-6.3,-5.97,calibration
+76,"ibuprofen, neutral, Fn = 0.03, log Kp(t) = 5.83",3.83,-5.67,-4.58,-4.43,calibration
+77,isoquinoline,1.83,-3.97,-5.11,-5.14,calibration
+78,ketoprofen,3.13,-10.41,-5.22,-5.4,calibration
+79,ketorolac,2.38,-11.05,-5.6,-5.84,calibration
+80,lidocaine,2.69,-7.98,-5.51,-5.28,calibration
+81,mannitol,-2.38,-16.09,-8.42,-8.75,calibration
+82,m-cresol,1.96,-4.75,-4.89,-5.18,calibration
+83,methanol,-0.65,-3.94,-6.38,-6.3,calibration
+84,methyl 4-hydroxyphenylacetate,1.62,-7.53,-5.26,-5.72,calibration
+85,methyl p-aminobenzoate,1.34,-6.4,-4.99,-5.69,calibration
+86,methyl paraben,1.82,-7.22,-5.03,-5.58,calibration
+87,methyltriglycol nicotinate,0.64,-9.93,-6.83,-6.5,calibration
+88,naproxen,3.31,-9.02,-4.97,-5.12,calibration
+89,nimesulide,2.61,-11.77,-6.35,-5.83,calibration
+90,nizatidine,-0.42,-17.96,-7.78,-8.08,calibration
+91,nonan-1-ol,3.58,-2.68,-4.3,-4.14,calibration
+92,octan-1-ol,3.05,-2.8,-4.3,-4.41,calibration
+93,octanoic acid,2.95,-4.15,-5.18,-4.64,calibration
+94,o-phenylenediamine,0.3,-6.96,-6.7,-6.26,calibration
+95,oxycodone,0.16,-15.66,-6.43,-7.5,calibration
+96,p-cresol,2.08,-4.58,-4.83,-5.11,calibration
+97,pentanoic acid,1.39,-4.51,-6.11,-5.42,calibration
+98,phenobarbital,1.62,-11.28,-6.7,-6.22,calibration
+99,"piroxicam, neutral",1.87,-15.74,-6.02,-6.71,calibration
+100,p-phenylenediamine,-0.29,-8.89,-6.98,-6.8,calibration
+101,prednisolone,1.96,-17.8,-7.91,-6.94,calibration
+102,pregnenolone,3.49,-12.8,-5.9,-5.55,calibration
+103,progesterone,3.5,-11.48,-4.9,-5.37,calibration
+104,propranolol (Fn larger than 0.85),3.3,-9.87,-6.05,-5.25,calibration
+105,ranitidine,0.37,-14.24,-7.41,-7.21,calibration
+106,resorcinol,0.89,-8.35,-6.7,-6.17,calibration
+107,scopolamine,0.66,-12.26,-7.58,-6.81,calibration
+108,sufentanil,3.94,-12.41,-5.53,-5.29,calibration
+109,theophylline,-0.71,-11.44,-6.92,-7.34,calibration
+110,thymol,3.31,-4.13,-4.35,-4.47,calibration
+111,toluene,2.66,-0.62,-3.64,-4.3,calibration
+112,tribromomethane,2.67,-1.49,-4.34,-4.41,calibration
+113,"trichloroacetic acid, Fn = 0.10, log Kp(t) = 6.39",1.42,-6.78,-5.6,-5.71,calibration
+114,trichloromethane,2.1,-0.64,-4.46,-4.56,calibration
+115,triglycol nicotinate,0.11,-11.95,-8.08,-7.02,calibration
+116,urea,-2.3,-9.92,-7.93,-7.88,calibration
+117,water,-1.48,-4.87,-6.28,-6.81,calibration
+118,"3,4-xylenol",2.34,-4.8,-4.52,-5.01,calibration
+119,3-methylphenol,1.96,-4.75,-4.89,-5.18,calibration
+120,acetylsalicylic acid,1.37,-8.6,-5.5,-5.98,calibration
+121,aminopyrine,0.79,-10.54,-6.55,-6.51,calibration
+122,amylobarbital,2.16,-9.0,-6.0,-5.66,calibration
+123,anisole,2.19,-1.94,-4.41,-4.7,calibration
+124,barbital,1.0,-8.59,-7.31,-6.15,calibration
+125,benzenetriol,0.41,-11.04,-6.98,-6.76,calibration
+126,butobarbital,1.72,-8.58,-7.07,-5.81,calibration
+127,butoxyethanol,0.87,-4.55,-6.0,-5.67,calibration
+128,coumarin,1.27,-5.6,-5.6,-5.62,calibration
+129,cyclobarbitone,1.29,-10.62,-6.65,-6.29,calibration
+130,ethylene glycol mono isopropyl ether,0.1,-4.74,-6.71,-6.05,calibration
+131,ethylene glycol mono methyl ether acetate,0.16,-4.22,-6.1,-5.96,calibration
+132,ethylene glycol mono propyl ether,0.37,-4.76,-6.34,-5.93,calibration
+133,methyl nicotinate,0.78,-4.84,-5.77,-5.75,calibration
+134,methyl salicylate,2.37,-3.01,-4.8,-4.76,calibration
+135,o-tert-butylphenol,3.32,-4.58,-4.48,-4.52,calibration
+136,phloroglucinol,0.32,-11.43,-5.87,-6.85,calibration
+137,propylparaben,3.0,-6.9,-5.41,-4.99,calibration
+138,pyrogallol,0.66,-10.37,-6.17,-6.55,calibration
+139,digitoxin,2.83,-36.54,-8.15,-9.06,calibration
+140,ouabain,-0.24,-33.7,-9.66,-10.12,calibration
+141,salicylic acid,2.22,-5.41,-5.07,-5.15,calibration

@@ -1,0 +1,176 @@
+source_row,compound,E,S,A,B,V,observed_log_kp,zhang_model_prediction,log_kow,log_kaw,partition_input_basis,role
+2,1-methoxy-2-propanol,0.22,0.53,0.33,0.81,0.79,-6.2,-6.28,-0.12,-4.98,ASM,full_model_calibration
+3,"2,4,6-trichlorophenol",1.01,0.8,0.6,0.15,1.14,-4.3,-4.19,3.67,-3.65,ASM,full_model_calibration
+4,"2,4-dichlorophenol",0.96,0.82,0.54,0.17,1.02,-4.3,-4.45,3.09,-3.65,ASM,full_model_calibration
+5,2-amino-4-nitrophenol,1.42,1.95,1.01,0.43,1.05,-6.54,-5.81,1.39,-9.82,ASM,full_model_calibration
+6,2-chlorophenol,0.85,0.88,0.32,0.31,0.9,-4.56,-4.99,2.0,-3.69,ASM,full_model_calibration
+7,2-ethoxyethanol,0.24,0.55,0.29,0.82,0.79,-6.68,-6.3,-0.17,-4.94,ASM,full_model_calibration
+8,2-hydroxypropyl nicotinate,0.84,1.38,0.35,1.19,1.37,-7.55,-6.59,0.24,-8.92,ASM,full_model_calibration
+9,2-naphthol,1.52,1.08,0.61,0.4,1.14,-4.65,-4.89,2.81,-5.91,ASM,full_model_calibration
+10,2-nitro-p-phenylenediamine,1.53,2.05,0.35,0.7,1.09,-6.66,-6.22,0.54,-8.9,ASM,full_model_calibration
+11,2-phenylethanol,0.81,0.82,0.31,0.66,1.06,-5.2,-5.52,1.44,-5.03,ASM,full_model_calibration
+12,3-nitrophenol,1.05,1.57,0.79,0.23,0.95,-5.33,-5.25,1.88,-6.92,ASM,full_model_calibration
+13,4-amino-2-nitrophenol,1.36,1.5,0.3,0.66,1.05,-5.91,-5.87,1.01,-7.05,ASM,full_model_calibration
+14,4-bromophenol,1.08,1.17,0.67,0.2,0.95,-4.52,-4.87,2.46,-5.27,ASM,full_model_calibration
+15,4-butylphenol,0.8,0.88,0.55,0.37,1.34,-4.47,-4.43,3.46,-4.44,ASM,full_model_calibration
+16,"4-chloro-3,5-dimethylphenol",0.93,0.96,0.64,0.21,1.18,-4.31,-4.48,3.27,-4.53,ASM,full_model_calibration
+17,4-chloro-3-methylphenol,0.92,1.02,0.67,0.22,1.04,-4.34,-4.69,2.79,-4.78,ASM,full_model_calibration
+18,4-chloro-m-phenylenediamine,1.36,1.5,0.23,0.69,1.04,-6.54,-5.93,0.86,-6.94,ASM,full_model_calibration
+19,4-chlorophenol,0.92,1.08,0.67,0.2,0.9,-4.52,-4.95,2.22,-5.04,ASM,full_model_calibration
+20,4-cyanophenol,0.94,1.63,0.8,0.29,0.93,-5.53,-5.49,1.47,-7.35,ASM,full_model_calibration
+21,4-ethylphenol,0.8,0.9,0.55,0.36,1.06,-4.53,-4.92,2.4,-4.69,ASM,full_model_calibration
+22,4-hydroxybenzyl alcohol,1.0,1.3,0.86,0.79,0.97,-6.26,-6.43,0.3,-9.16,ASM,full_model_calibration
+23,4-hydroxyphenylacetamide,1.18,2.08,0.84,0.94,1.17,-6.89,-6.88,-0.19,-11.73,ASM,full_model_calibration
+24,4-hydroxyphenylacetic acid,1.03,1.45,0.94,0.74,1.13,-6.16,-6.14,0.93,-9.48,ASM,full_model_calibration
+25,4-nitrophenol,1.07,1.72,0.82,0.26,0.95,-5.33,-5.42,1.63,-7.57,ASM,full_model_calibration
+26,4-propoxyphenol,0.84,1.17,0.57,0.52,1.26,-5.18,-5.12,2.34,-6.08,ASM,full_model_calibration
+27,"5,5-diethylbarbituric acid",1.03,1.14,0.47,1.18,1.37,-7.29,-6.24,1.0,-8.59,ASM,full_model_calibration
+28,5-ethyl-5-(3-methylbutyl)barbital,1.03,1.11,0.47,1.23,1.8,-5.98,-5.78,2.16,-9.0,ASM,full_model_calibration
+29,5-ethyl-5-butylbarbituric acid,1.03,1.14,0.47,1.18,1.66,-7.05,-5.92,1.72,-8.58,ASM,full_model_calibration
+30,5-fluorouracil,0.72,0.84,0.57,1.02,0.77,-6.82,-7.02,-0.97,-8.01,ASM,full_model_calibration
+31,8-methoxypsoralen,1.61,1.7,0.0,0.8,1.45,-5.12,-5.47,1.97,-6.89,ASM,full_model_calibration
+32,acetic acid,0.27,0.64,0.62,0.44,0.46,-6.08,-6.12,-0.16,-4.89,ASM,full_model_calibration
+33,aldosterone,2.01,3.47,0.4,1.9,2.69,-7.45,-6.95,1.52,-17.35,ASM,full_model_calibration
+34,"alprenolol,",1.25,1.09,0.15,1.44,2.16,-5.3,-5.48,2.9,-8.18,ASM,full_model_calibration
+35,aniline,0.96,0.96,0.26,0.41,0.82,-4.94,-5.39,1.32,-4.28,ASM,full_model_calibration
+36,atenolol,1.45,1.9,0.62,2.03,2.18,-7.35,-7.5,0.21,-14.99,ASM,full_model_calibration
+37,benzaldehyde,0.82,1.0,0.0,0.39,0.87,-4.51,-5.2,1.48,-3.16,ASM,full_model_calibration
+38,benzene,0.61,0.52,0.0,0.14,0.72,-4.27,-4.61,2.13,-0.74,ASM,full_model_calibration
+39,benzoic acid,0.73,0.9,0.59,0.4,0.93,-5.68,-5.27,1.74,-5.1,ASM,full_model_calibration
+40,benzyl alcohol,0.8,0.87,0.39,0.56,0.92,-5.3,-5.59,1.19,-5.09,ASM,full_model_calibration
+41,benzyl nicotinate,1.26,1.6,0.0,0.8,1.64,-4.87,-5.12,2.6,-6.27,ASM,full_model_calibration
+42,bromoacetic acid,0.56,1.06,0.77,0.38,0.64,-6.01,-5.92,0.44,-6.25,ASM,full_model_calibration
+43,bromodichloromethane,0.59,0.69,0.1,0.04,0.67,-4.41,-4.59,2.11,-1.1,ASM,full_model_calibration
+44,butan-1-ol,0.22,0.42,0.37,0.48,0.73,-5.7,-5.53,0.91,-3.31,ASM,full_model_calibration
+45,butanoic acid,0.21,0.64,0.61,0.45,0.75,-6.41,-5.64,0.85,-4.62,ASM,full_model_calibration
+46,butyl nicotinate,0.66,1.07,0.0,0.73,1.45,-4.86,-5.04,2.36,-4.39,ASM,full_model_calibration
+47,butyl p-aminobenzoate,1.01,1.35,0.3,0.68,1.6,-4.41,-4.89,2.98,-6.08,ASM,full_model_calibration
+48,butyl paraben,0.9,1.47,0.74,0.43,1.55,-4.34,-4.59,3.51,-6.83,ASM,full_model_calibration
+49,"3, phenylproponic acid",0.75,1.18,0.6,0.6,1.21,-4.93,-5.42,1.84,-6.59,ASM,full_model_calibration
+50,4-phenylbutanoic acid,0.76,1.29,0.61,0.57,1.35,-4.85,-5.16,2.37,-6.64,ASM,full_model_calibration
+51,5-phenylpentanoic acid,0.77,1.24,0.57,0.6,1.49,-4.3,-4.93,2.87,-6.39,ASM,full_model_calibration
+52,7-phenylheptanoic acid,0.79,1.27,0.57,0.62,1.78,-3.86,-4.49,3.85,-6.33,ASM,full_model_calibration
+53,benzoic acid,0.73,0.9,0.59,0.4,0.93,-4.91,-5.27,1.74,-5.1,ASM,full_model_calibration
+54,caffeine,1.5,1.82,0.08,1.25,1.36,-6.85,-6.83,-0.1,-9.69,ASM,full_model_calibration
+55,catechol,0.97,1.1,0.88,0.47,0.83,-5.87,-5.8,1.06,-7.28,ASM,full_model_calibration
+56,chloral hydrate,0.81,0.96,0.59,0.56,0.88,-5.97,-5.78,0.95,-6.12,ASM,full_model_calibration
+57,"chloroacetic acid,",0.43,1.03,0.79,0.35,0.59,-5.97,-5.95,0.3,-6.08,ASM,full_model_calibration
+58,chloroacetonitrile,0.37,0.89,0.38,0.26,0.53,-4.56,-5.63,0.48,-3.74,ASM,full_model_calibration
+59,chlorodibromomethane,0.78,0.68,0.12,0.1,0.72,-4.37,-4.62,2.22,-1.51,ASM,full_model_calibration
+60,chlorpheniramine,1.47,1.41,0.0,1.33,2.21,-5.93,-5.24,3.26,-7.97,ASM,full_model_calibration
+61,codeine,2.22,2.15,0.15,1.8,2.21,-6.57,-6.74,1.35,-13.18,ASM,full_model_calibration
+62,cortexolone,1.91,3.45,0.36,1.6,2.74,-7.2,-6.23,2.46,-15.65,ASM,full_model_calibration
+63,corticosterone,1.86,3.43,0.4,1.63,2.74,-6.84,-6.32,2.35,-15.87,ASM,full_model_calibration
+64,cortisone,1.96,3.5,0.36,1.87,2.75,-7.38,-6.89,1.56,-17.1,ASM,full_model_calibration
+65,decan-1-ol,0.19,0.42,0.37,0.48,1.58,-4.15,-4.01,4.12,-2.55,ASM,full_model_calibration
+66,dexamethasone,2.04,3.51,0.71,1.92,2.91,-7.27,-6.84,2.04,-18.61,ASM,full_model_calibration
+67,"dibromoacetic acid,",0.8,1.24,0.92,0.31,0.81,-5.57,-5.57,1.3,-6.93,ASM,full_model_calibration
+68,"dichloroacetic acid,",0.48,1.2,0.92,0.26,0.71,-5.75,-5.65,0.94,-6.49,ASM,full_model_calibration
+69,diclofenac,1.81,1.85,0.55,0.77,2.03,-5.3,-4.61,4.24,-8.84,ASM,full_model_calibration
+70,diethylcarbamazine,0.65,1.3,0.0,1.55,1.72,-6.15,-6.69,0.3,-8.7,ASM,full_model_calibration
+71,diethylether,0.04,0.25,0.0,0.45,0.73,-5.37,-5.25,1.08,-1.21,ASM,full_model_calibration
+72,dihydrocodeine,2.06,2.32,0.26,1.74,2.25,-6.0,-6.51,1.66,-12.32,ASM,full_model_calibration
+73,dimethylethylamine,0.09,0.18,0.0,0.64,0.77,-5.8,-5.59,0.68,-1.95,ASM,full_model_calibration
+74,ephedrine,0.92,0.74,0.21,1.21,1.44,-5.5,-6.07,1.14,-6.84,ASM,full_model_calibration
+75,estradiol,1.8,1.77,0.86,1.1,2.2,-5.61,-5.16,3.85,-11.26,ASM,full_model_calibration
+76,estrone,1.73,2.05,0.5,1.08,2.16,-5.52,-5.25,3.41,-10.5,ASM,full_model_calibration
+77,ethanol,0.25,0.42,0.37,0.48,0.45,-6.08,-6.03,-0.15,-3.57,ASM,full_model_calibration
+78,ethyl nicotinate,0.67,1.1,0.0,0.73,1.17,-5.28,-5.51,1.34,-4.62,ASM,full_model_calibration
+79,ethyl p-aminobenzoate,1.03,1.31,0.31,0.69,1.31,-5.06,-5.4,1.92,-6.33,ASM,full_model_calibration
+80,ethylbenzene,0.61,0.51,0.0,0.15,1.0,-3.0,-4.12,3.18,-0.52,ASM,full_model_calibration
+81,etodolac,1.8,2.17,1.05,1.15,2.24,-5.48,-5.52,3.42,-13.21,ASM,full_model_calibration
+82,famotidine,2.69,2.14,1.2,2.5,2.26,-8.15,-8.66,-0.63,-20.73,ASM,full_model_calibration
+83,fentanyl,1.83,1.75,0.0,1.81,2.84,-5.81,-5.43,3.85,-10.82,ASM,full_model_calibration
+84,fluocinonide,1.95,2.48,0.31,2.51,3.46,-6.33,-6.54,3.1,-16.78,ASM,full_model_calibration
+85,"flurbiprofen,",1.44,1.45,0.62,0.76,1.84,-4.72,-4.76,3.78,-7.98,ASM,full_model_calibration
+86,glycerol trinitrate,0.59,2.11,0.0,0.35,1.23,-5.21,-5.11,1.74,-5.07,ASM,full_model_calibration
+87,griseofulvin,1.75,2.64,0.0,1.44,2.39,-6.44,-5.88,2.45,-11.64,ASM,full_model_calibration
+88,heptan-1-ol,0.21,0.42,0.37,0.48,1.15,-4.57,-4.77,2.52,-2.93,ASM,full_model_calibration
+89,heptanoic acid,0.15,0.64,0.62,0.44,1.17,-5.26,-4.87,2.46,-4.2,ASM,full_model_calibration
+90,hexan-1-ol,0.21,0.42,0.37,0.48,1.01,-4.92,-5.02,1.98,-3.05,ASM,full_model_calibration
+91,hexanoic acid,0.17,0.63,0.62,0.44,1.03,-5.48,-5.12,1.94,-4.31,ASM,full_model_calibration
+92,hexyl nicotinate,0.63,1.07,0.0,0.73,1.74,-4.83,-4.54,3.41,-4.13,ASM,full_model_calibration
+93,hydrocodone,2.03,1.81,0.0,1.85,2.21,-6.26,-6.66,1.19,-12.19,ASM,full_model_calibration
+94,hydrocortisone,2.03,3.49,0.71,1.9,2.8,-7.22,-6.98,1.68,-18.55,ASM,full_model_calibration
+95,hydrocortisone hydroxyhexanoate,2.02,3.49,0.83,2.64,3.72,-6.6,-7.17,2.63,-21.79,ASM,full_model_calibration
+96,hydrocortisone methylpimelate,1.93,3.49,0.46,2.61,4.01,-5.82,-6.45,3.81,-19.92,ASM,full_model_calibration
+97,hydromorphone,2.04,1.6,0.16,1.95,2.06,-7.83,-6.72,1.23,-12.2,ASM,full_model_calibration
+98,hydroquinone,1.06,1.27,1.06,0.57,0.83,-6.31,-6.19,0.59,-8.94,ASM,full_model_calibration
+99,hydroxypregnenolone,1.55,3.35,0.57,1.35,2.72,-6.3,-5.72,3.18,-14.79,ASM,full_model_calibration
+100,"ibuprofen, neutral,",0.73,0.7,0.57,0.79,1.78,-4.58,-4.57,3.83,-5.67,ASM,full_model_calibration
+101,indomethacin,2.24,1.47,0.58,1.43,2.53,-5.39,-5.03,4.52,-10.99,ASM,full_model_calibration
+102,isoquinoline,1.21,1.0,0.0,0.54,1.04,-5.11,-5.2,1.83,-3.97,ASM,full_model_calibration
+103,"ketoprofen,",1.65,2.26,0.55,0.89,1.98,-5.22,-5.26,3.13,-10.41,ASM,full_model_calibration
+104,ketorolac,1.6,2.03,0.65,1.05,1.87,-5.6,-5.74,2.38,-11.05,ASM,full_model_calibration
+105,lidocaine,1.11,1.51,0.07,1.24,2.06,-5.51,-5.42,2.69,-7.98,ASM,full_model_calibration
+106,mannitol,0.84,2.33,0.87,1.77,1.31,-8.42,-8.53,-2.38,-16.09,ASM,full_model_calibration
+107,m-cresol,0.82,0.88,0.57,0.34,0.92,-4.89,-5.12,1.96,-4.75,ASM,full_model_calibration
+108,methanol,0.28,0.44,0.43,0.47,0.31,-6.38,-6.29,-0.65,-3.94,ASM,full_model_calibration
+109,methyl 4-hydroxyphenylacetate,0.91,1.36,0.59,0.7,1.27,-5.26,-5.64,1.62,-7.53,ASM,full_model_calibration
+110,methyl p-aminobenzoate,1.03,1.25,0.3,0.72,1.17,-4.99,-5.68,1.34,-6.4,ASM,full_model_calibration
+111,methyl paraben,0.93,1.46,0.71,0.46,1.13,-5.03,-5.41,1.82,-7.22,ASM,full_model_calibration
+112,methylphenylether,0.71,0.75,0.0,0.29,0.92,-4.68,-4.74,2.19,-1.94,ASM,full_model_calibration
+113,methyltriglycol nicotinate,0.73,1.42,0.0,1.79,2.05,-6.83,-6.74,0.64,-9.93,ASM,full_model_calibration
+114,morphine,2.23,1.3,0.39,2.01,2.06,-7.24,-7.1,0.89,-12.65,ASM,full_model_calibration
+115,naproxen,1.51,2.02,0.6,0.67,1.78,-4.97,-4.97,3.31,-9.02,ASM,full_model_calibration
+116,nicotine,0.87,0.88,0.0,1.09,1.37,-5.34,-5.92,1.11,-5.84,ASM,full_model_calibration
+117,nimesulide,2.11,2.7,0.31,1.09,2.08,-6.35,-5.69,2.61,-11.77,ASM,full_model_calibration
+118,nizatidine,1.91,2.92,0.64,2.41,2.46,-7.78,-8.09,-0.42,-17.96,ASM,full_model_calibration
+119,nonan-1-ol,0.19,0.42,0.37,0.48,1.44,-4.3,-4.27,3.58,-2.68,ASM,full_model_calibration
+120,o-cresol,0.84,0.86,0.52,0.3,0.92,-4.88,-4.99,2.13,-4.33,ASM,full_model_calibration
+121,octan-1-ol,0.2,0.42,0.37,0.48,1.29,-4.3,-4.52,3.05,-2.8,ASM,full_model_calibration
+122,octanoic acid,0.15,0.65,0.62,0.45,1.31,-5.18,-4.65,2.95,-4.15,ASM,full_model_calibration
+123,o-phenylenediamine,1.26,1.4,0.24,0.73,0.92,-6.7,-6.21,0.3,-6.96,ASM,full_model_calibration
+124,oxycodone,2.32,2.5,0.29,1.91,2.26,-6.43,-7.64,0.16,-15.66,ASM,full_model_calibration
+125,p-cresol,0.82,0.87,0.57,0.31,0.92,-4.83,-5.04,2.08,-4.58,ASM,full_model_calibration
+126,pentan-1-ol,0.22,0.42,0.37,0.48,0.87,-5.3,-5.28,1.45,-3.18,ASM,full_model_calibration
+127,pentanoic acid,0.21,0.63,0.62,0.45,0.89,-6.11,-5.39,1.39,-4.51,ASM,full_model_calibration
+128,phenobarbital,1.63,1.72,0.71,1.18,1.7,-6.7,-6.19,1.62,-11.28,ASM,full_model_calibration
+129,phenol,0.81,0.89,0.6,0.3,0.78,-5.27,-5.29,1.55,-4.81,ASM,full_model_calibration
+130,"piroxicam, neutral",2.56,2.9,0.17,1.49,2.25,-6.02,-6.6,1.87,-15.74,ASM,full_model_calibration
+131,p-phenylenediamine,1.3,1.66,0.44,0.83,0.92,-6.98,-6.67,-0.29,-8.89,ASM,full_model_calibration
+132,prednisolone,2.21,3.1,0.71,1.92,2.75,-7.91,-6.85,1.96,-17.8,ASM,full_model_calibration
+133,pregnenolone,1.36,3.29,0.32,1.18,2.66,-5.9,-5.31,3.49,-12.8,ASM,full_model_calibration
+134,progesterone,1.45,3.29,0.0,1.14,2.62,-4.9,-5.17,3.5,-11.48,ASM,full_model_calibration
+135,propan-1-ol,0.24,0.42,0.37,0.48,0.59,-5.93,-5.78,0.38,-3.44,ASM,full_model_calibration
+136,propranolol,1.84,1.43,0.44,1.31,2.15,-6.05,-5.41,3.3,-9.87,ASM,full_model_calibration
+137,ranitidine,1.6,1.63,0.25,2.33,2.4,-7.41,-7.52,0.37,-14.24,ASM,full_model_calibration
+138,resorcinol,0.98,1.11,1.09,0.52,0.83,-6.7,-6.0,0.89,-8.35,ASM,full_model_calibration
+139,scopolamine,1.69,1.32,0.09,2.17,2.23,-7.58,-7.18,0.66,-12.26,ASM,full_model_calibration
+140,sufentanil,1.8,2.28,0.0,1.91,3.11,-5.53,-5.52,3.94,-12.41,ASM,full_model_calibration
+141,testosterone,1.54,2.56,0.32,1.17,2.38,-5.54,-5.33,3.32,-11.24,ASM,full_model_calibration
+142,theophylline,1.5,1.6,0.54,1.34,1.22,-6.92,-7.33,-0.71,-11.44,ASM,full_model_calibration
+143,thymol,0.82,0.8,0.43,0.44,1.34,-4.35,-4.51,3.31,-4.13,ASM,full_model_calibration
+144,toluene,0.6,0.52,0.0,0.14,0.86,-3.64,-4.36,2.66,-0.62,ASM,full_model_calibration
+145,tribromomethane,0.97,0.68,0.15,0.06,0.77,-4.34,-4.41,2.67,-1.49,ASM,full_model_calibration
+146,"trichloroacetic acid,",0.52,1.21,1.01,0.26,0.83,-5.6,-5.47,1.42,-6.78,ASM,full_model_calibration
+147,trichloromethane,0.43,0.49,0.15,0.02,0.62,-4.46,-4.56,2.1,-0.64,ASM,full_model_calibration
+148,triglycol nicotinate,0.95,1.58,0.37,1.78,1.91,-8.08,-7.16,0.11,-11.95,ASM,full_model_calibration
+149,urea,0.5,1.49,0.83,0.84,0.46,-7.93,-7.64,-2.3,-9.92,ASM,full_model_calibration
+150,water,0.0,0.45,0.82,0.35,0.17,-6.28,-6.71,-1.48,-4.87,ASM,full_model_calibration
+151,"3,4-xylenol",0.83,0.9,0.55,0.38,1.06,-4.52,-4.97,2.34,-4.8,ASM,full_model_calibration
+152,3-methylphenol,0.82,0.88,0.57,0.34,0.92,-4.89,-5.12,1.96,-4.75,ASM,full_model_calibration
+153,acetylsalicylic acid,0.78,1.69,0.71,0.67,1.29,-5.5,-5.79,1.37,-8.6,ASM,full_model_calibration
+154,aminopyrine,1.68,1.74,0.0,1.6,1.87,-6.55,-6.68,0.79,-10.54,ASM,full_model_calibration
+155,amylobarbital,1.03,1.1,0.59,1.22,1.8,-6.0,-5.78,2.16,-9.0,ASM,full_model_calibration
+156,anisole,0.71,0.75,0.0,0.29,0.92,-4.41,-4.74,2.19,-1.94,ASM,full_model_calibration
+157,barbital,1.03,1.0,0.58,1.12,1.37,-7.31,-6.24,1.0,-8.59,ASM,full_model_calibration
+158,benzenetriol,1.18,1.37,1.4,0.68,0.89,-6.98,-6.51,0.41,-11.04,ASM,full_model_calibration
+159,butan-2-one,0.17,0.7,0.0,0.51,0.69,-5.42,-5.73,0.31,-2.76,ASM,full_model_calibration
+160,butobarbital,1.03,1.14,0.47,1.18,1.66,-7.07,-5.92,1.72,-8.58,ASM,full_model_calibration
+161,butoxyethanol,0.2,0.53,0.26,0.83,1.07,-6.0,-5.8,0.87,-4.55,ASM,full_model_calibration
+162,coumarin,1.23,1.68,0.0,0.52,1.06,-5.6,-5.53,1.27,-5.6,ASM,full_model_calibration
+163,cyclobarbitone,1.44,1.35,0.49,1.45,1.79,-6.65,-6.42,1.29,-10.62,ASM,full_model_calibration
+164,ethylene glycol mono isopropyl ether,0.2,0.48,0.21,0.91,0.93,-6.71,-6.2,0.1,-4.74,ASM,full_model_calibration
+165,ethylene glycol mono methyl ether acetate,0.17,0.79,0.0,0.81,0.95,-6.1,-6.05,0.16,-4.22,ASM,full_model_calibration
+166,ethylene glycol mono propyl ether,0.21,0.5,0.3,0.83,0.93,-6.34,-6.05,0.37,-4.76,ASM,full_model_calibration
+167,iso-thymol,0.82,0.81,0.56,0.43,1.34,-4.84,-4.53,3.34,-4.6,ASM,full_model_calibration
+168,methyl nicotinate,0.71,1.13,0.0,0.71,1.03,-5.77,-5.78,0.78,-4.84,ASM,full_model_calibration
+169,methyl salicylate,0.85,0.84,0.02,0.47,1.13,-4.8,-4.83,2.37,-3.01,ASM,full_model_calibration
+170,o-tert-butylphenol,0.82,0.92,0.52,0.4,1.34,-4.48,-4.51,3.32,-4.58,ASM,full_model_calibration
+171,phloroglucinol,1.36,1.39,1.4,0.73,0.89,-5.87,-6.62,0.32,-11.43,ASM,full_model_calibration
+172,propylparaben,0.9,1.45,0.74,0.43,1.41,-5.41,-4.84,3.0,-6.9,ASM,full_model_calibration
+173,pyrogallol,1.17,1.26,1.35,0.64,0.89,-6.17,-6.34,0.66,-10.37,ASM,full_model_calibration
+174,digitoxin,3.46,5.63,1.33,4.35,5.69,-8.15,-9.03,2.83,-36.54,ASM,full_model_calibration
+175,ouabain,4.01,6.2,0.9,3.46,4.16,-9.66,-9.75,-0.24,-33.7,ASM,full_model_calibration
+176,salicylic acid,0.9,0.85,0.73,0.37,0.99,-5.07,-5.08,2.22,-5.41,ASM,full_model_calibration

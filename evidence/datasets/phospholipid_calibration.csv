@@ -1,0 +1,108 @@
+source_row,compound,casrn,smiles,observed_log_kpw,log_kow,log_kaw,role
+2,n-hexane,110-54-3,CCCCCC,3.91,3.79,1.74,calibration
+3,n-octane,111-65-9,CCCCCCCC,4.67,4.9,1.98,calibration
+4,"2,2,4-trimethylpentane",540-84-1,CC(CC(C)(C)C)C,4.61,4.65,2.25,calibration
+5,cyclohexane,110-82-7,C1CCCCC1,3.27,3.51,1.12,calibration
+6,tetrachloromethane,56-23-5,ClC(Cl)(Cl)Cl,2.61,2.8,0.33,calibration
+7,trichloroethene,79-01-6,ClC=C(Cl)Cl,2.43,2.71,-0.23,calibration
+8,di-n-butyl ether,142-96-1,CCCCOCCCC,2.78,3.24,-0.7,calibration
+9,di-n-pentyl ether,693-65-2,CCCCCOCCCCC,3.77,4.33,-0.44,calibration
+10,acetone,67-64-1,CC(=O)C,0.06,-0.3,-2.81,calibration
+11,2-octanone,111-13-7,CCCCCCC(=O)C,2.42,2.47,-2.15,calibration
+12,2-nonanone,821-55-6,CCCCCCCC(=O)C,2.83,3.01,-2.02,calibration
+13,2-decanone,693-54-9,CCCCCCCCC(=O)C,3.16,3.57,-1.91,calibration
+14,cyclohexanone,108-94-1,O=C1CCCCC1,0.54,0.9,-3.54,calibration
+15,ethyl acetate,141-78-6,CCOC(=O)C,0.46,0.71,-2.09,calibration
+16,propyl acetate,109-60-4,CCCOC(=O)C,1.01,1.29,-1.93,calibration
+17,ethanol,64-17-5,CCO,-0.26,-0.25,-3.54,calibration
+18,1-propanol,71-23-8,CCCO,0.17,0.32,-3.45,calibration
+19,2-propanol,67-63-0,CC(O)C,-0.04,0.02,-3.44,calibration
+20,1-butanol,71-36-3,CCCCO,0.51,0.91,-3.36,calibration
+21,tert-butanol,75-65-0,CC(O)(C)C,0.16,0.4,-3.17,calibration
+22,1-hexanol,111-27-3,CCCCCCO,1.88,2.02,-3.13,calibration
+23,1-heptanol,111-70-6,CCCCCCCO,2.38,2.57,-3.01,calibration
+24,4-heptanol,589-55-9,CCCC(CCC)O,1.7,2.28,-3.0,calibration
+25,1-octanol,111-87-5,CCCCCCCCO,2.66,3.13,-2.89,calibration
+26,cyclopentanol,96-41-3,OC1CCCC1,0.52,0.82,-4.04,calibration
+27,cycloheptanol,502-41-0,OC1CCCCCC1,1.51,1.93,-3.98,calibration
+28,ethylene glycol,107-21-1,OCCO,-0.79,-1.36,-7.18,calibration
+29,2-butoxyethanol,111-76-2,CCCCOCCO,0.6,0.94,-4.68,calibration
+30,benzyl alcohol,100-51-6,OCc1ccccc1,1.14,1.14,-4.84,calibration
+31,p-xylene,106-42-3,Cc1ccc(cc1)C,2.98,3.11,-0.56,calibration
+32,chlorobenzene,108-90-7,Clc1ccccc1,2.91,2.78,-0.71,calibration
+33,"1,2-dichlorobenzene",95-50-1,Clc1ccccc1Cl,3.64,3.36,-0.94,calibration
+34,"1,3-dichlorobenzene",541-73-1,Clc1cccc(c1)Cl,3.71,3.45,-0.68,calibration
+35,"1,4-dichlorobenzene",106-46-7,Clc1ccc(cc1)Cl,3.57,3.44,-0.74,calibration
+36,"1,2,3-trichlorobenzene",87-61-6,Clc1c(Cl)cccc1Cl,4.19,4.07,-1.03,calibration
+37,"1,2,4-trichlorobenzene",120-82-1,Clc1ccc(c(c1)Cl)Cl,4.2,4.07,-0.84,calibration
+38,"1,2,3,5-tetrachlorobenzene",634-90-2,Clc1cc(Cl)c(c(c1)Cl)Cl,4.77,4.59,-0.94,calibration
+39,"1,2,4,5-tetrachlorobenzene",95-94-3,Clc1cc(Cl)c(cc1Cl)Cl,4.73,4.58,-0.96,calibration
+40,pentachlorobenzene,608-93-5,Clc1cc(Cl)c(c(c1Cl)Cl)Cl,5.18,5.08,-1.33,calibration
+41,hexachlorobenzene,118-74-1,Clc1c(Cl)c(Cl)c(c(c1Cl)Cl)Cl,5.64,5.62,-1.31,calibration
+42,"2,4,5-trichlorotoluene",6639-30-1,Clc1cc(Cl)c(cc1C)Cl,4.72,4.59,-0.83,calibration
+43,"1,4-dibromobenzene",106-37-6,Brc1ccc(cc1)Br,4.3,3.85,-1.22,calibration
+44,"2 ,2',5,5'-tetrachlorobiphenyl (PCB 52)",35693-99-3,Clc1ccc(cc1c1cc(Cl)ccc1Cl)Cl,5.94,5.61,-2.49,calibration
+45,"2 ,2',4,5',6-pentachlorobiphenyl (PCB 103)",60145-21-3,Clc1ccc(c(c1)c1c(Cl)cc(cc1Cl)Cl)Cl,6.32,5.91,-2.48,calibration
+46,"2 ,2',4,6,6'-pentachlorobiphenyl (PCB 104)",56558-16-8,Clc1cc(Cl)c(c(c1)Cl)c1c(Cl)cccc1Cl,6.13,5.83,-2.4,calibration
+47,"2 ,2',3,3',6,6'-hexachlorobiphenyl (PCB 136)",38411-22-2,Clc1ccc(c(c1c1c(Cl)ccc(c1Cl)Cl)Cl)Cl,6.5,6.39,-2.67,calibration
+48,"2 ,2',3,4,4',5,6'-heptachlorobiphenyl (PCB 182)",60145-23-5,Clc1cc(Cl)c(c(c1)Cl)c1cc(Cl)c(c(c1Cl)Cl)Cl,6.83,6.93,-2.94,calibration
+49,phenanthrene,85-01-8,c1ccc2c(c1)c1ccccc1cc2,4.95,4.41,-3.3,calibration
+50,pyrene,129-00-0,c1cc2ccc3c4c2c(c1)ccc4ccc3,5.71,4.58,-4.51,calibration
+51,benzo[a]anthracene,56-55-3,c1ccc2c(c1)cc1c(c2)ccc2c1cccc2,6.44,5.62,-4.83,calibration
+52,chrysene,218-01-9,c1ccc2c(c1)c1ccc3c(c1cc2)cccc3,6.4,5.6,-4.91,calibration
+53,benzo[b]fluoranthene,205-99-2,c1ccc2c(c1)c1cc3ccccc3c3c1c2ccc3,7.11,6.1,-5.73,calibration
+54,benzo[k]fluoranthene,207-08-9,c1ccc2c(c1)cc1c(c2)c2c3c1cccc3ccc2,7.13,6.21,-5.56,calibration
+55,benzo[a]pyrene,50-32-8,c1ccc2c(c1)c1ccc3c4c1c(c2)ccc4ccc3,7.19,5.78,-6.3,calibration
+56,benzo[ghi]perylene,191-24-2,c1cc2ccc3c4c2c(c1)c1cccc2c1c4c(cc3)cc2,7.78,6.83,-6.59,calibration
+57,"dibenz[a,h]anthracene",53-70-3,c1ccc2c(c1)c1cc3ccc4c(c3cc1cc2)cccc4,7.72,6.8,-6.41,calibration
+58,"indeno[1,2,3-cd]pyrene",193-39-5,c1ccc2c(c1)c1cc3cccc4c3c3c1c2ccc3cc4,7.86,6.65,-6.23,calibration
+59,nitrobenzene,98-95-3,O=N(=O)c1ccccc1,2.01,1.91,-2.99,calibration
+60,2-nitrotoluene,88-72-2,O=N(=O)c1ccccc1C,2.41,2.39,-2.78,calibration
+61,quinoline,91-22-5,c1ccc2c(c1)nccc2,1.67,1.97,-4.0,calibration
+62,diethylphthalate,84-66-2,CCOC(=O)c1ccccc1C(=O)OCC,1.77,2.37,-5.49,calibration
+63,dibutylphthalate,84-74-2,CCCCOC(=O)c1ccccc1C(=O)OCCCC,3.87,4.58,-4.83,calibration
+64,phenol,108-95-2,Oc1ccccc1,1.96,1.43,-4.75,calibration
+65,2-methylphenol,95-48-7,Cc1ccccc1O,2.45,1.99,-4.3,calibration
+66,4-methylphenol,106-44-5,Cc1ccc(cc1)O,2.35,1.97,-4.6,calibration
+67,4-ethylphenol,123-07-9,CCc1ccc(cc1)O,2.78,2.31,-4.62,calibration
+68,2-n-propylphenol,644-35-9,CCCc1ccccc1O,3.13,2.77,-4.22,calibration
+69,4-n-propylphenol,645-56-7,CCCc1ccc(cc1)O,2.92,2.84,-4.49,calibration
+70,"3,4,5-trimethylphenol",527-54-8,Oc1cc(C)c(c(c1)C)C,2.66,2.76,-5.01,calibration
+71,4-n-butylphenol,1638-22-8,CCCCc1ccc(cc1)O,3.13,3.38,-4.35,calibration
+72,2-sec-butylphenol,89-72-5,CCC(c1ccccc1O)C,3.47,2.95,-4.21,calibration
+73,2-tert-butylphenol,88-18-6,Oc1ccccc1C(C)(C)C,3.51,2.95,-4.17,calibration
+74,4-tert-butylphenol,98-54-4,CC(c1ccc(cc1)O)(C)C,3.48,3.13,-4.32,calibration
+75,4-tert-amylphenol,80-46-6,CCC(c1ccc(cc1)O)(C)C,3.54,3.62,-4.3,calibration
+76,2-phenylphenol,90-43-7,Oc1ccccc1c1ccccc1,3.43,3.02,-6.69,calibration
+77,bisphenol A,80-05-7,CC(c1ccc(cc1)O)(c1ccc(cc1)O)C,3.92,3.44,-10.56,calibration
+78,2-chlorophenol,95-57-8,Oc1ccccc1Cl,2.76,1.93,-3.63,calibration
+79,3-chlorophenol,108-43-0,Oc1cccc(c1)Cl,2.78,2.42,-4.87,calibration
+80,4-chlorophenol,106-48-9,Oc1ccc(cc1)Cl,2.73,2.19,-5.13,calibration
+81,4-chloro-3-methylphenol,59-50-7,Oc1ccc(c(c1)C)Cl,3.32,2.77,-4.92,calibration
+82,"2,6-dichlorophenol",87-65-0,Clc1cccc(c1O)Cl,2.86,2.82,-3.68,calibration
+83,"2,4,5-trichlorophenol",95-95-4,Clc1cc(Cl)c(cc1O)Cl,4.46,3.78,-4.32,calibration
+84,"2,4,6-trichlorophenol",88-06-2,Clc1cc(Cl)c(c(c1)Cl)O,3.8,3.76,-4.1,calibration
+85,"3,4,5-trichlorophenol",609-19-8,Oc1cc(Cl)c(c(c1)Cl)Cl,4.71,4.35,-5.08,calibration
+86,"2,3,4,5-tetrachlorophenol",4901-51-3,Clc1c(O)cc(c(c1Cl)Cl)Cl,4.76,4.3,-4.26,calibration
+87,pentachlorophenol,87-86-5,Clc1c(O)c(Cl)c(c(c1Cl)Cl)Cl,5.1,5.27,-3.92,calibration
+88,4-fluorophenol,371-41-5,Oc1ccc(cc1)F,2.19,1.63,-4.67,calibration
+89,4-iodophenol,540-38-5,Oc1ccc(cc1)I,2.55,2.66,-5.41,calibration
+90,3-nitrophenol,554-84-7,Oc1cccc(c1)N(=O)=O,2.56,1.93,-6.99,calibration
+91,4-nitrophenol,100-02-7,Oc1ccc(cc1)N(=O)=O,2.72,1.68,-7.65,calibration
+92,"2,4-dinitrophenol",51-28-5,O=N(=O)c1ccc(c(c1)N(=O)=O)O,2.67,1.57,-5.56,calibration
+93,"2,6-dinitrophenol",573-56-8,Oc1c(cccc1N(=O)=O)N(=O)=O,2.03,1.15,-6.7,calibration
+94,"2-sec-butyl-4,6-dinitrophenol",88-85-7,CCC(c1cc(cc(c1O)N(=O)=O)N(=O)=O)C,3.73,3.66,-5.32,calibration
+95,4-cyanophenol,767-00-0,N#Cc1ccc(cc1)O,2.11,1.44,-7.38,calibration
+96,aniline,62-53-3,Nc1ccccc1,1.63,1.18,-4.16,calibration
+97,"3,4-dimethylaniline",95-64-7,Nc1ccc(c(c1)C)C,2.11,2.08,-4.18,calibration
+98,3-nitroaniline,99-09-2,Nc1cccc(c1)N(=O)=O,2.17,1.56,-6.42,calibration
+99,"N,N-dimethylaniline",121-69-7,CN(c1ccccc1)C,2.33,2.37,-2.65,calibration
+100,estrone,53-16-7,Oc1ccc2c(c1)CC[C@@H]1[C@@H]2CC[C@]2([C@H]1CCC2=O)C,3.59,3.46,-10.42,calibration
+101,estradiol,50-28-2,Oc1ccc2c(c1)CC[C@@H]1[C@@H]2CC[C@]2([C@H]1CC[C@@H]2O)C,3.33,3.97,-11.31,calibration
+102,estriol,50-27-1,Oc1ccc2c(c1)CC[C@@H]1[C@@H]2CC[C@]2([C@H]1C[C@H]([C@@H]2O)O)C,1.96,1.5,-17.17,calibration
+103,progesterone,57-83-0,O=C1CC[C@]2(C(=C1)CC[C@@H]1[C@@H]2CC[C@]2([C@H]1CC[C@@H]2C(=O)C)C)C,3.28,3.27,-10.87,calibration
+104,diazepam,439-14-5,Clc1ccc2c(c1)C(=NCC(=O)N2C)c1ccccc1,2.99,3.24,-8.59,calibration
+105,lidocaine,137-58-6,CCN(CC(=O)Nc1c(C)cccc1C)CC,2.15,2.57,-7.52,calibration
+106,diclofenac,15307-86-5,OC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl,4.45,4.6,-9.14,calibration
+107,ibuprofen,15687-27-1,CC(Cc1ccc(cc1)C(C(=O)O)C)C,3.8,3.9,-5.68,calibration
+108,salicylic acid,69-72-7,OC(=O)c1ccccc1O,2.55,2.16,-5.4,calibration

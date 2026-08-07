@@ -1,0 +1,36 @@
+source_row,compound,log_kow,log_kaw,observed_log_kp,reported_prediction,role
+2,2-nitro-p-phenylenediamine,0.54,-8.9,-6.66,-6.41,holdout_validation
+3,4-butylphenol,3.46,-4.44,-4.47,-4.44,holdout_validation
+4,4-chloro-3-methylphenol,2.79,-4.78,-4.34,-4.8,holdout_validation
+5,4-cyanophenol,1.47,-7.35,-5.53,-5.76,holdout_validation
+6,"5,5-diethylbarbituric acid",1.0,-8.59,-7.29,-6.15,holdout_validation
+7,5-ethyl-5-butylbarbituric acid,1.72,-8.58,-7.05,-5.81,holdout_validation
+8,acetic acid,-0.16,-4.89,-6.08,-6.2,holdout_validation
+9,aniline,1.32,-4.28,-4.94,-5.42,holdout_validation
+10,benzyl nicotinate,2.6,-6.27,-4.87,-5.09,holdout_validation
+11,C6H5(CH2)2COOH,1.84,-6.59,-4.93,-5.49,holdout_validation
+12,C6H5COOH,1.74,-5.1,-4.91,-5.33,holdout_validation
+13,catechol,1.06,-7.28,-5.87,-5.95,holdout_validation
+14,chlorodibromomethane,2.22,-1.51,-4.37,-4.62,holdout_validation
+15,codeine,1.35,-13.18,-6.57,-6.61,holdout_validation
+16,dexamethasone,2.04,-18.61,-7.27,-7.02,holdout_validation
+17,estradiol,3.85,-11.26,-5.61,-5.18,holdout_validation
+18,estrone,3.41,-10.5,-5.52,-5.28,holdout_validation
+19,ethylbenzene,3.18,-0.52,-3.0,-4.04,holdout_validation
+20,famotidine,-0.63,-20.73,-8.15,-8.55,holdout_validation
+21,fentanyl,3.85,-10.82,-5.81,-5.12,holdout_validation
+22,fluocinonide,3.1,-16.78,-6.33,-6.27,holdout_validation
+23,heptan-1-ol,2.52,-2.93,-4.57,-4.68,holdout_validation
+24,heptanoic acid,2.46,-4.2,-5.26,-4.88,holdout_validation
+25,hydrocortisone hydroxyhexanoate,2.63,-21.79,-6.6,-7.17,holdout_validation
+26,indomethacin,4.52,-10.99,-5.39,-4.82,holdout_validation
+27,methylphenylether,2.19,-1.94,-4.68,-4.7,holdout_validation
+28,morphine,0.89,-12.65,-7.24,-6.75,holdout_validation
+29,nicotine,1.11,-5.84,-5.34,-5.73,holdout_validation
+30,o-cresol,2.13,-4.33,-4.88,-5.05,holdout_validation
+31,pentan-1-ol,1.45,-3.18,-5.3,-5.21,holdout_validation
+32,phenol,1.55,-4.81,-5.27,-5.39,holdout_validation
+33,propan-1-ol,0.38,-3.44,-5.93,-5.75,holdout_validation
+34,testosterone,3.32,-11.24,-5.54,-5.42,holdout_validation
+35,butan-2-one,0.31,-2.76,-5.42,-5.69,holdout_validation
+36,iso-thymol,3.34,-4.6,-4.84,-4.52,holdout_validation

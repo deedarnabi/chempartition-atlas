@@ -1,0 +1,246 @@
+source_row,compound,casrn,smiles,observed_log_klw,log_kow,log_kaw,role
+2,"1,1,1,2-Tetrachloroethane",630-20-6,ClCC(Cl)(Cl)Cl,2.85,2.84,-0.97,calibration
+3,"1,1,1-Trichloroethane",71-55-6,CC(Cl)(Cl)Cl,2.66,2.45,-0.08,calibration
+4,"1,1,2,2-Tetrachloroethane",79-34-5,ClC(C(Cl)Cl)Cl,2.46,2.58,-1.74,calibration
+5,"1,1-Dichloroethane",75-34-3,CC(Cl)Cl,1.74,1.81,-0.77,calibration
+6,"1,2,4-Trifluorobenzene",367-23-7,Fc1ccc(c(c1)F)F,2.67,2.31,-0.38,calibration
+7,"1,2,4-Trimethylbenzene",95-63-6,Cc1ccc(c(c1)C)C,3.43,3.55,-0.72,calibration
+8,"1,2-Dibromoethane",106-93-4,BrCCBr,1.67,1.9,-1.91,calibration
+9,"1,2-Dichlorobenzene",95-50-1,Clc1ccccc1Cl,3.71,3.36,-0.94,calibration
+10,"1,2-Dichloroethane",107-06-2,ClCCCl,1.6,1.68,-1.25,calibration
+11,"1,2-Dichloropropane",78-87-5,ClCC(Cl)C,1.99,1.96,-0.92,calibration
+12,"1,2-Difluorobenzene",367-11-3,Fc1ccccc1F,2.62,2.28,-0.45,calibration
+13,"1,3,5-Trifluorobenzene",372-38-3,Fc1cc(F)cc(c1)F,2.93,2.53,0.13,calibration
+14,"1,3,5-Trimethylbenzene",108-67-8,Cc1cc(C)cc(c1)C,3.49,3.56,-0.59,calibration
+15,"1,3-Dichlorobenzene",541-73-1,Clc1cccc(c1)Cl,3.84,3.45,-0.68,calibration
+16,"1,4-Difluorobenzene",540-36-3,Fc1ccc(cc1)F,2.58,2.29,-0.35,calibration
+17,1-Bromo-2-chloroethane,107-04-0,ClCCBr,2.07,1.96,-1.34,calibration
+18,1-Butanol,71-36-3,CCCCO,0.02,0.91,-3.36,calibration
+19,1-Chloropentane,543-59-9,CCCCCCl,3.48,3.07,0.11,calibration
+20,1-Chloropropane,540-54-5,CCCCl,2.22,1.95,-0.12,calibration
+21,1-Hexanol,111-27-3,CCCCCCO,1.36,2.02,-3.13,calibration
+22,1-Propanol,71-23-8,CCCO,-0.48,0.32,-3.45,calibration
+23,"2,2-Dimethylbutane",75-83-2,CCC(C)(C)C,3.79,3.65,1.89,calibration
+24,"2,3,4-Trimethylpentane",565-75-3,CC(C(C)C)C(C)C,5.05,4.82,2.07,calibration
+25,2-Butoxyethanol,111-76-2,CCCCOCCO,-0.21,0.94,-4.68,calibration
+26,2-Chloropropane,75-29-6,CC(Cl)C,2.03,1.86,0.0,calibration
+27,2-Ethoxyethanol,110-80-5,OCCOCC,-1.27,-0.17,-4.93,calibration
+28,2-Fluoropropane,420-26-8,CC(F)C,1.38,1.33,0.33,calibration
+29,2-Heptanone,110-43-0,CCCCCC(=O)C,1.81,1.92,-2.27,calibration
+30,2-Hexanone,591-78-6,CCCCC(=O)C,1.19,1.37,-2.41,calibration
+31,2-Isopropoxyethanol,109-59-1,OCCOC(C)C,-1.16,0.11,-4.78,calibration
+32,2-Methoxyethanol,109-86-4,COCCO,-1.67,-0.68,-5.18,calibration
+33,2-Methyl-1-propanol,78-83-1,OCC(C)C,-0.06,0.87,-3.21,calibration
+34,2-Methyl-2-propanol,75-65-0,CC(O)(C)C,-0.73,0.4,-3.17,calibration
+35,2-Methylpentane,107-83-5,CCCC(C)C,3.99,3.72,1.82,calibration
+36,2-Nitropropane,79-46-9,CC(N(=O)=O)C,0.61,0.74,-2.3,calibration
+37,2-Pentanone,107-87-9,CCCC(=O)C,0.65,0.8,-2.51,calibration
+38,2-Propanol,67-63-0,CC(O)C,-0.82,0.02,-3.44,calibration
+39,3-Methyl-1-butanol,137-32-6,CCC(CO)C,0.41,1.46,-3.13,calibration
+40,3-Methylhexane,589-34-4,CCCC(CC)C,4.61,4.29,1.92,calibration
+41,3-Methylpentane,96-14-0,CCC(CC)C,4.07,3.75,1.78,calibration
+42,3-Pentanone,96-22-0,CCC(=O)CC,0.56,0.86,-2.5,calibration
+43,4-Methyl-2-pentanone,108-10-1,CC(CC(=O)C)C,1.05,1.33,-2.25,calibration
+44,Acetone,67-64-1,CC(=O)C,-0.32,-0.3,-2.81,calibration
+45,Benzene,71-43-2,c1ccccc1,2.12,2.05,-0.68,calibration
+46,Bromochloromethane,74-97-5,ClCBr,1.49,1.37,-1.17,calibration
+47,2-Butanone,78-93-3,CCC(=O)C,0.18,0.23,-2.69,calibration
+48,Butane,106-97-8,CCCC,3.03,2.65,1.53,calibration
+49,Butyl acetate,123-86-4,CCCCOC(=O)C,1.59,1.86,-1.83,calibration
+50,Carbon tetrachloride,56-23-5,ClC(Cl)(Cl)Cl,3.18,2.8,0.33,calibration
+51,"1,2-Dichlorotetrafluoroethane",76-14-2,FC(C(Cl)(F)F)(Cl)F,3.0,2.58,1.6,calibration
+52,"1,1,2,2,3,3,4,4-Octafluorobutane",377-36-6,FC(C(C(C(F)F)(F)F)(F)F)F,2.5,2.27,0.52,calibration
+53,"1,1,2,2,3,3-Hexafluoropropane",680-00-2,FC(C(C(F)F)(F)F)F,1.49,1.48,0.45,calibration
+54,"1,1,2,2-Tetrafluoroethane",359-35-3,FC(C(F)F)F,0.92,0.85,0.13,calibration
+55,"1,1-Difluoroethane",75-37-6,CC(F)F,0.91,0.7,-0.06,calibration
+56,Halothane,151-67-7,ClC(C(F)(F)F)Br,2.28,2.4,-0.05,calibration
+57,"1,3-Difluoropropane",462-39-5,FCCCF,0.66,0.76,-1.21,calibration
+58,Enflurane,13838-16-9,FC(OC(C(Cl)F)(F)F)F,2.03,2.03,0.03,calibration
+59,Isoflurane,26675-46-7,FC(OC(C(F)(F)F)Cl)F,1.99,1.88,-0.01,calibration
+60,Desflurane,57041-67-5,FC(OC(C(F)(F)F)F)F,1.88,1.76,0.73,calibration
+61,Sevoflurane,28523-86-6,FCOC(C(F)(F)F)C(F)(F)F,1.87,1.91,0.4,calibration
+62,Chlorobenzene,108-90-7,Clc1ccccc1,2.73,2.78,-0.71,calibration
+63,Chlorodibromomethane,124-48-1,ClC(Br)Br,2.12,2.18,-1.49,calibration
+64,Chloroethane,75-00-3,CCCl,1.58,1.39,-0.22,calibration
+65,Chloroform,67-66-3,ClC(Cl)Cl,2.02,2.11,-0.69,calibration
+66,"cis-1,2-Dichloroethene",156-59-2,Cl/C=C\Cl,1.59,1.76,-0.98,calibration
+67,Cycloheptane,291-64-5,C1CCCCCC1,4.82,4.17,1.12,calibration
+68,Cyclohexane,110-82-7,C1CCCCC1,4.05,3.51,1.12,calibration
+69,Cyclopentane,287-92-3,C1CCCC1,3.5,2.96,0.99,calibration
+70,Dibromethane,74-95-3,BrCBr,1.76,1.72,-1.51,calibration
+71,Dichloromethane,75-09-2,ClCCl,1.28,1.41,-0.91,calibration
+72,Difluoromethane,75-10-5,FCF,0.53,0.17,-0.18,calibration
+73,Divinyl ether,109-93-3,C=COC=C,1.69,1.65,-0.05,calibration
+74,Ethane,74-84-0,CC,1.73,1.49,1.35,calibration
+75,Ethanol,64-17-5,CCO,-1.14,-0.25,-3.54,calibration
+76,Ethene,74-85-1,C=C,0.84,0.92,0.79,calibration
+77,Ethyl acetate,141-78-6,CCOC(=O)C,0.46,0.71,-2.09,calibration
+78,Ethyl tert-butyl ether,637-92-3,CCOC(C)(C)C,1.37,1.72,-1.16,calibration
+79,Ethyl tert-pentyl ether,919-94-8,CCOC(CC)(C)C,1.93,2.19,-1.33,calibration
+80,Ethylbenzene,100-41-4,CCc1ccccc1,3.14,3.13,-0.46,calibration
+81,Fluorobenzene,462-06-6,Fc1ccccc1,2.41,2.16,-0.54,calibration
+82,Fluoroethane,353-36-6,CCF,0.62,0.73,0.14,calibration
+83,Fluorochloromethane,593-70-4,FCCl,0.77,0.69,-0.6,calibration
+84,Hexafluorobenzene,392-56-3,Fc1c(F)c(F)c(c(c1F)F)F,2.45,2.51,0.35,calibration
+85,Hexane,110-54-3,CCCCCC,4.11,3.79,1.74,calibration
+86,Isobutyl acetate,110-19-0,CC(COC(=O)C)C,1.6,1.75,-1.77,calibration
+87,Isopropyl acetate,108-21-4,CC(OC(=O)C)C,1.02,1.15,-1.84,calibration
+88,Isopropylbenzene,98-82-8,CC(c1ccccc1)C,3.52,3.6,-0.26,calibration
+89,Methoxyflurane,76-38-0,COC(C(Cl)Cl)(F)F,2.11,2.52,-0.82,calibration
+90,Methane,74-82-8,C,0.75,0.8,1.38,calibration
+91,Methyl acetate,79-20-9,COC(=O)C,-0.02,0.17,-2.3,calibration
+92,Methyl chloride,74-87-3,CCl,0.8,0.85,-0.3,calibration
+93,Methylcyclopentane,96-37-7,CC1CCCC1,4.0,3.45,1.19,calibration
+94,m-Xylene,108-38-3,Cc1cccc(c1)C,3.16,3.11,-0.56,calibration
+95,o-Xylene,95-47-6,Cc1ccccc1C,3.12,3.1,-0.69,calibration
+96,Pentachloroethane,76-01-7,ClC(C(Cl)(Cl)Cl)Cl,2.93,3.42,-1.18,calibration
+97,Pentafluorobenzene,363-72-4,Fc1cc(F)c(c(c1F)F)F,2.31,2.36,-0.1,calibration
+98,Pentane,109-66-0,CCCCC,3.49,3.23,1.63,calibration
+99,p-Methylstyrene,622-97-9,C=Cc1ccc(cc1)C,3.21,3.34,-0.95,calibration
+100,Propane,74-98-6,CCC,2.35,2.07,1.44,calibration
+101,Propyl acetate,109-60-4,CCCOC(=O)C,1.02,1.29,-1.93,calibration
+102,Propylbenzene,103-65-1,CCCc1ccccc1,3.65,3.68,-0.3,calibration
+103,Tetrachloroethene,127-18-4,ClC(=C(Cl)Cl)Cl,3.57,3.28,0.09,calibration
+104,tridecane,629-50-5,CCCCCCCCCCCCC,8.16,7.68,2.56,calibration
+105,triethylamine,121-44-8,CCN(CC)CC,1.04,1.25,-2.34,calibration
+106,alpha-pinene,80-56-8,CC1=CCC2CC1C2(C)C,4.58,4.61,0.85,calibration
+107,"1,2-dimethoxyethane",110-71-4,COCCOC,-0.33,0.09,-3.37,calibration
+108,"1,4-dioxane",123-91-1,O1CCOCC1,-0.24,-0.04,-3.73,calibration
+109,1-heptanol,111-70-6,CCCCCCCO,1.84,2.57,-3.01,calibration
+110,3-methylpyridine,108-99-6,Cc1cccnc1,0.84,0.86,-3.38,calibration
+111,4-methylpyridine,108-89-4,Cc1ccncc1,0.82,0.82,-3.45,calibration
+112,benzyl alcohol,100-51-6,OCc1ccccc1,0.12,1.14,-4.84,calibration
+113,bromobenzene,108-86-1,Brc1ccccc1,3.27,2.89,-1.03,calibration
+114,butyl propanoate,590-01-2,CCCCOC(=O)CC,2.35,2.4,-1.72,calibration
+115,butylbenzene,104-51-8,CCCCc1ccccc1,4.13,4.22,-0.2,calibration
+116,"1,1-difluoro-2-chloroethene",359-10-4,ClC=C(F)F,1.63,1.45,0.4,calibration
+117,"bis-(2,2,2-trifluoroethyl)ether",333-36-8,FC(COCC(F)(F)F)(F)F,1.92,1.69,-0.09,calibration
+118,cyclopentanone,120-92-3,O=C1CCCC1,0.39,0.45,-3.43,calibration
+119,difluorochloromethane,75-45-6,FC(Cl)F,0.72,0.9,0.12,calibration
+120,diisopropyl ether,108-20-3,CC(OC(C)C)C,1.29,1.72,-1.08,calibration
+121,dimethylacetamide,127-19-5,CC(=O)N(C)C,-1.25,-0.76,-5.69,calibration
+122,dimethylformamide,68-12-2,O=CN(C)C,-1.57,-1.1,-5.55,calibration
+123,di-n-butyl ether,142-96-1,CCCCOCCCC,3.14,3.24,-0.7,calibration
+124,ethyl formate,109-94-4,CCOC=O,0.16,0.35,-1.97,calibration
+125,ethyl propanoate,105-37-3,CCOC(=O)CC,1.13,1.32,-1.89,calibration
+126,fluorotrichloromethane,75-69-4,FC(Cl)(Cl)Cl,2.28,2.13,0.43,calibration
+127,methyl formate,107-31-3,COC=O,-0.48,-0.26,-2.1,calibration
+128,methylcyclohexane,108-87-2,CC1CCCCC1,4.54,4.0,1.3,calibration
+129,nitroethane,79-24-3,CCN(=O)=O,0.45,0.26,-2.78,calibration
+130,nitromethane,75-52-5,CN(=O)=O,-0.02,-0.28,-2.98,calibration
+131,"N,N-dimethylaniline",121-69-7,CN(c1ccccc1)C,2.29,2.37,-2.65,calibration
+132,pentadecane,629-62-9,CCCCCCCCCCCCCCC,9.31,8.8,2.8,calibration
+133,piperidine,110-89-4,C1CCCNC1,1.01,0.67,-3.87,calibration
+134,propyl bromide,106-94-5,CCCBr,2.47,2.19,-0.28,calibration
+135,propyl formate,110-74-7,CCCOC=O,0.87,0.99,-1.83,calibration
+136,pyridine,110-86-1,c1cccnc1,0.15,0.29,-3.41,calibration
+137,tetradecane,629-59-4,CCCCCCCCCCCCCC,8.74,8.24,2.68,calibration
+138,tetrahydrofuran,109-99-9,C1CCCO1,0.62,0.58,-2.5,calibration
+139,halopropane,679-84-5,BrCC(C(F)F)(F)F,2.91,2.65,0.28,calibration
+140,Cyclooctane,292-64-8,C1CCCCCCC1,5.34,4.78,1.18,calibration
+141,Octan-1-ol,111-87-5,CCCCCCCCO,2.46,3.13,-2.89,calibration
+142,Nonan-1-ol,143-08-8,CCCCCCCCCO,3.01,3.69,-2.77,calibration
+143,Hexanal,66-25-1,CCCCCC=O,1.92,1.65,-2.09,calibration
+144,Heptanal,111-71-7,CCCCCCC=O,2.46,2.21,-1.97,calibration
+145,Nonanal / n-Nonyl Aldehyde,124-19-6,CCCCCCCCC=O,3.42,3.31,-1.73,calibration
+146,1-Chloroheptane,629-06-1,CCCCCCCCl,4.37,4.21,0.32,calibration
+147,1-Hexene,592-41-6,CCCCC=C,3.51,3.29,1.17,calibration
+148,1-Heptene,592-76-7,CCCCCC=C,4.04,3.84,1.3,calibration
+149,1-Octene,111-66-0,CCCCCCC=C,4.6,4.39,1.41,calibration
+150,1-Nonene,124-11-8,CCCCCCCC=C,5.15,4.95,1.53,calibration
+151,1-Decene,872-05-9,CCCCCCCCC=C,5.64,5.49,1.67,calibration
+152,"1,2,4-Trichlorobenzene",120-82-1,Clc1ccc(c(c1)Cl)Cl,4.17,4.07,-0.84,calibration
+153,Dipentyl ether,693-65-2,CCCCCOCCCCC,4.16,4.330133,-0.43944,calibration
+154,2-octanone,111-13-7,CCCCCCC(=O)C,2.31,2.47,-2.15,calibration
+155,2-nonanone,821-55-6,CCCCCCCC(=O)C,2.79,3.01,-2.02,calibration
+156,1-Nitrobutane,627-05-4,CCCCN(=O)=O,1.53,1.51,-2.27,calibration
+157,1-Nitrohexane,646-14-0,CCCCCCN(=O)=O,2.58,2.617842,-2.03157,calibration
+158,4-Ethylpyridine,536-75-4,CCc1ccncc1,1.14,1.33,-3.38,calibration
+159,1-Chloro-4-nitrobenzene,100-00-5,Clc1ccc(cc1)N(=O)=O,2.38,2.53,-2.94,calibration
+160,Nitrobenzene,98-95-3,O=N(=O)c1ccccc1,1.92,1.91,-2.99,calibration
+161,2-Nitrotoluene,88-72-2,O=N(=O)c1ccccc1C,2.4,2.39,-2.78,calibration
+162,"2,6-Dinitrotoluene",606-20-2,Cc1c(cccc1N(=O)=O)N(=O)=O,1.94,2.157397,-4.69323,calibration
+163,"1,4-Dimethoxybenzene",150-78-7,COc1ccc(cc1)OC,2.12,2.062516,-3.49134,calibration
+164,4-Chlorophenol,106-48-9,Oc1ccc(cc1)Cl,1.51,2.19,-5.13,calibration
+165,Ethyl benzoate,93-89-0,CCOC(=O)c1ccccc1,2.59,2.66,-2.75,calibration
+166,Indole,120-72-9,c1ccc2c(c1)[nH]cc2,1.99,2.486724,-4.55008,calibration
+167,2-Ethyl-1-hexanol,104-76-7,CCCCC(CO)CC,2.04,3.093435,-2.73967,calibration
+168,3-Ethyl-3-hexanol,597-76-2,CCCC(CC)(CC)O,1.7,2.76,-2.85,calibration
+169,4-Ethyl-3-hexanol,19780-44-0,CCC(C(CC)O)CC,1.92,2.72,-2.85,calibration
+170,3-Ethyl-3-pentanol,597-49-9,CCC(CC)(CC)O,1.13,2.083716,-3.18606,calibration
+171,"2,4-Dinitrotoluene",121-14-2,O=N(=O)c1ccc(c(c1)N(=O)=O)C,2.34,1.42,-5.88,calibration
+172,Hexachloroethane,67-72-1,ClC(C(Cl)(Cl)Cl)(Cl)Cl,3.71,4.12,-0.21,calibration
+173,hexadecane,544-76-3,CCCCCCCCCCCCCCCC,9.88,9.35,2.91,calibration
+174,isopropyl bromide,75-26-3,CC(Br)C,2.28,2.09,-0.16,calibration
+175,beta-pinene,127-91-3,C=C1CCC2CC1C2(C)C,4.11,4.27,0.27,calibration
+176,vinyl chloride,75-01-4,ClC=C,1.58,1.37,0.08,calibration
+177,formic acid,64-18-6,OC=O,-1.69,-0.55,-5.27,calibration
+178,3-carene,13466-78-9,CC1=CCC2C(C1)C2(C)C,4.71,4.71,0.62,calibration
+179,vinyl bromide,593-60-2,BrC=C,1.34,1.45,-0.34,calibration
+180,4-Chloroaniline,106-47-8,Nc1ccc(cc1)Cl,1.62,1.99,-4.31,calibration
+181,allyl chloride,107-05-1,ClCC=C,1.84,1.76,-0.27,calibration
+182,Styrene,100-42-5,C=Cc1ccccc1,2.68,2.83,-0.95,calibration
+183,Octane,111-65-9,CCCCCCCC,5.27,4.9,1.98,calibration
+184,3-Chlorophenol,108-43-0,Oc1cccc(c1)Cl,1.66,2.42,-4.87,calibration
+185,Benzyl acetate,140-11-4,CC(=O)OCc1ccccc1,1.7,1.690335,-4.08968,calibration
+186,4-bromophenol,106-41-2,Oc1ccc(cc1)Br,1.61,2.38,-5.31,calibration
+187,4-Iodoaniline,540-37-4,Nc1ccc(cc1)I,2.19,2.137554,-5.13918,calibration
+188,"N,N-Diethylaniline",91-66-7,CCN(c1ccccc1)CC,3.17,3.396228,-2.08197,calibration
+189,4-iodophenol,540-38-5,Oc1ccc(cc1)I,2.29,2.66,-5.41,calibration
+190,"1,3-Dinitrobenzene",99-65-0,O=N(=O)c1cccc(c1)N(=O)=O,1.42,1.57,-5.13,calibration
+191,Anthracene,120-12-7,c1ccc2c(c1)cc1c(c2)cccc1,4.83,4.24,-3.47,calibration
+192,Pyrene,129-00-0,c1cc2ccc3c4c2c(c1)ccc4ccc3,5.26,4.58,-4.51,calibration
+193,Acenaphthene,83-32-9,c1cc2cccc3c2c(c1)CC3,3.97,3.92,-2.55,calibration
+194,phenol,108-95-2,Oc1ccccc1,-0.16,1.43,-4.75,calibration
+195,carbon disulfide,75-15-0,S=C=S,2.46,2.07,0.02,calibration
+196,acetylene,74-86-2,C#C,-0.63,0.25,-0.32,calibration
+197,methanal,50-00-0,C=O,-0.41,-0.83,-2.14,calibration
+198,1-Propanethiol,107-03-9,CCCS,1.93,1.85,-0.82,calibration
+199,1-Butanethiol,109-79-5,CCCCS,2.53,2.37,-0.67,calibration
+200,1-Hexanethiol,111-31-9,CCCCCCS,4.02,3.49,-0.44,calibration
+201,2-Hexanol,626-93-7,CCCCC(O)C,0.91,1.72,-3.11,calibration
+202,3-Hexanol,623-37-0,CCCC(CC)O,0.48,1.72,-3.12,calibration
+203,4-Heptanol,589-55-9,CCCC(CCC)O,1.67,2.28,-3.0,calibration
+204,4-Octanol,589-62-8,CCCCC(CCC)O,2.42,2.81,-2.86,calibration
+205,"2,2,2-Trifluoroethanol",75-89-8,OCC(F)(F)F,-0.55,0.27,-3.27,calibration
+206,"1,1,1-Trifluoro-2-propanol",374-01-6,CC(C(F)(F)F)O,-0.05,0.76,-2.8,calibration
+207,"2,2,3,3-Tetrafluoro-1-propanol",76-37-9,OCC(C(F)F)(F)F,-0.1,1.39,-3.27,calibration
+208,"2,2,3,3,3-Pentafluoro-1-propanol",422-05-9,OCC(C(F)(F)F)(F)F,0.34,1.5,-2.23,calibration
+209,"1,1,1,3,3,3-Hexafluoro-2-propanol",920-66-1,OC(C(F)(F)F)C(F)(F)F,0.76,1.36,-2.75,calibration
+210,"1,1,1,3,3,3-Hexafluoro-2-methyl-2-propanol",1515-14-6,CC(C(F)(F)F)(C(F)(F)F)O,1.1,2.16,-1.63,calibration
+211,"2,2,3,4,4,4-Hexafluoro-1-butanol",382-31-0,OCC(C(C(F)(F)F)F)(F)F,0.66,1.99,-2.8,calibration
+212,2-Butanol,78-92-2,CCC(O)C,-0.28,0.61,-3.35,calibration
+213,Triethyl phosphate,78-40-0,CCOP(=O)(OCC)OCC,0.22,0.67,-5.37,calibration
+214,PCB 28,7012-37-5,Clc1ccc(cc1)c1ccc(cc1Cl)Cl,5.83,5.42,-2.37,calibration
+215,PCB 31,16606-02-3,Clc1ccc(cc1)c1cc(Cl)ccc1Cl,5.83,5.4,-2.35,calibration
+216,PCB 44,41464-39-5,Clc1ccc(c(c1)c1cccc(c1Cl)Cl)Cl,6.01,5.68,-2.57,calibration
+217,PCB 49,41464-40-8,Clc1ccc(c(c1)Cl)c1cc(Cl)ccc1Cl,6.03,5.63,-2.51,calibration
+218,PCB 99,38380-01-7,Clc1ccc(c(c1)Cl)c1cc(Cl)c(cc1Cl)Cl,6.52,6.12,-2.72,calibration
+219,PCB 101,37680-73-2,Clc1ccc(c(c1)c1cc(Cl)c(cc1Cl)Cl)Cl,6.52,6.1,-2.7,calibration
+220,PCB 105,32598-14-4,Clc1ccc(cc1Cl)c1ccc(c(c1Cl)Cl)Cl,6.82,6.51,-2.9,calibration
+221,PCB 110,38380-03-9,Clc1cc(ccc1Cl)c1c(Cl)ccc(c1Cl)Cl,6.53,6.23,-2.84,calibration
+222,PCB 118,31508-00-6,Clc1cc(Cl)c(cc1c1ccc(c(c1)Cl)Cl)Cl,6.81,6.43,-2.81,calibration
+223,PCB 128,38380-07-3,Clc1c(ccc(c1Cl)Cl)c1ccc(c(c1Cl)Cl)Cl,6.97,6.75,-3.08,calibration
+224,PCB 138,35065-28-2,Clc1cc(Cl)c(cc1c1ccc(c(c1Cl)Cl)Cl)Cl,7.0,6.67,-2.99,calibration
+225,PCB 149,38380-04-0,Clc1cc(Cl)c(cc1c1c(Cl)ccc(c1Cl)Cl)Cl,6.83,6.49,-2.79,calibration
+226,PCB 151,52663-63-5,Clc1ccc(c(c1)c1c(Cl)c(Cl)cc(c1Cl)Cl)Cl,6.77,6.4,-2.69,calibration
+227,PCB 153,35065-27-1,Clc1cc(Cl)c(cc1c1cc(Cl)c(cc1Cl)Cl)Cl,7.03,6.59,-2.9,calibration
+228,PCB 156,38380-08-4,Clc1ccc(cc1Cl)c1cc(Cl)c(c(c1Cl)Cl)Cl,7.34,6.95,-3.06,calibration
+229,PCB 170,35065-30-6,Clc1c(Cl)ccc(c1Cl)c1cc(Cl)c(c(c1Cl)Cl)Cl,7.45,7.2,-3.23,calibration
+230,PCB 187,52663-68-0,Clc1cc(Cl)c(cc1c1c(Cl)c(Cl)cc(c1Cl)Cl)Cl,7.27,6.89,-2.89,calibration
+231,PCB 188,74487-85-7,Clc1cc(Cl)c(c(c1)Cl)c1c(Cl)c(Cl)cc(c1Cl)Cl,7.03,6.7,-2.68,calibration
+232,PCB 194,35694-08-7,Clc1cc(c(c(c1Cl)Cl)Cl)c1cc(Cl)c(c(c1Cl)Cl)Cl,8.01,7.67,-3.34,calibration
+233,PCB 209,2051-24-3,Clc1c(c2c(Cl)c(Cl)c(c(c2Cl)Cl)Cl)c(Cl)c(c(c1Cl)Cl)Cl,8.26,8.26,-3.31,calibration
+234,Naphthalene,91-20-3,c1ccc2c(c1)cccc2,3.61,3.19,-2.0,calibration
+235,Benz[a]anthracene,56-55-3,c1ccc2c(c1)cc1c(c2)ccc2c1cccc2,6.26,5.624024,-4.82611,calibration
+236,Chrysene,218-01-9,c1ccc2c(c1)c1ccc3c(c1cc2)cccc3,6.25,5.6,-4.91,calibration
+237,Benzo[a]pyrene,50-32-8,c1ccc2c(c1)c1ccc3c4c1c(c2)ccc4ccc3,6.79,5.78,-6.3,calibration
+238,Benzo[k]fluoranthene,207-08-9,c1ccc2c(c1)cc1c(c2)c2c3c1cccc3ccc2,6.84,6.21,-5.56,calibration
+239,Teflurane,124-72-1,FC(C(F)(F)F)Br,1.8,2.13,0.39,calibration
+240,"2-[Chloro(fluoro)methoxy]-1,1,1,2-tetrafluoroethane",56885-28-0,FC(OC(C(F)(F)F)F)Cl,2.15,1.99,0.17,calibration
+241,"1,1,1,2,3,4,4,4-Octafluorobutane",75995-72-1,FC(C(F)(F)F)C(C(F)(F)F)F,2.44,2.29,1.0,calibration
+242,"1,1,1,2,2,3,3,4,4-nonafluorobutane",375-17-7,FC(C(C(C(F)(F)F)(F)F)(F)F)F,2.82,2.9,2.63,calibration
+243,Sulfur hexafluoride,2551-62-4,FS(F)(F)(F)(F)F,1.85,1.69,2.25,calibration
+244,"2-(Chlorodifluoromethoxy)-1,1,1-trifluoroethane",33018-78-9,FC(OCC(F)(F)F)(Cl)F,2.73,2.58,1.39,calibration
+245,"3,4-Dichlorophenol",95-77-2,Oc1ccc(c(c1)Cl)Cl,2.42,3.329159,-4.63946,calibration
+246,1-Nitronaphthalene,86-57-7,O=N(=O)c1cccc2c1cccc2,3.45,3.17,-4.29,calibration

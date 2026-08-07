@@ -1,0 +1,9 @@
+source_row,compound,casrn,smiles,observed_log_kpw,log_kow,log_kaw,role
+1,n-Nonane,111-84-2,CCCCCCCCC,3.77,5.65,2.14,holdout_validation
+2,Tri-n-butyl phosphate,126-73-8,CCCCOP(=O)(OCCCC)OCCCC,1.76,4.0,-4.24,holdout_validation
+3,"1,2-Dichlorobenzene",95-50-1,Clc1ccccc1Cl,2.03,3.43,-1.11,holdout_validation
+4,Phenanthrene,85-01-8,c1ccc2c(c1)c1ccccc1cc2,3.2,4.46,-2.76,holdout_validation
+5,Ethyl benzoate,93-89-0,CCOC(=O)c1ccccc1,1.27,2.64,-2.52,holdout_validation
+6,"2,4-Dinitrotoluene",121-14-2,O=N(=O)c1ccc(c(c1)N(=O)=O)C,1.25,1.98,-5.66,holdout_validation
+7,3-Chlorophenol,108-43-0,Oc1cccc(c1)Cl,1.56,2.5,-4.85,holdout_validation
+8,Diazepam,439-14-5,Clc1ccc2c(c1)C(=NCC(=O)N2C)c1ccccc1,2.06,2.82,-8.59,holdout_validation

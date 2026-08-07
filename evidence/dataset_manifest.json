@@ -1,0 +1,1107 @@
+{
+  "audit_scope": "Supporting information plus publicly archived supporting datasets linked by the source publications",
+  "original_files_modified": false,
+  "source_hashes_sha256": {
+    "13321_2021_503_MOESM1_ESM.docx": "12a02e24d87c4dd6ccfdacdaefd9a1daefcf9344a599ce452a449314aaf340ae",
+    "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx": "792025a44bb99ecc8d6eca63540db8f21ea889d427271357d1607bc5406d9073",
+    "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx": "cadc9bbe8b245d32bd1ba36def2dff52dfea7eb805860546810e29835175a847",
+    "SI_Blood_paper.xlsx": "01f7285a97c324b150d16f0f2cb7356988d42da96923260622a0512fc0618519",
+    "Zenodo_12624095_protein_tables": {
+      "Table_S3.csv": "147e67ae01ba04dad8ab4300664e576edb01332e318554fb296584f9f013b470",
+      "Table_S4.csv": "ed573943d3cfd06d593698dc45b3e1e3df322349fe3f37220eb70a2aaa2bcd7c",
+      "Table_S11.csv": "13f253fe2364ed9218c7c0f72e880d6d838ff7bb6268917bb1df505637f9cb89",
+      "Table_S12.csv": "396cd04ad555626f487876848983bfb4de99bfee471d2ad4bb75903f277558a7",
+      "Table_S14.csv": "b7faba2b717d7f7e23bc6a1ef7d47807d80351d85cee35d143f5b1c06a4bf060"
+    },
+    "ao0c05179_si_001.pdf": "c364a0e00b991c160e0b0cfba89d1d92bfb0d8675f03d0dd0c1643b1ca4795d0"
+  },
+  "datasets": [
+    {
+      "dataset_id": "skin_calibration",
+      "file": "evidence/datasets/skin_calibration.csv",
+      "rows": 140,
+      "columns": [
+        "source_row",
+        "compound",
+        "log_kow",
+        "log_kaw",
+        "observed_log_kp",
+        "reported_prediction",
+        "role"
+      ],
+      "sha256": "b1d55711e65d32c67216d2888e052b9f4d12d3e07c3005f3e4a396b19d732d1f",
+      "model_ids": [
+        "tp_skin"
+      ],
+      "role": "calibration",
+      "source_file": "13321_2021_503_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S11",
+      "response": "observed_log_kp",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "source_url": "https://doi.org/10.1186/s13321-021-00503-5",
+      "source_license": "CC BY 4.0; article data are additionally covered by CC0 1.0 unless otherwise stated",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "skin_holdout_validation",
+      "file": "evidence/datasets/skin_holdout_validation.csv",
+      "rows": 35,
+      "columns": [
+        "source_row",
+        "compound",
+        "log_kow",
+        "log_kaw",
+        "observed_log_kp",
+        "reported_prediction",
+        "role"
+      ],
+      "sha256": "fd52a146ebe26629eb6d093eba826f8de564694e876269ac38fe7b75eb8ec34c",
+      "model_ids": [
+        "tp_skin"
+      ],
+      "role": "holdout_validation",
+      "source_file": "13321_2021_503_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S12",
+      "response": "observed_log_kp",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "source_url": "https://doi.org/10.1186/s13321-021-00503-5",
+      "source_license": "CC BY 4.0; article data are additionally covered by CC0 1.0 unless otherwise stated",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "lipid_storage_calibration",
+      "file": "evidence/datasets/lipid_storage_calibration.csv",
+      "rows": 245,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_klw",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "814ae6a38f10fd3e0d5e14c21f2944b0c499870d755df93fc44b595ca5d21563",
+      "model_ids": [
+        "tp_storage_lipid"
+      ],
+      "role": "calibration",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S10",
+      "response": "observed_log_klw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "lipid_storage_holdout_validation",
+      "file": "evidence/datasets/lipid_storage_holdout_validation.csv",
+      "rows": 60,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_klw",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "1f4cb39e021a271b58a64adedc13cdd961f47ca77f3ae3ef09dc39cc0914882e",
+      "model_ids": [
+        "tp_storage_lipid"
+      ],
+      "role": "holdout_validation",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S11",
+      "response": "observed_log_klw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "phospholipid_calibration",
+      "file": "evidence/datasets/phospholipid_calibration.csv",
+      "rows": 107,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kpw",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "64868da13a3e36dbd3b2a4485062ff05ff54b8ccea200ef05bf04afebcc4ecd4",
+      "model_ids": [
+        "tp_phospholipid"
+      ],
+      "role": "calibration",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S12",
+      "response": "observed_log_kpw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "phospholipid_holdout_validation",
+      "file": "evidence/datasets/phospholipid_holdout_validation.csv",
+      "rows": 24,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kpw",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "9703dc74c958e256a6226a309f16f9357f902fedb1de6347acc495978797b7b4",
+      "model_ids": [
+        "tp_phospholipid"
+      ],
+      "role": "holdout_validation",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S13",
+      "response": "observed_log_kpw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "lipid_storage_external_tissue_validation",
+      "file": "evidence/datasets/lipid_storage_external_tissue_validation.csv",
+      "rows": 18,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_ktw",
+        "reported_prediction",
+        "reported_residual",
+        "role"
+      ],
+      "sha256": "feb1216313f1395a6367b95d7f534e04a6250ccf7f913637f00b3b18ad9103f8",
+      "model_ids": [
+        "tp_storage_lipid"
+      ],
+      "role": "external_transfer_validation",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S14",
+      "response": "observed_log_ktw",
+      "predictors": [],
+      "note": "The source table supplies observed and reported predicted values but not row-level logKow/logKaw inputs. Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels.",
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true
+    },
+    {
+      "dataset_id": "phospholipid_external_liposome_validation",
+      "file": "evidence/datasets/phospholipid_external_liposome_validation.csv",
+      "rows": 36,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_klipw",
+        "reported_prediction",
+        "reported_residual",
+        "role"
+      ],
+      "sha256": "19c73957fb95408e110aa15983d70876a824189bc03026b995d637cada21d289",
+      "model_ids": [
+        "tp_phospholipid"
+      ],
+      "role": "external_transfer_validation",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S15",
+      "response": "observed_log_klipw",
+      "predictors": [],
+      "note": "The source table supplies observed and reported predicted values but not row-level logKow/logKaw inputs. Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels.",
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true
+    },
+    {
+      "dataset_id": "air_blood_partition_calibration",
+      "file": "evidence/datasets/air_blood_partition_calibration.csv",
+      "rows": 344,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "E",
+        "S",
+        "A",
+        "B",
+        "L",
+        "V",
+        "observed_log_kab",
+        "species",
+        "is_rat",
+        "is_pig",
+        "is_mouse",
+        "experimental_log_kaw",
+        "experimental_log_kow",
+        "asm_log_kaw",
+        "asm_log_kow",
+        "log_kow",
+        "log_kaw",
+        "log_kow_basis",
+        "log_kaw_basis",
+        "role"
+      ],
+      "sha256": "9639d1b367f01b34c705391321e10757d85977032775e2356b5ff31e5cf9639e",
+      "model_ids": [
+        "tp_air_blood"
+      ],
+      "role": "calibration",
+      "source_file": "SI_Blood_paper.xlsx",
+      "source_location": "Supporting Information, sheet S4, rows 3-346",
+      "response": "observed_log_kab",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "is_rat",
+        "is_pig",
+        "is_mouse"
+      ],
+      "source_url": "https://doi.org/10.1021/acs.jcim.3c01288",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "air_blood_experimental_inputs_subset",
+      "file": "evidence/datasets/air_blood_experimental_inputs_subset.csv",
+      "rows": 239,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "E",
+        "S",
+        "A",
+        "B",
+        "L",
+        "V",
+        "observed_log_kab",
+        "species",
+        "is_rat",
+        "is_pig",
+        "is_mouse",
+        "experimental_log_kaw",
+        "experimental_log_kow",
+        "asm_log_kaw",
+        "asm_log_kow",
+        "log_kow",
+        "log_kaw",
+        "log_kow_basis",
+        "log_kaw_basis",
+        "role"
+      ],
+      "sha256": "b4f2e95fd4d4af3865bd3808fb391bfbbef80b82355f2a466997c2e4fce00ef0",
+      "model_ids": [],
+      "role": "published_experimental_input_subset",
+      "source_file": "SI_Blood_paper.xlsx",
+      "source_location": "Supporting Information, sheet S4",
+      "response": "observed_log_kab",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "is_rat",
+        "is_pig",
+        "is_mouse"
+      ],
+      "note": "Rows for which both partition inputs are explicitly experimental in the source workbook. Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels.",
+      "source_url": "https://doi.org/10.1021/acs.jcim.3c01288",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true
+    },
+    {
+      "dataset_id": "air_blood_abraham_calibration",
+      "file": "evidence/datasets/air_blood_abraham_calibration.csv",
+      "rows": 358,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "E",
+        "S",
+        "A",
+        "B",
+        "L",
+        "V",
+        "observed_log_kab",
+        "species",
+        "is_rat",
+        "is_pig",
+        "is_mouse",
+        "is_horse",
+        "reported_esabl_prediction",
+        "reported_sabvl_prediction",
+        "role"
+      ],
+      "sha256": "9c54cfa75d02969d703cfc16f54cc3bd0c2d5bbce9d1165867a1082d26b63205",
+      "model_ids": [
+        "ab_air_blood_esabl",
+        "ab_air_blood_sabvl"
+      ],
+      "role": "calibration",
+      "source_file": "SI_Blood_paper.xlsx",
+      "source_location": "Supporting Information, sheet S13, rows 3-360",
+      "response": "observed_log_kab",
+      "predictors": [
+        "E",
+        "S",
+        "A",
+        "B",
+        "V",
+        "L",
+        "is_rat",
+        "is_pig",
+        "is_mouse",
+        "is_horse"
+      ],
+      "source_url": "https://doi.org/10.1021/acs.jcim.3c01288",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true,
+      "note": "Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels."
+    },
+    {
+      "dataset_id": "skin_full_calibration",
+      "file": "evidence/datasets/skin_full_calibration.csv",
+      "rows": 175,
+      "columns": [
+        "source_row",
+        "compound",
+        "E",
+        "S",
+        "A",
+        "B",
+        "V",
+        "observed_log_kp",
+        "zhang_model_prediction",
+        "log_kow",
+        "log_kaw",
+        "partition_input_basis",
+        "role"
+      ],
+      "sha256": "0b144c19702c3be410ef4079a14ba60a729dc85d166f78f88b2bd5ce23686426",
+      "model_ids": [
+        "tp_skin"
+      ],
+      "role": "full_model_calibration",
+      "source_file": "13321_2021_503_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Tables S1-S2 (row-aligned)",
+      "response": "observed_log_kp",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "reported_model_n": 175,
+      "exact_calibration_membership": true,
+      "note": "Tables S11-S12 additionally preserve the published 140/35 split; this full table is the 175-row model dataset. Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels.",
+      "source_url": "https://doi.org/10.1186/s13321-021-00503-5",
+      "source_license": "CC BY 4.0; article data are additionally covered by CC0 1.0 unless otherwise stated",
+      "download_enabled": true
+    },
+    {
+      "dataset_id": "lipid_storage_full_calibration",
+      "file": "evidence/datasets/lipid_storage_full_calibration.csv",
+      "rows": 305,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "observed_log_klw",
+        "log_kow",
+        "log_kaw",
+        "E",
+        "S",
+        "A",
+        "B",
+        "V",
+        "L",
+        "role"
+      ],
+      "sha256": "181948eaf304fadf34c51aaf9f6f1c77a7fa0d5a5e0d7cfc0693ff851b54fe19",
+      "model_ids": [
+        "tp_storage_lipid"
+      ],
+      "role": "full_model_calibration",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S1",
+      "response": "observed_log_klw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "reported_model_n": 305,
+      "exact_calibration_membership": true,
+      "note": "The separate calibration and holdout CSV files preserve the published split in addition to this full model table. Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels.",
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true
+    },
+    {
+      "dataset_id": "phospholipid_full_calibration",
+      "file": "evidence/datasets/phospholipid_full_calibration.csv",
+      "rows": 131,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "observed_log_kpw",
+        "log_kow",
+        "log_kaw",
+        "E",
+        "S",
+        "A",
+        "B",
+        "V",
+        "L",
+        "role"
+      ],
+      "sha256": "2af11faf1fcf818a28f4cc8a1f3af3a94dd4577d85cc0b63b02604a460b7bdfc",
+      "model_ids": [
+        "tp_phospholipid"
+      ],
+      "role": "full_model_calibration",
+      "source_file": "Khawar-Lipid_41598_2022_19452_MOESM1_ESM.docx",
+      "source_location": "Supporting Information, Table S2",
+      "response": "observed_log_kpw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "reported_model_n": 131,
+      "exact_calibration_membership": true,
+      "note": "The separate calibration and holdout CSV files preserve the published split in addition to this full model table. Normalized and reformatted from the cited supporting information; changes are limited to structure, field names, and role labels.",
+      "source_url": "https://doi.org/10.1038/s41598-022-19452-6",
+      "source_license": "CC BY 4.0",
+      "download_enabled": true
+    },
+    {
+      "dataset_id": "protein_structural_full",
+      "file": "evidence/datasets/protein_structural_full.csv",
+      "rows": 51,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kpw",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "138a0a3b7701506270ee2dbe97a8ff5e00e02552b3c67939959b7193af85d303",
+      "model_ids": [
+        "tp_structural_protein"
+      ],
+      "role": "full_calibration",
+      "source_file": "Table_S4.csv",
+      "source_location": "Zenodo 10.5281/zenodo.12624095, Table S4",
+      "source_url": "https://doi.org/10.5281/zenodo.12624095",
+      "source_license": "CC BY 4.0",
+      "response": "observed_log_kpw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "download_enabled": true,
+      "note": "Complete 51-compound equation dataset."
+    },
+    {
+      "dataset_id": "protein_structural_calibration",
+      "file": "evidence/datasets/protein_structural_calibration.csv",
+      "rows": 43,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kpw",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "c07a1fc2e5a59899aa987afcd9e4fb49b198d5ba251a80fe669e9e755555a4cb",
+      "model_ids": [
+        "tp_structural_protein"
+      ],
+      "role": "calibration",
+      "source_file": "Table_S11.csv",
+      "source_location": "Zenodo 10.5281/zenodo.12624095, Table S11",
+      "source_url": "https://doi.org/10.5281/zenodo.12624095",
+      "source_license": "CC BY 4.0",
+      "response": "observed_log_kpw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "download_enabled": true,
+      "note": "Explicit 43-compound training set."
+    },
+    {
+      "dataset_id": "protein_structural_holdout_validation",
+      "file": "evidence/datasets/protein_structural_holdout_validation.csv",
+      "rows": 8,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kpw",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "f7480de16d6076fb6ecfc3cfd41e06f6e49a47f01ae447f8796f064b4d319398",
+      "model_ids": [
+        "tp_structural_protein"
+      ],
+      "role": "holdout_validation",
+      "source_file": "Table_S12.csv",
+      "source_location": "Zenodo 10.5281/zenodo.12624095, Table S12",
+      "source_url": "https://doi.org/10.5281/zenodo.12624095",
+      "source_license": "CC BY 4.0",
+      "response": "observed_log_kpw",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "download_enabled": true,
+      "note": "Explicit 8-compound validation set."
+    },
+    {
+      "dataset_id": "protein_bsa_full",
+      "file": "evidence/datasets/protein_bsa_full.csv",
+      "rows": 83,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kbsa",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "594d6324d5481d7490a00b2cae3c5d42c53ade330da7e51d6da4113fd057de0c",
+      "model_ids": [
+        "tp_bsa"
+      ],
+      "role": "full_calibration",
+      "source_file": "Table_S3.csv",
+      "source_location": "Zenodo 10.5281/zenodo.12624095, Table S3",
+      "source_url": "https://doi.org/10.5281/zenodo.12624095",
+      "source_license": "CC BY 4.0",
+      "response": "observed_log_kbsa",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "download_enabled": true,
+      "note": "Complete 83-compound equation dataset."
+    },
+    {
+      "dataset_id": "protein_bsa_calibration",
+      "file": "evidence/datasets/protein_bsa_calibration.csv",
+      "rows": 67,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kbsa",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "7a3b9243f8b1838fcebaa088af2588c350b369fae491e31ae1fe20d80f8b85a0",
+      "model_ids": [
+        "tp_bsa"
+      ],
+      "role": "calibration",
+      "source_file": "Table_S13_(derived_as_Table_S3_minus_Table_S14).csv",
+      "source_location": "Zenodo 10.5281/zenodo.12624095, Table S13 (derived as Table S3 minus Table S14)",
+      "source_url": "https://doi.org/10.5281/zenodo.12624095",
+      "source_license": "CC BY 4.0",
+      "response": "observed_log_kbsa",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "download_enabled": true,
+      "note": "The archive describes Table S13 but does not include its CSV; the exact 67-row training membership is reconstructed as the complement of the supplied 16-row validation set in the supplied 83-row full dataset."
+    },
+    {
+      "dataset_id": "protein_bsa_holdout_validation",
+      "file": "evidence/datasets/protein_bsa_holdout_validation.csv",
+      "rows": 16,
+      "columns": [
+        "source_row",
+        "compound",
+        "casrn",
+        "smiles",
+        "observed_log_kbsa",
+        "log_kow",
+        "log_kaw",
+        "role"
+      ],
+      "sha256": "401caa0d4f14d4d61930b3f55a288a827cc51a198d2a18dae4fdb3083717d762",
+      "model_ids": [
+        "tp_bsa"
+      ],
+      "role": "holdout_validation",
+      "source_file": "Table_S14.csv",
+      "source_location": "Zenodo 10.5281/zenodo.12624095, Table S14",
+      "source_url": "https://doi.org/10.5281/zenodo.12624095",
+      "source_license": "CC BY 4.0",
+      "response": "observed_log_kbsa",
+      "predictors": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "download_enabled": true,
+      "note": "Explicit 16-compound validation set."
+    }
+  ],
+  "missing_row_level_sources": [],
+  "summary": {
+    "normalized_dataset_files": 20,
+    "source_linked_nonredistributed_datasets": 13,
+    "published_models_with_row_level_calibration_data": 28,
+    "published_models_without_row_level_data": 0,
+    "models_audited": 28,
+    "exact_row_level_reproductions": 21,
+    "rounded_source_table_consistent": 0,
+    "published_equation_verified_with_row_count_discrepancy": 4,
+    "requires_source_review": 0
+  },
+  "audit_report": "evidence/reproducibility_audit.csv",
+  "source_only_datasets": [
+    {
+      "dataset_id": "pe_esabv_calibration",
+      "model_ids": [
+        "ab_pe_esabv"
+      ],
+      "role": "calibration",
+      "rows": 174,
+      "response": "observed_log_kpew",
+      "predictors": [
+        "E",
+        "S",
+        "A",
+        "B",
+        "V"
+      ],
+      "source_file": "ao0c05179_si_001.pdf",
+      "source_location": "Table S 13",
+      "source_url": "https://doi.org/10.1021/acsomega.0c05179",
+      "source_license": "CC BY-NC-ND",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the audit. A transformed CSV is not redistributed; use the official supporting-information link."
+    },
+    {
+      "dataset_id": "pe_esabv_holdout_validation",
+      "model_ids": [
+        "ab_pe_esabv"
+      ],
+      "role": "holdout_validation",
+      "rows": 40,
+      "response": "observed_log_kpew",
+      "predictors": [
+        "E",
+        "S",
+        "A",
+        "B",
+        "V"
+      ],
+      "source_file": "ao0c05179_si_001.pdf",
+      "source_location": "Table S 14",
+      "source_url": "https://doi.org/10.1021/acsomega.0c05179",
+      "source_license": "CC BY-NC-ND",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the audit. A transformed CSV is not redistributed; use the official supporting-information link."
+    },
+    {
+      "dataset_id": "pe_sabvl_calibration",
+      "model_ids": [
+        "ab_pe_sabvl"
+      ],
+      "role": "calibration",
+      "rows": 174,
+      "response": "observed_log_kpew",
+      "predictors": [
+        "S",
+        "A",
+        "B",
+        "V",
+        "L"
+      ],
+      "source_file": "ao0c05179_si_001.pdf",
+      "source_location": "Table S 16",
+      "source_url": "https://doi.org/10.1021/acsomega.0c05179",
+      "source_license": "CC BY-NC-ND",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the audit. A transformed CSV is not redistributed; use the official supporting-information link."
+    },
+    {
+      "dataset_id": "pe_sabvl_holdout_validation",
+      "model_ids": [
+        "ab_pe_sabvl"
+      ],
+      "role": "holdout_validation",
+      "rows": 40,
+      "response": "observed_log_kpew",
+      "predictors": [
+        "S",
+        "A",
+        "B",
+        "V",
+        "L"
+      ],
+      "source_file": "ao0c05179_si_001.pdf",
+      "source_location": "Table S 17",
+      "source_url": "https://doi.org/10.1021/acsomega.0c05179",
+      "source_license": "CC BY-NC-ND",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the audit. A transformed CSV is not redistributed; use the official supporting-information link."
+    },
+    {
+      "dataset_id": "sensory_eit_calibration",
+      "rows": 23,
+      "model_ids": [
+        "tp_sensory_eit",
+        "ab_sensory_eit"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S7",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 23,
+      "exact_calibration_membership": true,
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source."
+    },
+    {
+      "dataset_id": "sensory_draize_calibration",
+      "rows": 72,
+      "model_ids": [
+        "tp_sensory_draize",
+        "ab_sensory_draize"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S8",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 72,
+      "exact_calibration_membership": true,
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source."
+    },
+    {
+      "dataset_id": "sensory_npt_calibration",
+      "rows": 48,
+      "model_ids": [
+        "tp_sensory_npt",
+        "ab_sensory_npt"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S9",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 48,
+      "exact_calibration_membership": true,
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source."
+    },
+    {
+      "dataset_id": "sensory_odt_calibration",
+      "rows": 44,
+      "model_ids": [
+        "tp_sensory_odt",
+        "ab_sensory_odt"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S10",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 44,
+      "exact_calibration_membership": true,
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source."
+    },
+    {
+      "dataset_id": "sensory_mac_calibration",
+      "rows": 147,
+      "model_ids": [
+        "tp_sensory_mac",
+        "ab_sensory_mac"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S11",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 147,
+      "exact_calibration_membership": true,
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source."
+    },
+    {
+      "dataset_id": "sensory_c_calibration",
+      "rows": 130,
+      "model_ids": [
+        "tp_sensory_c",
+        "ab_sensory_c"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S12",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 126,
+      "exact_calibration_membership": false,
+      "note": "The source reports n=126 after four outliers, but sheet S12 contains 130 endpoint rows and does not identify the four excluded records in a separate table. The CSV therefore preserves all 130 supplied rows. Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source.",
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true
+    },
+    {
+      "dataset_id": "sensory_vol_calibration",
+      "rows": 45,
+      "model_ids": [
+        "tp_sensory_vol",
+        "ab_sensory_vol"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S13",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 45,
+      "exact_calibration_membership": true,
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source."
+    },
+    {
+      "dataset_id": "sensory_con_calibration",
+      "rows": 44,
+      "model_ids": [
+        "tp_sensory_con",
+        "ab_sensory_con"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S14",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 44,
+      "exact_calibration_membership": true,
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true,
+      "note": "Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source."
+    },
+    {
+      "dataset_id": "sensory_rd50_calibration",
+      "rows": 92,
+      "model_ids": [
+        "tp_sensory_rd50",
+        "ab_sensory_rd50"
+      ],
+      "role": "calibration",
+      "source_file": "SI-SIT-Paper-1-s2.0-S0045653522038322-mmc2.xlsx",
+      "source_location": "Supporting Information, sheet S15",
+      "response": "observed_log_response",
+      "predictors": [
+        "log_kow",
+        "log_kaw",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "partition_input_basis": "Experimental values when available, otherwise ASM values (the source sheet's E-A columns).",
+      "reported_model_n": 94,
+      "exact_calibration_membership": false,
+      "note": "The source reports n=94 after outlier removal, while sheet S15 supplies 92 endpoint rows. The CSV preserves the 92 available rows and records the two-row shortfall. Exact source rows were used for the reproducibility audit. A transformed CSV is not redistributed in this public software release; use the official supporting-information source.",
+      "source_url": "https://doi.org/10.1016/j.chemosphere.2022.137339",
+      "source_license": "All rights reserved (Elsevier); redistribution permission not verified",
+      "download_enabled": false,
+      "row_level_verified": true
+    }
+  ],
+  "external_sources": [
+    {
+      "name": "Human skin-permeability model evidence",
+      "doi": "10.1186/s13321-021-00503-5",
+      "license": "CC BY 4.0; article data CC0 1.0 unless otherwise stated",
+      "row_data_redistributed": true
+    },
+    {
+      "name": "Lipid-water partition model evidence",
+      "doi": "10.1038/s41598-022-19452-6",
+      "license": "CC BY 4.0",
+      "row_data_redistributed": true
+    },
+    {
+      "name": "Air-blood partition model evidence",
+      "doi": "10.1021/acs.jcim.3c01288",
+      "license": "CC BY 4.0",
+      "row_data_redistributed": true
+    },
+    {
+      "name": "Protein model data and code",
+      "doi": "10.5281/zenodo.12624095",
+      "license": "CC BY 4.0",
+      "row_data_redistributed": true
+    },
+    {
+      "name": "Sensory-irritation supporting information",
+      "doi": "10.1016/j.chemosphere.2022.137339",
+      "license": "All rights reserved; redistribution permission not verified",
+      "row_data_redistributed": false
+    },
+    {
+      "name": "Polyethylene-water supporting information",
+      "doi": "10.1021/acsomega.0c05179",
+      "repository": "Europe PMC / BioStudies S-EPMC7931192",
+      "license": "CC BY-NC-ND",
+      "row_data_redistributed": false
+    }
+  ]
+}

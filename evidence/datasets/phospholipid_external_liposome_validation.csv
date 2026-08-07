@@ -1,0 +1,37 @@
+source_row,compound,casrn,smiles,observed_log_klipw,reported_prediction,reported_residual,role
+2,"2,4,6-trimethylaniline",88-05-1,Cc1cc(C)c(c(c1)C)N,4.38,2.86,-1.52,external_transfer_validation
+3,4-phenylbutylamine,13214-66-9,NCCCCc1ccccc1,2.41,2.53,0.12,external_transfer_validation
+4,amlodipine,88150-42-9,NCCOCC1=C(C(=O)OCC)C(C(=C(N1)C)C(=O)OC)c1ccccc1Cl,3.75,3.7,-0.05,external_transfer_validation
+5,chlorpromazine,50-53-3,CN(CCCN1c2ccccc2Sc2c1cc(Cl)cc2)C,5.1,5.92,0.82,external_transfer_validation
+6,hydroxyzine,68-88-2,OCCOCCN1CCN(CC1)C(c1ccc(cc1)Cl)c1ccccc1,3.4,3.01,-0.39,external_transfer_validation
+7,p-methylbenzyl-propylamine,39190-96-0,CCCNCc1ccc(cc1)C,3.07,3.12,0.05,external_transfer_validation
+8,procaine,59-46-1,CCN(CCOC(=O)c1ccc(cc1)N)CC,2.38,2.5,0.12,external_transfer_validation
+9,propranolol,525-66-6,OC(COc1cccc2c1cccc2)CNC(C)C,3.24,3.99,0.75,external_transfer_validation
+10,quinine,130-95-0,C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@@H](c1ccnc2c1cc(OC)cc2)O,2.73,4.1,1.37,external_transfer_validation
+11,tetracaine,94-24-6,CCCCNc1ccc(cc1)C(=O)OCCN(C)C,3.23,3.94,0.71,external_transfer_validation
+12,"2,3,4,6-tetrachlorophenol",58-90-2,Oc1c(Cl)cc(c(c1Cl)Cl)Cl,4.46,4.68,0.22,external_transfer_validation
+13,"2,4,5-trichloro-phenol",95-95-4,Clc1cc(Cl)c(cc1O)Cl,4.46,3.94,-0.52,external_transfer_validation
+14,"2,4-dichloro-phenol",120-83-2,Clc1ccc(c(c1)Cl)O,2.87,3.21,0.34,external_transfer_validation
+15,"2,4-dichloro-phenoxyacetic acid",94-75-7,OC(=O)COc1ccc(cc1Cl)Cl,3.6,3.05,-0.55,external_transfer_validation
+16,"2,6-dichloro-phenol",87-65-0,Clc1cccc(c1O)Cl,2.87,2.89,0.02,external_transfer_validation
+17,"2-methyl-4,6- dinitrophenol",534-52-1,O=N(=O)c1cc(C)c(c(c1)N(=O)=O)O,2.76,2.25,-0.51,external_transfer_validation
+18,"2-s-butyl-4,6- dinitrophenol",88-85-7,CCC(c1cc(cc(c1O)N(=O)=O)N(=O)=O)C,3.96,3.8,-0.16,external_transfer_validation
+19,"2-tert-butyl-4,6-dinitrophenol",1420-07-1,O=N(=O)c1cc(N(=O)=O)c(c(c1)C(C)(C)C)O,4.1,3.92,-0.18,external_transfer_validation
+20,"3,5-dibromo-4- hydroxy-benzonitrile",1689-84-5,N#Cc1cc(Br)c(c(c1)Br)O,3.16,3.79,0.63,external_transfer_validation
+21,"3,5-dibromo-4-methylphenol",13979-81-2,Oc1cc(Br)c(c(c1)Br)C,4.51,4.13,-0.38,external_transfer_validation
+22,"3,5-dichlorophenol",591-35-5,Oc1cc(Cl)cc(c1)Cl,3.76,3.87,0.11,external_transfer_validation
+23,"4,5,6,7-tetrachloro- 2-(trifluoromethyl)-1H-benzimidazole",2338-29-6,Clc1c(Cl)c(Cl)c(c2c1nc([nH]2)C(F)(F)F)Cl,4.35,5.08,0.73,external_transfer_validation
+24,"4-methyl-2,6- dinitrophenol",609-93-8,Cc1cc(N(=O)=O)c(c(c1)N(=O)=O)O,2.34,2.47,0.13,external_transfer_validation
+25,"4-tert-butyl-2,6- dinitrophenol",4097-49-8,O=N(=O)c1cc(cc(c1O)N(=O)=O)C(C)(C)C,3.81,3.92,0.11,external_transfer_validation
+26,"5,6-dichloro-2- (trifluoromethyl)-benzimidazole",2338-25-2,Clc1cc2[nH]c(nc2cc1Cl)C(F)(F)F,3.05,3.69,0.64,external_transfer_validation
+27,"5,7-dibromo-8-hydroxyquinoline",521-74-4,Brc1cc(Br)c2c(c1O)nccc2,3.94,3.89,-0.05,external_transfer_validation
+28,"5,7-dichloro-8-hydroxyquinoline",773-76-2,Clc1cc(Cl)c2c(c1O)nccc2,3.35,3.34,-0.01,external_transfer_validation
+29,5-chloro-8-hydroxyquinoline,130-16-5,Clc1ccc(c2c1cccn2)O,3.29,3.26,-0.03,external_transfer_validation
+30,5-phenylvaleric acid,2270-20-4,OC(=O)CCCCc1ccccc1,3.06,3.17,0.11,external_transfer_validation
+31,8-hydroxy-quinoline,148-24-3,Oc1cccc2c1nccc2,2.17,1.97,-0.2,external_transfer_validation
+32,carbonyl cyanide m- chlorophenyl-hydrazone,555-60-2,N#CC(=NNc1cccc(c1)Cl)C#N,4.05,3.7,-0.35,external_transfer_validation
+33,carbonyl cyanide p- methoxyphenylhydrazone,370-86-5,N#CC(=NNc1ccc(cc1)OC(F)(F)F)C#N,4.22,4.03,-0.19,external_transfer_validation
+34,octanoic acid,124-07-2,CCCCCCCC(=O)O,2.91,3.24,0.33,external_transfer_validation
+35,pentachloro-phenol,87-86-5,Clc1c(O)c(Cl)c(c(c1Cl)Cl)Cl,5.1,5.52,0.42,external_transfer_validation
+36,tetrachloro-catechol,1198-55-6,Oc1c(O)c(Cl)c(c(c1Cl)Cl)Cl,4.41,4.79,0.38,external_transfer_validation
+37,Warfarin,81-81-2,CC(=O)C[C@@H](c1c(=O)oc2c(c1O)cccc2)c1ccccc1,1.4,2.99,1.59,external_transfer_validation

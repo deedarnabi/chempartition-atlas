@@ -1,0 +1,25 @@
+source_row,compound,casrn,smiles,observed_log_kpw,log_kow,log_kaw,role
+2,n-heptane,142-82-5,CCCCCCC,4.55,4.34,1.86,holdout_validation
+3,tetrachloroethene,127-18-4,ClC(=C(Cl)Cl)Cl,3.08,3.28,0.09,holdout_validation
+4,tribromomethane,75-25-2,BrC(Br)Br,2.33,2.64,-1.5,holdout_validation
+5,cyclopentanone,120-92-3,O=C1CCCC1,0.3,0.45,-3.43,holdout_validation
+6,methanol,67-56-1,CO,-0.53,-0.82,-3.87,holdout_validation
+7,1-pentanol,71-41-0,CCCCCO,1.08,1.46,-3.24,holdout_validation
+8,3-pentanol,584-02-1,CCC(CC)O,1.0,1.17,-3.24,holdout_validation
+9,cyclohexanol,108-93-0,OC1CCCCC1,1.01,1.35,-3.98,holdout_validation
+10,"1,3,5-trichlorobenzene",108-70-3,Clc1cc(Cl)cc(c1)Cl,4.16,4.09,-0.58,holdout_validation
+11,"2 ,2',4,6-tetrachlorobiphenyl (PCB 50)",62796-65-0,Clc1cc(Cl)c(c(c1)Cl)c1ccccc1Cl,5.92,5.48,-2.35,holdout_validation
+12,"3 ,3',4,5-tetrachlorobiphenyl (PCB 78)",70362-49-1,Clc1cccc(c1)c1cc(Cl)c(c(c1)Cl)Cl,6.53,6.19,-2.64,holdout_validation
+13,anthracene,120-12-7,c1ccc2c(c1)cc1c(c2)cccc1,5.21,4.24,-3.47,holdout_validation
+14,fluoranthene,206-44-0,c1ccc2c(c1)c1cccc3c1c2ccc3,5.58,4.94,-3.98,holdout_validation
+15,"dibenz[a,c]anthracene",215-58-7,c1ccc2c(c1)cc1c(c2)c2ccccc2c2c1cccc2,7.49,6.97,-6.2,holdout_validation
+16,3-methylphenol,108-39-4,Cc1cccc(c1)O,2.34,1.88,-4.71,holdout_validation
+17,2-ethylphenol,90-00-6,CCc1ccccc1O,2.81,2.32,-4.38,holdout_validation
+18,"2,6-dimethylphenol",576-26-1,Cc1cccc(c1O)C,2.47,2.37,-3.93,holdout_validation
+19,4-isopropylphenol,99-89-8,CC(c1ccc(cc1)O)C,3.25,2.7,-4.46,holdout_validation
+20,4-phenylphenol,92-69-3,Oc1ccc(cc1)c1ccccc1,3.52,3.06,-6.54,holdout_validation
+21,"2,4-dichlorophenol",120-83-2,Clc1ccc(c(c1)Cl)O,3.57,3.06,-3.67,holdout_validation
+22,"3,4-dichlorophenol",95-77-2,Oc1ccc(c(c1)Cl)Cl,3.76,3.43,-4.75,holdout_validation
+23,4-bromophenol,106-41-2,Oc1ccc(cc1)Br,2.4,2.38,-5.31,holdout_validation
+24,2-nitrophenol,88-75-5,O=N(=O)c1ccccc1O,1.89,1.91,-3.43,holdout_validation
+25,"3,4-dinitrophenol",577-71-9,Oc1ccc(c(c1)N(=O)=O)N(=O)=O,3.17,1.68,-9.02,holdout_validation

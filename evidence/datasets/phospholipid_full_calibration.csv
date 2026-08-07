@@ -1,0 +1,132 @@
+source_row,compound,casrn,observed_log_kpw,log_kow,log_kaw,E,S,A,B,V,L,role
+2,n-hexane,110-54-3,3.91,3.79,1.74,0.0,0.0,0.0,0.0,0.954,2.668,full_model_calibration
+3,n-heptane,142-82-5,4.55,4.34,1.86,0.0,0.0,0.0,0.0,1.0949,3.173,full_model_calibration
+4,n-octane,111-65-9,4.67,4.9,1.98,0.0,0.0,0.0,0.0,1.2358,3.677,full_model_calibration
+5,"2,2,4-trimethylpentane",540-84-1,4.61,4.65,2.25,0.0,0.0,0.0,0.0,1.2358,3.106,full_model_calibration
+6,cyclohexane,110-82-7,3.27,3.51,1.12,0.31,0.1,0.0,0.0,0.8454,2.964,full_model_calibration
+7,tetrachloromethane,56-23-5,2.61,2.8,0.33,0.46,0.38,0.0,0.0,0.7391,2.823,full_model_calibration
+8,trichloroethene,65386,2.43,2.71,-0.23,0.52,0.37,0.08,0.03,0.7146,2.997,full_model_calibration
+9,tetrachloroethene,127-18-4,3.08,3.28,0.09,0.64,0.44,0.0,0.0,0.837,3.584,full_model_calibration
+10,tribromomethane,75-25-2,2.33,2.64,-1.5,0.97,0.68,0.15,0.06,0.7745,3.784,full_model_calibration
+11,di-n-butyl ether,142-96-1,2.78,3.24,-0.7,0.0,0.25,0.0,0.45,1.2945,3.924,full_model_calibration
+12,di-n-pentyl ether,693-65-2,3.77,4.33,-0.44,0.0,0.25,0.0,0.45,1.5763,4.875,full_model_calibration
+13,acetone,67-64-1,0.06,-0.3,-2.81,0.18,0.7,0.04,0.49,0.547,1.696,full_model_calibration
+14,2-octanone,111-13-7,2.42,2.47,-2.15,0.11,0.68,0.0,0.51,1.2515,4.257,full_model_calibration
+15,2-nonanone,821-55-6,2.83,3.01,-2.02,0.11,0.68,0.0,0.51,1.3924,4.735,full_model_calibration
+16,2-decanone,693-54-9,3.16,3.57,-1.91,0.11,0.68,0.0,0.51,1.5333,5.245,full_model_calibration
+17,cyclopentanone,120-92-3,0.3,0.45,-3.43,0.37,0.86,0.0,0.52,0.7202,3.221,full_model_calibration
+18,cyclohexanone,108-94-1,0.54,0.9,-3.54,0.4,0.86,0.0,0.56,0.8611,3.792,full_model_calibration
+19,ethyl acetate,141-78-6,0.46,0.71,-2.09,0.11,0.62,0.0,0.45,0.7466,2.314,full_model_calibration
+20,propyl acetate,109-60-4,1.01,1.29,-1.93,0.09,0.6,0.0,0.45,0.8875,2.819,full_model_calibration
+21,methanol,67-56-1,-0.53,-0.82,-3.87,0.28,0.44,0.43,0.47,0.3082,0.97,full_model_calibration
+22,ethanol,64-17-5,-0.26,-0.25,-3.54,0.25,0.42,0.37,0.48,0.4491,1.485,full_model_calibration
+23,1-propanol,71-23-8,0.17,0.32,-3.45,0.24,0.42,0.37,0.48,0.59,2.031,full_model_calibration
+24,2-propanol,67-63-0,-0.04,0.02,-3.44,0.21,0.36,0.33,0.56,0.59,1.764,full_model_calibration
+25,1-butanol,71-36-3,0.51,0.91,-3.36,0.22,0.42,0.37,0.48,0.7309,2.601,full_model_calibration
+26,tert-butanol,75-65-0,0.16,0.4,-3.17,0.18,0.3,0.31,0.6,0.7309,1.963,full_model_calibration
+27,1-pentanol,71-41-0,1.08,1.46,-3.24,0.22,0.42,0.37,0.48,0.8718,3.106,full_model_calibration
+28,3-pentanol,584-02-1,1.0,1.17,-3.24,0.22,0.36,0.33,0.56,0.8718,2.86,full_model_calibration
+29,1-hexanol,111-27-3,1.88,2.02,-3.13,0.21,0.42,0.37,0.48,1.0127,3.61,full_model_calibration
+30,1-heptanol,111-70-6,2.38,2.57,-3.01,0.21,0.42,0.37,0.48,1.1536,4.115,full_model_calibration
+31,4-heptanol,589-55-9,1.7,2.28,-3.0,0.18,0.36,0.33,0.56,1.1536,3.85,full_model_calibration
+32,1-octanol,111-87-5,2.66,3.13,-2.89,0.2,0.42,0.37,0.48,1.2945,4.619,full_model_calibration
+33,cyclopentanol,96-41-3,0.52,0.82,-4.04,0.43,0.54,0.26,0.57,0.7632,3.173,full_model_calibration
+34,cyclohexanol,108-93-0,1.01,1.35,-3.98,0.46,0.59,0.29,0.59,0.9041,3.732,full_model_calibration
+35,cycloheptanol,502-41-0,1.51,1.93,-3.98,0.56,0.59,0.26,0.59,1.045,4.175,full_model_calibration
+36,ethylene glycol,107-21-1,-0.79,-1.36,-7.18,0.4,0.9,0.58,0.78,0.5078,2.661,full_model_calibration
+37,2-butoxyethanol,111-76-2,0.6,0.94,-4.68,0.2,0.53,0.26,0.83,1.0714,3.656,full_model_calibration
+38,benzyl alcohol,100-51-6,1.14,1.14,-4.84,0.8,0.87,0.39,0.56,0.916,4.221,full_model_calibration
+39,p-xylene,106-42-3,2.98,3.11,-0.56,0.61,0.52,0.0,0.16,0.9982,3.839,full_model_calibration
+40,chlorobenzene,108-90-7,2.91,2.78,-0.71,0.72,0.65,0.0,0.07,0.8388,3.657,full_model_calibration
+41,"1,2-dichlorobenzene",95-50-1,3.64,3.36,-0.94,0.87,0.78,0.0,0.04,0.9612,4.518,full_model_calibration
+42,"1,3-dichlorobenzene",541-73-1,3.71,3.45,-0.68,0.85,0.73,0.0,0.02,0.9612,4.41,full_model_calibration
+43,"1,4-dichlorobenzene",106-46-7,3.57,3.44,-0.74,0.83,0.75,0.0,0.02,0.9612,4.435,full_model_calibration
+44,"1,2,3-trichlorobenzene",87-61-6,4.19,4.07,-1.03,1.03,0.86,0.0,0.0,1.0836,5.419,full_model_calibration
+45,"1,2,4-trichlorobenzene",120-82-1,4.2,4.07,-0.84,0.98,0.81,0.0,0.0,1.0836,5.248,full_model_calibration
+46,"1,3,5-trichlorobenzene",108-70-3,4.16,4.09,-0.58,0.98,0.73,0.0,0.0,1.0836,5.045,full_model_calibration
+47,"1,2,3,5-tetrachlorobenzene",634-90-2,4.77,4.59,-0.94,1.16,0.85,0.0,0.0,1.206,5.922,full_model_calibration
+48,"1,2,4,5-tetrachlorobenzene",95-94-3,4.73,4.58,-0.96,1.16,0.86,0.0,0.0,1.206,5.926,full_model_calibration
+49,pentachlorobenzene,608-93-5,5.18,5.08,-1.33,1.33,0.92,0.06,0.0,1.3284,6.633,full_model_calibration
+50,hexachlorobenzene,118-74-1,5.64,5.62,-1.31,1.49,0.75,0.0,0.09,1.4508,6.986,full_model_calibration
+51,"2,4,5-trichlorotoluene",6639-30-1,4.72,4.59,-0.83,1.06,0.86,0.0,0.0,1.2245,5.805,full_model_calibration
+52,"1,4-dibromobenzene",106-37-6,4.3,3.85,-1.22,1.15,0.86,0.0,0.04,1.0664,5.324,full_model_calibration
+53,"2 ,2',4,6-tetrachlorobiphenyl (PCB 50)",62796-65-0,5.92,5.48,-2.35,1.86,1.48,0.0,0.15,1.8138,7.765,full_model_calibration
+54,"2 ,2',5,5'-tetrachlorobiphenyl (PCB 52)",35693-99-3,5.94,5.61,-2.49,1.9,1.48,0.0,0.15,1.8138,8.144,full_model_calibration
+55,"3 ,3',4,5-tetrachlorobiphenyl (PCB 78)",70362-49-1,6.53,6.19,-2.64,1.94,1.44,0.0,0.11,1.8138,9.039,full_model_calibration
+56,"2 ,2',4,5',6-pentachlorobiphenyl (PCB 103)",60145-21-3,6.32,5.91,-2.48,2.01,1.61,0.0,0.13,1.9362,8.429,full_model_calibration
+57,"2 ,2',4,6,6'-pentachlorobiphenyl (PCB 104)",56558-16-8,6.13,5.83,-2.4,1.98,1.61,0.0,0.13,1.9362,8.244,full_model_calibration
+58,"2 ,2',3,3',6,6'-hexachlorobiphenyl (PCB 136)",38411-22-2,6.5,6.39,-2.67,2.14,1.74,0.0,0.11,2.0586,9.117,full_model_calibration
+59,"2 ,2',3,4,4',5,6'-heptachlorobiphenyl (PCB 182)",60145-23-5,6.83,6.93,-2.94,2.3,1.87,0.0,0.09,2.181,9.958,full_model_calibration
+60,phenanthrene,67580,4.95,4.41,-3.3,2.06,1.29,0.0,0.29,1.4544,7.632,full_model_calibration
+61,anthracene,120-12-7,5.21,4.24,-3.47,2.29,1.34,0.0,0.28,1.4544,7.568,full_model_calibration
+62,fluoranthene,206-44-0,5.58,4.94,-3.98,2.38,1.55,0.0,0.24,1.5846,8.827,full_model_calibration
+63,pyrene,129-00-0,5.71,4.58,-4.51,2.81,1.71,0.0,0.28,1.5846,8.833,full_model_calibration
+64,benzo[a]anthracene,56-55-3,6.44,5.62,-4.83,2.99,1.7,0.0,0.35,1.8234,10.291,full_model_calibration
+65,chrysene,218-01-9,6.4,5.6,-4.91,3.03,1.73,0.0,0.36,1.8234,10.334,full_model_calibration
+66,benzo[b]fluoranthene,205-99-2,7.11,6.1,-5.73,3.19,1.82,0.0,0.4,1.9536,11.632,full_model_calibration
+67,benzo[k]fluoranthene,207-08-9,7.13,6.21,-5.56,3.19,1.91,0.0,0.33,1.9536,11.607,full_model_calibration
+68,benzo[a]pyrene,50-32-8,7.19,5.78,-6.3,3.63,1.96,0.0,0.37,1.9536,11.736,full_model_calibration
+69,benzo[ghi]perylene,191-24-2,7.78,6.83,-6.59,4.07,1.9,0.0,0.45,2.0838,13.447,full_model_calibration
+70,"dibenz[a,h]anthracene",53-70-3,7.72,6.8,-6.41,4.0,2.04,0.0,0.44,2.1924,12.96,full_model_calibration
+71,"dibenz[a,c]anthracene",215-58-7,7.49,6.97,-6.2,4.0,1.93,0.0,0.44,2.1924,12.998,full_model_calibration
+72,"indeno[1,2,3-cd]pyrene",193-39-5,7.86,6.65,-6.23,3.61,1.93,0.0,0.42,2.0838,12.699,full_model_calibration
+73,nitrobenzene,98-95-3,2.01,1.91,-2.99,0.87,1.11,0.0,0.28,0.8906,4.557,full_model_calibration
+74,2-nitrotoluene,88-72-2,2.41,2.39,-2.78,0.87,1.11,0.0,0.28,1.0315,4.878,full_model_calibration
+75,quinoline,91-22-5,1.67,1.97,-4.0,1.27,0.97,0.0,0.54,1.0443,5.457,full_model_calibration
+76,Diethyl phthalate,84-66-2,1.77,2.37,-5.49,0.73,1.26,0.0,0.9,1.7106,7.214,full_model_calibration
+77,Dibutyl phthalate,84-74-2,3.87,4.58,-4.83,0.7,1.27,0.0,0.95,2.2742,8.97,full_model_calibration
+78,phenol,108-95-2,1.96,1.43,-4.75,0.81,0.89,0.6,0.3,0.7751,3.766,full_model_calibration
+79,2-methylphenol,95-48-7,2.45,1.99,-4.3,0.84,0.86,0.52,0.3,0.916,4.218,full_model_calibration
+80,3-methylphenol,108-39-4,2.34,1.88,-4.71,0.82,0.88,0.57,0.34,0.916,4.31,full_model_calibration
+81,4-methylphenol,106-44-5,2.35,1.97,-4.6,0.82,0.87,0.57,0.31,0.916,4.312,full_model_calibration
+82,2-ethylphenol,90-00-6,2.81,2.32,-4.38,0.83,0.84,0.52,0.37,1.0569,4.612,full_model_calibration
+83,4-ethylphenol,123-07-9,2.78,2.31,-4.62,0.8,0.9,0.55,0.36,1.0569,4.737,full_model_calibration
+84,"2,6-dimethylphenol",576-26-1,2.47,2.37,-3.93,0.84,0.79,0.39,0.38,1.0569,4.68,full_model_calibration
+85,2-n-propylphenol,644-35-9,3.13,2.77,-4.22,0.82,0.84,0.52,0.37,1.1978,5.248,full_model_calibration
+86,4-n-propylphenol,645-56-7,2.92,2.84,-4.49,0.79,0.88,0.54,0.35,1.1978,5.185,full_model_calibration
+87,4-isopropylphenol,99-89-8,3.25,2.7,-4.46,0.79,0.89,0.55,0.35,1.1978,4.984,full_model_calibration
+88,"3,4,5-trimethylphenol",527-54-8,2.66,2.76,-5.01,0.83,0.89,0.58,0.42,1.1978,5.568,full_model_calibration
+89,4-n-butylphenol,1638-22-8,3.13,3.38,-4.35,0.8,0.88,0.55,0.37,1.3387,5.75,full_model_calibration
+90,2-sec-butylphenol,89-72-5,3.47,2.95,-4.21,0.82,0.91,0.52,0.41,1.3387,5.87,full_model_calibration
+91,2-tert-butylphenol,88-18-6,3.51,2.95,-4.17,0.82,0.92,0.52,0.4,1.3387,5.903,full_model_calibration
+92,4-tert-butylphenol,98-54-4,3.48,3.13,-4.32,0.81,0.91,0.56,0.4,1.3387,5.876,full_model_calibration
+93,4-tert-amylphenol,80-46-6,3.54,3.62,-4.3,0.81,0.89,0.56,0.42,1.4796,6.2,full_model_calibration
+94,2-phenylphenol,90-43-7,3.43,3.02,-6.69,1.4,1.31,0.52,0.49,1.3829,7.227,full_model_calibration
+95,4-phenylphenol,92-69-3,3.52,3.06,-6.54,1.4,1.31,0.61,0.42,1.3829,7.23,full_model_calibration
+96,bisphenol A,65873,3.92,3.44,-10.56,1.61,1.49,1.01,0.91,1.8643,9.239,full_model_calibration
+97,2-chlorophenol,95-57-8,2.76,1.93,-3.63,0.85,0.88,0.32,0.31,0.8975,4.178,full_model_calibration
+98,3-chlorophenol,108-43-0,2.78,2.42,-4.87,0.91,1.06,0.69,0.15,0.8975,4.773,full_model_calibration
+99,4-chlorophenol,106-48-9,2.73,2.19,-5.13,0.92,1.08,0.67,0.2,0.8975,4.775,full_model_calibration
+100,4-chloro-3-methylphenol,59-50-7,3.32,2.77,-4.92,0.92,0.99,0.67,0.22,1.0384,5.081,full_model_calibration
+101,"2,4-dichlorophenol",120-83-2,3.57,3.06,-3.67,0.96,0.82,0.54,0.17,1.0199,4.896,full_model_calibration
+102,"2,6-dichlorophenol",87-65-0,2.86,2.82,-3.68,0.9,0.86,0.36,0.24,1.0199,4.777,full_model_calibration
+103,"3,4-dichlorophenol",95-77-2,3.76,3.43,-4.75,1.02,1.24,0.93,0.0,1.0199,5.48,full_model_calibration
+104,"2,4,5-trichlorophenol",95-95-4,4.46,3.78,-4.32,1.07,0.92,0.73,0.1,1.1423,5.665,full_model_calibration
+105,"2,4,6-trichlorophenol",68821,3.8,3.76,-4.1,1.01,0.8,0.6,0.15,1.1423,5.67,full_model_calibration
+106,"3,4,5-trichlorophenol",609-19-8,4.71,4.35,-5.08,1.13,1.15,0.99,0.0,1.1423,6.464,full_model_calibration
+107,"2,3,4,5-tetrachlorophenol",4901-51-3,4.76,4.3,-4.26,1.17,0.88,0.7,0.13,1.2647,6.353,full_model_calibration
+108,pentachlorophenol,87-86-5,5.1,5.27,-3.92,1.22,0.91,0.66,0.06,1.3871,6.805,full_model_calibration
+109,4-fluorophenol,371-41-5,2.19,1.63,-4.67,0.67,0.97,0.63,0.23,0.7928,3.844,full_model_calibration
+110,4-bromophenol,106-41-2,2.4,2.38,-5.31,1.08,1.17,0.67,0.19,0.9501,5.004,full_model_calibration
+111,4-iodophenol,540-38-5,2.55,2.66,-5.41,1.38,1.22,0.68,0.2,1.0333,5.492,full_model_calibration
+112,2-nitrophenol,88-75-5,1.89,1.91,-3.43,1.02,1.05,0.05,0.37,0.9493,4.76,full_model_calibration
+113,3-nitrophenol,554-84-7,2.56,1.93,-6.99,1.05,1.57,0.79,0.23,0.9493,5.692,full_model_calibration
+114,4-nitrophenol,100-02-7,2.72,1.68,-7.65,1.07,1.72,0.82,0.26,0.9493,5.876,full_model_calibration
+115,"2,4-dinitrophenol",51-28-5,2.67,1.57,-5.56,1.2,1.49,0.09,0.56,1.1235,5.981,full_model_calibration
+116,"2,6-dinitrophenol",573-56-8,2.03,1.15,-6.7,1.22,2.04,0.17,0.48,1.1235,6.631,full_model_calibration
+117,"3,4-dinitrophenol",577-71-9,3.17,1.68,-9.02,1.32,2.25,1.14,0.16,1.1235,7.111,full_model_calibration
+118,"2-sec-butyl-4,6-dinitrophenol",88-85-7,3.73,3.66,-5.32,1.25,1.72,0.28,0.52,1.6871,8.346,full_model_calibration
+119,4-cyanophenol,767-00-0,2.11,1.44,-7.38,0.94,1.63,0.8,0.29,0.9298,5.42,full_model_calibration
+120,aniline,62-53-3,1.63,1.18,-4.16,0.96,0.96,0.26,0.41,0.8162,3.934,full_model_calibration
+121,"3,4-dimethylaniline",95-64-7,2.11,2.08,-4.18,0.96,0.97,0.2,0.49,1.098,5.089,full_model_calibration
+122,3-nitroaniline,72930,2.17,1.56,-6.42,1.2,1.71,0.4,0.35,0.9904,5.88,full_model_calibration
+123,"N,N-dimethylaniline",121-69-7,2.33,2.37,-2.65,0.96,0.81,0.0,0.41,1.098,4.701,full_model_calibration
+124,estrone,53-16-7,3.59,3.46,-10.42,1.73,2.05,0.5,1.08,2.1558,10.78,full_model_calibration
+125,-estradiol,50-28-2,3.33,3.97,-11.31,1.8,1.77,0.86,1.1,2.1988,11.1,full_model_calibration
+126,estriol,50-27-1,1.96,1.5,-17.17,1.97,1.74,1.06,1.63,2.2575,11.7,full_model_calibration
+127,progesterone,57-83-0,3.28,3.27,-10.87,1.45,3.29,0.0,1.14,2.6215,13.27,full_model_calibration
+128,diazepam,439-14-5,2.99,3.24,-8.59,2.17,1.78,0.0,1.27,2.0739,11.01,full_model_calibration
+129,lidocaine,137-58-6,2.15,2.57,-7.52,1.11,1.51,0.07,1.24,2.0589,9.127,full_model_calibration
+130,diclofenac,15307-86-5,4.45,4.6,-9.14,1.81,1.85,0.55,0.77,2.025,11.025,full_model_calibration
+131,ibuprofen,15687-27-1,3.8,3.9,-5.68,0.73,0.7,0.57,0.79,1.7771,7.184,full_model_calibration
+132,salicylic acid,69-72-7,2.55,2.16,-5.4,0.9,0.85,0.73,0.37,0.9904,4.732,full_model_calibration

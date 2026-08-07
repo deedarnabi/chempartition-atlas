@@ -1,0 +1,84 @@
+source_row,compound,casrn,smiles,observed_log_kbsa,log_kow,log_kaw,role
+1,n-hexane,110-54-3,CCCCCC,3.09,3.9,1.8750612633917,full_calibration
+2,n-heptane,142-82-5,CCCCCCC,3.59,4.66,1.9208187539523751,full_calibration
+3,n-octane,111-65-9,CCCCCCCC,4.01,5.18,2.126293790693266,full_calibration
+4,n-nonane,111-84-2,CCCCCCCCC,4.45,5.65,2.151267675330649,full_calibration
+5,cyclohexane,110-82-7,C1CCCCC1,2.01,3.44,0.7958800173440752,full_calibration
+6,cycloheptane,291-64-5,C1CCCCCC1,2.52,4.0,0.5882717068423291,full_calibration
+7,cyclooctane,292-64-8,C1CCCCCCC1,2.98,4.45,1.17944,full_calibration
+8,1-nonene,124-11-8,CCCCCCCC=C,4.22,5.15,1.5223355376023853,full_calibration
+9,1-heptyne,628-71-7,CCCCCC#C,2.49,3.4418645999999997,0.4692081720852933,full_calibration
+10,1-chlorooctane,111-85-3,CCCCCCCCCl,3.85,4.641954800000001,0.1995723549052041,full_calibration
+11,tetrachloromethane,56-23-5,ClC(Cl)(Cl)Cl,1.77,2.83,0.0606978403536116,full_calibration
+12,trichloroethene,79-01-6,ClC=C(Cl)Cl,1.88,2.42,-0.3867750112139943,full_calibration
+13,tetrachloroethene,127-18-4,ClC(=C(Cl)Cl)Cl,2.4,3.4,-0.1322379753497993,full_calibration
+14,tribromomethane,75-25-2,BrC(Br)Br,1.95,2.4,-1.6518574596903777,full_calibration
+15,g-hexachlorocyclohexane,58-89-9,Cl[C@@H]1[C@H](Cl)[C@@H](Cl)[C@@H]([C@@H]([C@H]1Cl)Cl)Cl,2.46,4.14,-3.6692481227163305,full_calibration
+16,isoflurane,26675-46-7,FC(OC(C(F)(F)F)Cl)F,1.58,2.06,0.0776706550223862,full_calibration
+17,enflurane,13838-16-9,FC(OC(C(Cl)F)(F)F)F,1.59,2.1,0.026475,full_calibration
+18,halothane,151-67-7,ClC(C(F)(F)F)Br,1.62,2.3,-0.0727152037983931,full_calibration
+19,methoxyflurane,76-38-0,COC(C(Cl)Cl)(F)F,1.77,2.21,-0.812009517644611,full_calibration
+20,di-n-butyl ether,142-96-1,CCCCOCCCC,2.01,3.21,-0.6020599913279624,full_calibration
+21,di-n-pentyl ether,693-65-2,CCCCCOCCCCC,3.0,4.2795082,-0.4394349999999996,full_calibration
+22,2-octanone,111-13-7,CCCCCCC(=O)C,2.09,2.37,-2.1060533924479263,full_calibration
+23,2-nonanone,821-55-6,CCCCCCCC(=O)C,2.48,3.14,-1.8155451774595168,full_calibration
+24,2-decanone,693-54-9,CCCCCCCCC(=O)C,2.88,3.73,-1.9089850000000004,full_calibration
+25,1-nitrooctane,629-37-8,CCCCCCCCN(=O)=O,3.38,3.56782,-1.6672199999999997,full_calibration
+26,tri-n-butyl phosphate,126-73-8,CCCCOP(=O)(OCCCC)OCCCC,2.47,4.0,-4.230992129056226,full_calibration
+27,benzene,71-43-2,c1ccccc1,1.58,2.13,-0.6359182585889298,full_calibration
+28,toluene,108-88-3,Cc1ccccc1,2.26,2.73,-0.5580431623435885,full_calibration
+29,ethylbenzene,100-41-4,CCc1ccccc1,2.7,3.15,-0.4836850242220507,full_calibration
+30,n-propylbenzene,103-65-1,CCCc1ccccc1,2.95,3.69,-0.3590219426416679,full_calibration
+31,styrene,100-42-5,C=Cc1ccccc1,2.76,2.95,-0.9408785478813434,full_calibration
+32,chlorobenzene,108-90-7,Clc1ccccc1,2.32,2.84,-0.8874508526847685,full_calibration
+33,"1,2-dichlorobenzene",95-50-1,Clc1ccccc1Cl,3.03,3.43,-1.0969100130080565,full_calibration
+34,"1,2,4-trimethylbenzene",95-63-6,Cc1ccc(c(c1)C)C,3.35,3.63,-0.5906305295471805,full_calibration
+35,"1,4-dibromobenzene",106-37-6,Brc1ccc(cc1)Br,3.97,3.79,-1.4293597828230595,full_calibration
+36,"1,2,4-trichlorobenzene",120-82-1,Clc1ccc(c(c1)Cl)Cl,3.6,4.02,-1.2279228973285496,full_calibration
+37,"1,2,3,4-tetrachlorobenzene",634-66-2,Clc1c(Cl)ccc(c1Cl)Cl,4.21,4.6,-1.4993976494308143,full_calibration
+38,hexafluorobenzene,392-56-3,Fc1c(F)c(F)c(c(c1F)F)F,1.55,2.55,0.3541299999999996,full_calibration
+39,methylpentafluorobenzene,771-56-2,Fc1c(C)c(F)c(c(c1F)F)F,2.32,3.0725412,0.1746699999999998,full_calibration
+40,indene,95-13-6,c1ccc2c(c1)C=CC2,2.92,2.92,-1.648095,full_calibration
+41,naphthalene,91-20-3,c1ccc2c(c1)cccc2,3.56,3.3,-1.7367585652254185,full_calibration
+42,dibenzofuran,132-64-9,c1ccc2c(c1)oc1c2cccc1,3.79,4.12,-2.0518316382728683,full_calibration
+43,dibenzothiophene,132-65-0,c1ccc2c(c1)sc1c2cccc1,4.16,4.38,-2.8512945414339512,full_calibration
+44,phenanthrene,85-01-8,c1ccc2c(c1)c1ccccc1cc2,4.15,4.46,-2.753870874336564,full_calibration
+45,fluoranthene,206-44-0,c1ccc2c(c1)c1cccc3c1c2ccc3,4.28,5.16,-3.432777519824555,full_calibration
+46,pyrene,129-00-0,c1cc2ccc3c4c2c(c1)ccc4ccc3,4.76,4.88,-3.3046642803190758,full_calibration
+47,chrysene,218-01-9,c1ccc2c(c1)c1ccc3c(c1cc2)cccc3,4.46,5.81,-3.661709552844332,full_calibration
+48,benzo[b]fluoranthene,205-99-2,c1ccc2c(c1)c1cc3ccccc3c3c1c2ccc3,4.42,5.78,-4.562645872151825,full_calibration
+49,benzo[ghi]perylene,191-24-2,c1cc2ccc3c4c2c(c1)c1cccc2c1c4c(cc3)cc2,4.76,6.763353200000001,-6.587529999999998,full_calibration
+50,anisole,100-66-3,COc1ccccc1,2.16,2.11,-1.6953658800671936,full_calibration
+51,valerophenone,1009-14-9,CCCCC(=O)c1ccccc1,2.7,3.2854924000000008,-2.9801699999999998,full_calibration
+52,benzophenone,119-61-9,O=C(c1ccccc1)c1ccccc1,2.62,3.18,-4.462919999999999,full_calibration
+53,di-n-propyl phthalate,131-16-8,CCCOC(=O)c1ccccc1C(=O)OCCC,2.84,3.27,-4.774906195570496,full_calibration
+54,2-nitrotoluene,88-72-2,O=N(=O)c1ccccc1C,2.12,2.3,-3.2833012287035497,full_calibration
+55,"2,4-dinitrotoluene",121-14-2,O=N(=O)c1ccc(c(c1)N(=O)=O)C,1.73,1.98,-5.647817481888637,full_calibration
+56,1-nitronaphthalene,86-57-7,O=N(=O)c1cccc2c1cccc2,3.17,3.19,-4.134698573897456,full_calibration
+57,4-nitroanisole,100-17-4,COc1ccc(cc1)N(=O)=O,2.48,2.03,-4.66589,full_calibration
+58,"N,N-diethylaniline",91-66-7,CCN(c1ccccc1)CC,2.27,3.31,-2.096910013008056,full_calibration
+59,1-hexanol,111-27-3,CCCCCCO,1.64,2.03,-3.1472151313194523,full_calibration
+60,1-heptanol,111-70-6,CCCCCCCO,2.18,2.62,-3.1060533924479263,full_calibration
+61,1-octanol,111-87-5,CCCCCCCCO,2.74,3.0,-2.9910451573470738,full_calibration
+62,1-nonanol,143-08-8,CCCCCCCCCO,3.1,3.77,-2.8916605252111616,full_calibration
+63,4-ethyl-3-hexanol,19780-44-0,CCC(C(CC)O)CC,1.48,2.7803430000000007,-2.846185,full_calibration
+64,4-chlorobenzyl alcohol,873-76-7,OCc1ccc(cc1)Cl,2.1,1.96,-5.02252,full_calibration
+65,4-n-propylphenol,645-56-7,CCCc1ccc(cc1)O,2.59,3.2,-4.323306390375134,full_calibration
+66,2-phenylphenol,90-43-7,Oc1ccccc1c1ccccc1,2.62,3.09,-4.359021942641668,full_calibration
+67,4-fluorophenol,371-41-5,Oc1ccc(cc1)F,1.57,1.77,-4.532022124720207,full_calibration
+68,3-chlorophenol,108-43-0,Oc1cccc(c1)Cl,2.35,2.5,-4.842392146638332,full_calibration
+69,4-chlorophenol,106-48-9,Oc1ccc(cc1)Cl,2.43,2.39,-4.5829437008808895,full_calibration
+70,4-bromophenol,106-41-2,Oc1ccc(cc1)Br,2.81,2.59,-5.201234294418437,full_calibration
+71,4-iodophenol,540-38-5,Oc1ccc(cc1)I,3.41,2.91,-5.406245,full_calibration
+72,bisphenol A,80-05-7,CC(c1ccc(cc1)O)(c1ccc(cc1)O)C,2.88,3.32,-10.559675,full_calibration
+73,4-nitroaniline,100-01-6,Nc1ccc(cc1)N(=O)=O,1.69,1.39,-7.279840696594043,full_calibration
+74,2-chloroaniline,95-51-2,Nc1ccccc1Cl,1.95,1.9,-3.648622476524867,full_calibration
+75,4-iodoaniline,540-37-4,Nc1ccc(cc1)I,2.95,2.34,-5.139180000000001,full_calibration
+76,4-aminobiphenyl,92-67-1,Nc1ccc(cc1)c1ccccc1,2.55,2.86,-5.82924,full_calibration
+77,indole,120-72-9,c1ccc2c(c1)[nH]cc2,2.25,2.14,-4.657577319177793,full_calibration
+78,carbazole,86-74-8,c1ccc2c(c1)[nH]c1c2cccc1,3.52,3.72,-5.315753252484687,full_calibration
+79,metolachlor,51218-45-2,COCC(N(c1c(C)cccc1CC)C(=O)CCl)C,1.74,2.9,-6.425968732272281,full_calibration
+80,atrazine,1912-24-9,CCNc1nc(NC(C)C)nc(n1)Cl,1.77,2.61,-7.007299238741499,full_calibration
+81,diazepam,439-14-5,Clc1ccc2c(c1)C(=NCC(=O)N2C)c1ccccc1,2.68,2.82,-8.594055,full_calibration
+82,estrone,53-16-7,Oc1ccc2c(c1)CC[C@@H]1[C@@H]2CC[C@]2([C@H]1CCC2=O)C,2.69,3.13,-10.42521,full_calibration
+83,endosulfan a,115-29-7,O=S1OCC2C(CO1)C1(C(C2(Cl)C(=C1Cl)Cl)(Cl)Cl)Cl,3.24,3.83,-2.5672978850687507,full_calibration

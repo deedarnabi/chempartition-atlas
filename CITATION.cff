@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite ChemPartition Atlas and the source
+  publication displayed for every model used in your analysis.
+title: ChemPartition Atlas
+type: software
+authors:
+  - family-names: Nabi
+    given-names: Deedar
+version: 1.0.0
+date-released: 2026-08-07
+license: MIT
+abstract: >-
+  An interactive research application for estimating and exploring selected
+  partitioning, biological, dermal, sensory, neuroactivity, and passive-
+  sampling properties of neutral organic chemicals using published linear
+  free-energy relationships.
+keywords:
+  - chemical partitioning
+  - linear free-energy relationships
+  - tissue distribution
+  - environmental chemistry
+  - Streamlit

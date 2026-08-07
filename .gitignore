@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+evidence/source_supplements/
+evidence/*_paper_text.txt
+evidence/model_registry_pre_audit.json
+*.log
+private_source_evidence/
+

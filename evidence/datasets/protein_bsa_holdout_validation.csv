@@ -1,0 +1,17 @@
+source_row,compound,casrn,smiles,observed_log_kbsa,log_kow,log_kaw,role
+1,n-hexane,110-54-3,CCCCCC,3.09,3.9,1.88,holdout_validation
+2,n-nonane,111-84-2,CCCCCCCCC,4.45,5.65,2.15,holdout_validation
+3,1-chlorooctane,111-85-3,CCCCCCCCCl,3.85,4.64,0.2,holdout_validation
+4,halothane,151-67-7,ClC(C(F)(F)F)Br,1.62,2.3,-0.07,holdout_validation
+5,di-n-pentyl ether,693-65-2,CCCCCOCCCCC,3.0,4.28,-0.44,holdout_validation
+6,tri-n-butyl phosphate,126-73-8,CCCCOP(=O)(OCCCC)OCCCC,2.47,4.0,-4.23,holdout_validation
+7,"1,2-dichlorobenzene",95-50-1,Clc1ccccc1Cl,3.03,3.43,-1.1,holdout_validation
+8,phenanthrene,85-01-8,c1ccc2c(c1)c1ccccc1cc2,4.15,4.46,-2.75,holdout_validation
+9,2-nitrotoluene,88-72-2,O=N(=O)c1ccccc1C,2.12,2.3,-3.28,holdout_validation
+10,1-heptanol,111-70-6,CCCCCCCO,2.18,2.62,-3.11,holdout_validation
+11,4-chlorobenzyl alcohol,873-76-7,OCc1ccc(cc1)Cl,2.1,1.96,-5.02,holdout_validation
+12,4-fluorophenol,371-41-5,Oc1ccc(cc1)F,1.57,1.77,-4.53,holdout_validation
+13,4-chlorophenol,106-48-9,Oc1ccc(cc1)Cl,2.43,2.39,-4.58,holdout_validation
+14,4-iodoaniline,540-37-4,Nc1ccc(cc1)I,2.95,2.34,-5.14,holdout_validation
+15,carbazole,86-74-8,c1ccc2c(c1)[nH]c1c2cccc1,3.52,3.72,-5.32,holdout_validation
+16,metolachlor,51218-45-2,COCC(N(c1c(C)cccc1CC)C(=O)CCl)C,1.74,2.9,-6.43,holdout_validation
