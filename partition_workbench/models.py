@@ -41,10 +41,11 @@ def equation_text(model: Mapping[str, Any]) -> str:
     """Return a readable equation from a registry model."""
 
     left = model["response_label"]
-    pieces = [f"{float(model.get('intercept', 0.0)):.3f}"]
+    precision = 6 if model.get("status") == "research_preview" else 3
+    pieces = [f"{float(model.get('intercept', 0.0)):.{precision}f}"]
     for name, coefficient in model["coefficients"].items():
         sign = "+" if float(coefficient) >= 0 else "-"
-        pieces.append(f" {sign} {abs(float(coefficient)):.3f} x {name}")
+        pieces.append(f" {sign} {abs(float(coefficient)):.{precision}f} x {name}")
     if model.get("species_offsets"):
         pieces.append(" + species offset")
     return left + " = " + "".join(pieces)

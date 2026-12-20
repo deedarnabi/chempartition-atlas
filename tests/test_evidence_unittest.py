@@ -38,10 +38,11 @@ class EvidenceTests(unittest.TestCase):
     def test_every_published_model_has_row_level_evidence(self):
         registry = json.loads((ROOT / "model_registry.json").read_text(encoding="utf-8"))
         audit = pd.read_csv(ROOT / "evidence" / "reproducibility_audit.csv")
-        self.assertEqual(len(audit), len(registry["models"]))
+        published = [model for model in registry["models"] if model.get("status") != "research_preview"]
+        self.assertEqual(len(audit), len(published))
         self.assertEqual(len(audit), 28)
         self.assertTrue(audit["model_id"].is_unique)
-        self.assertEqual(set(audit["model_id"]), {model["id"] for model in registry["models"]})
+        self.assertEqual(set(audit["model_id"]), {model["id"] for model in published})
         self.assertTrue((pd.to_numeric(audit["available_row_count"], errors="coerce") > 0).all())
         self.assertFalse((audit["audit_class"] == "requires_source_review").any())
 

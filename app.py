@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import json
 from pathlib import Path
 
 import pandas as pd
@@ -15,8 +16,9 @@ from partition_workbench.comptox import (
     SelectedProperty,
     enrich_table,
 )
+from partition_workbench.cuticle import add_cuticle_metadata, is_cuticle, range_check
 from partition_workbench.evidence_view import render_evidence_page
-from partition_workbench.imports import canonicalise_columns, read_uploaded_table
+from partition_workbench.imports import ambiguous_partition_headers, canonicalise_columns, read_uploaded_table
 from partition_workbench.inputs import henry_to_log_kaw
 from partition_workbench.models import (
     compatible_models,
@@ -48,6 +50,13 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 REGISTRY = load_registry()
 MODELS = REGISTRY["models"]
 VERSION = REGISTRY["release"]
+CUTICLE_EXAMPLE = PROJECT_ROOT / "sample_data" / "plant_cuticle_example.csv"
+CUTICLE_NOTE = (
+    "**Plant cuticle · Unpublished research preview**  \n"
+    "Each model predicts log₁₀ of the cuticle-to-water or cuticle-to-air concentration "
+    "ratio for neutral compounds at equilibrium. The reference data cover different plant "
+    "materials and measurement bases. Results are screening estimates and cannot predict uptake rates."
+)
 
 st.set_page_config(
     page_title="ChemPartition Atlas",
@@ -175,6 +184,7 @@ def render_calculation_result(
     values: dict[str, float],
     species: str,
     bundle: ChemicalInputBundle | None = None,
+    manual_details: dict | None = None,
 ) -> None:
     result = evaluate_model(model, values, species=species)
     left, right = st.columns([0.44, 0.56], gap="large")
@@ -198,6 +208,12 @@ def render_calculation_result(
             descriptor_profile(values, model["required_inputs"]),
             width="stretch", key=f"single_profile_{model['id']}",
         )
+    if is_cuticle(model):
+        flag = range_check(model, values)
+        if flag.startswith("Outside"):
+            st.warning(flag + ". Treat this estimate as an extrapolation.")
+        else:
+            st.caption(flag + ". Individual ranges alone do not establish applicability.")
     if bundle:
         reference = reference_for(model)
         export = pd.DataFrame([{
@@ -218,12 +234,28 @@ def render_calculation_result(
             "retrieved_at_utc": bundle.retrieved_at,
             "model_citation": reference["citation"],
         }])
+        if is_cuticle(model):
+            export.pop("species")
+            export[model["result_column"]] = result["estimate"]
+            export = add_cuticle_metadata(export, [model])
         st.download_button(
             "Download result with input provenance",
             export.to_csv(index=False).encode("utf-8"),
             file_name="chempartition_atlas_result_with_provenance.csv",
-            mime="text/csv", width="stretch",
+            mime="text/csv", width="stretch", on_click="ignore",
         )
+
+    elif is_cuticle(model):
+        export = pd.DataFrame([{
+            **values, **(manual_details or {}), model["result_column"]: result["estimate"],
+            "model_id": model["id"], "input_basis": "Manual entry",
+        }])
+        export = add_cuticle_metadata(export, [model])
+        st.download_button(
+            "Download plant cuticle result", export.to_csv(index=False).encode("utf-8"),
+            file_name=f"{model['result_column']}.csv", mime="text/csv", width="stretch", on_click="ignore",
+        )
+
 
 def reference_block(model: dict) -> None:
     reference = reference_for(model)
@@ -231,12 +263,32 @@ def reference_block(model: dict) -> None:
         st.markdown(f'<div class="formula">{equation_text(model)}</div>', unsafe_allow_html=True)
         metrics = st.columns(3)
         metrics[0].metric("Calibration n", model["n"])
-        metrics[1].metric("R²", f'{model["r2"]:.3f}')
-        metrics[2].metric("RMSE", f'{model["rmse"]:.3f}')
+        metrics[1].metric("Fit R²", f'{model["r2"]:.3f}')
+        metrics[2].metric("Fit RMSE", f'{model["rmse"]:.3f}')
+        if is_cuticle(model):
+            held = model["held_out"]
+            st.caption(
+                f"Internal split · {held['training_n']} training, {held['test_n']} held out. "
+                f"Test RMSE {held['rmse']:.4f} log units using the training-only fit. "
+                "The calculator uses the full-data coefficients. The displayed equation is rounded."
+            )
+            st.write(f"Concentration ratio · {model['direction']}")
+            st.caption("Input ranges observed in the full dataset")
+            st.dataframe(pd.DataFrame([
+                {"Input": key, "Minimum": low, "Maximum": high}
+                for key, (low, high) in model["input_bounds"].items()
+            ]), hide_index=True, width="stretch")
+            st.download_button(
+                "Download full-precision model", json.dumps(model, ensure_ascii=False, indent=2),
+                file_name=f"{model['id']}.json", mime="application/json",
+            )
         st.write(f'**Model location:** {model["model_location"]}')
         st.write(f'**Applicability:** {model["applicability"]}')
         st.write(reference["citation"])
-        st.link_button("Open the publication", reference["doi"])
+        if reference.get("doi"):
+            st.link_button("Open the publication", reference["doi"])
+        else:
+            st.caption("Unpublished model · See Evidence & datasets for the calculation checks.")
 
 
 def overview_page() -> None:
@@ -245,9 +297,9 @@ def overview_page() -> None:
         <section class="hero">
           <div class="eyebrow">Research software · Version {VERSION}</div>
           <h1>ChemPartition Atlas</h1>
-          <p>Estimate biological, dermal, sensory, and passive-sampling
-          properties of neutral organic chemicals using either the rapid
-          logKow/logKaw route or published Abraham-descriptor models.</p>
+          <p>Estimate plant cuticle partitioning, biological, dermal, sensory and
+          passive-sampling properties of neutral organic chemicals from
+          logKow and logKaw or Abraham descriptors.</p>
         </section>
         """,
         unsafe_allow_html=True,
@@ -258,10 +310,10 @@ def overview_page() -> None:
         <div class="card-grid four-cards">
           <article class="card"><div class="eyebrow">Rapid screening</div>
           <strong>Two-parameter LFERs</strong><p>Supply logKow and dimensionless
-          logKaw to screen skin, lipid, protein, blood, and sensory endpoints.</p></article>
+          logKaw for cuticle, skin, lipid, protein, blood and sensory endpoints.</p></article>
           <article class="card"><div class="eyebrow">Mechanistic detail</div>
           <strong>Abraham pp-LFERs</strong><p>Supply E, S, A, B, V, and/or L for
-          endpoint-specific sensory, air-blood, and PE-water models.</p></article>
+          plant cuticle, sensory, air-blood and PE-water models.</p></article>
           <article class="card"><div class="eyebrow">Database bridge</div>
           <strong>UFZ export import</strong><p>Upload an XLS, XLSX, or CSV export.
           Descriptor provenance and applicability-domain columns are preserved.</p></article>
@@ -274,10 +326,16 @@ def overview_page() -> None:
         unsafe_allow_html=True,
     )
     count_cols = st.columns(4)
-    count_cols[0].metric("Published models", len(MODELS))
-    count_cols[1].metric("Primary papers", len(REGISTRY["references"]))
+    preview_count = sum(m.get("status") == "research_preview" for m in MODELS)
+    count_cols[0].metric("Published models", len(MODELS) - preview_count)
+    count_cols[1].metric("Research previews", preview_count)
     count_cols[2].metric("Input routes", 4)
     count_cols[3].metric("Supported file types", 3)
+    st.info(
+        "**Plant cuticle · Research preview**  \n"
+        "Choose **Single chemical → Plant cuticle** to estimate log Kcw or log Kca. "
+        "To compare all four equations, choose **Batch screening → Naphthalene example**."
+    )
     st.markdown("## Recommended workflow")
     st.write(
         "Start with **Single chemical** to understand one equation. Use "
@@ -305,7 +363,7 @@ def select_model(family: str, key_prefix: str) -> dict:
         format_func=lambda model_id: next(
             model["name"] for model in candidates if model["id"] == model_id
         ),
-        key=f"{key_prefix}_model",
+        key=f"{key_prefix}_model_{family}_{category}",
     )
     return next(model for model in candidates if model["id"] == selected_id)
 
@@ -314,13 +372,17 @@ def single_chemical_page() -> None:
     page_header(
         "Guided calculator",
         "Estimate one chemical",
-        "Choose an input route, inspect its provenance, and then run a compatible published model.",
+        "Choose an input route, inspect its provenance, and then run a compatible model.",
     )
     family = st.radio(
         "Input route", ["Two-parameter LFER", "Abraham pp-LFER"], horizontal=True
     )
     model = select_model(family, "single")
     st.markdown(f"### {model['name']}")
+    if is_cuticle(model):
+        st.info(CUTICLE_NOTE)
+        if model["direction"] == "cuticle / air":
+            st.caption("Some reference values were calculated from water partitioning and log Kaw.")
     species = model.get("default_species", "human")
 
     if family == "Two-parameter LFER":
@@ -328,7 +390,8 @@ def single_chemical_page() -> None:
             "How should logKow and logKaw be supplied?",
             ["Retrieve from EPA CompTox", "Enter values manually"],
             horizontal=True,
-            key="two_parameter_input_mode",
+            index=1 if is_cuticle(model) else 0,
+            key="cuticle_input_mode" if is_cuticle(model) else "two_parameter_input_mode",
         )
         if input_mode == "Retrieve from EPA CompTox":
             st.caption(
@@ -402,21 +465,33 @@ def single_chemical_page() -> None:
             return
 
     values: dict[str, float] = {}
+    defaults = {"log_kow": 3.0, "log_kaw": -2.0, "E": 0.70, "S": 0.80,
+                "A": 0.10, "B": 0.40, "V": 1.20, "L": 4.00}
+    if is_cuticle(model):
+        defaults.update(pd.read_csv(CUTICLE_EXAMPLE).iloc[0].to_dict())
+        st.caption(
+            "Starting log values and descriptors illustrate naphthalene (CAS RN 91-20-3). "
+            "Enter your own values for other compounds."
+        )
+    if family == "Two-parameter LFER":
+        kaw_route = st.radio(
+            "Air-water input",
+            ["Enter dimensionless logKaw", "Convert a Henry constant"],
+            horizontal=True,
+        )
+    manual_details = {}
     with st.form("single_model_form"):
         if family == "Two-parameter LFER":
             first, second = st.columns(2)
             with first:
                 values["log_kow"] = st.number_input(
-                    "logKow (octanol-water)", value=3.0000, format="%.4f"
+                    "logKow (octanol-water)", value=defaults["log_kow"], format="%.4f"
                 )
             with second:
-                kaw_route = st.radio(
-                    "Air-water input",
-                    ["Enter dimensionless logKaw", "Convert a Henry constant"],
-                )
                 if kaw_route == "Enter dimensionless logKaw":
                     values["log_kaw"] = st.number_input(
-                        "Dimensionless logKaw", value=-2.0000, format="%.4f"
+                        "Dimensionless logKaw", value=defaults["log_kaw"],
+                        format="%.15g" if is_cuticle(model) else "%.4f"
                     )
                 else:
                     h_value = st.number_input(
@@ -433,14 +508,12 @@ def single_chemical_page() -> None:
                     values["log_kaw"] = henry_to_log_kaw(
                         h_value, h_unit, temperature
                     )
+                    manual_details = {"henry_volatility_constant": h_value, "henry_unit": h_unit,
+                                      "temperature_k": temperature}
                     st.caption(
                         f"Converted dimensionless logKaw: {values['log_kaw']:.4f}"
                     )
         else:
-            defaults = {
-                "E": 0.70, "S": 0.80, "A": 0.10,
-                "B": 0.40, "V": 1.20, "L": 4.00,
-            }
             columns = st.columns(min(3, len(model["required_inputs"])))
             for index, descriptor in enumerate(model["required_inputs"]):
                 with columns[index % len(columns)]:
@@ -458,7 +531,7 @@ def single_chemical_page() -> None:
             "Calculate property", type="primary", width="stretch"
         )
     if submitted:
-        render_calculation_result(model, values, species)
+        render_calculation_result(model, values, species, manual_details=manual_details)
     reference_block(model)
 
 def render_tissue_distribution_result(
@@ -845,17 +918,25 @@ def tissue_distribution_page() -> None:
 def batch_page() -> None:
     page_header(
         "Screening workspace", "Batch screening",
-        "Upload a general input table or an export from UFZ-LSER; recognized columns are normalized automatically.",
+        "Upload a table, import a UFZ-LSER export or try the naphthalene example.",
     )
     source_type = st.radio(
-        "Table source", ["General CSV or Excel table", "UFZ-LSER export"],
+        "Table source", ["General CSV or Excel table", "UFZ-LSER export", "Naphthalene example"],
         horizontal=True,
     )
-    uploaded = st.file_uploader(
-        "Input table", type=["csv", "xlsx", "xls"],
-        help="One chemical per row. Original uploaded files are processed in memory and are not modified.",
-    )
-    if uploaded is None:
+    example = source_type == "Naphthalene example"
+    if example:
+        st.caption("Compare both model families for naphthalene using the study inputs.")
+        st.download_button(
+            "Download naphthalene inputs", CUTICLE_EXAMPLE.read_bytes(),
+            file_name=CUTICLE_EXAMPLE.name, mime="text/csv",
+        )
+    else:
+        uploaded = st.file_uploader(
+            "Input table", type=["csv", "xlsx", "xls"],
+            help="One chemical per row. Original uploaded files are processed in memory and are not modified.",
+        )
+    if not example and uploaded is None:
         template = pd.DataFrame([{
             "name": "replace_with_chemical_name", "casrn": "", "dtxsid": "",
             "dtxcid": "", "smiles": "",
@@ -869,7 +950,7 @@ def batch_page() -> None:
         )
         return
     try:
-        raw = read_uploaded_table(uploaded, uploaded.name)
+        raw = pd.read_csv(CUTICLE_EXAMPLE) if example else read_uploaded_table(uploaded, uploaded.name)
         data, warnings = canonicalise_columns(raw)
     except Exception as exc:
         st.error(f"The table could not be read: {exc}")
@@ -884,7 +965,7 @@ def batch_page() -> None:
     source_columns = [
         column for column in ("dtxsid", "casrn", "name") if column in data.columns
     ]
-    if source_columns:
+    if source_columns and not example:
         st.markdown("### Optional EPA CompTox enrichment")
         st.caption(
             "Fill only missing logKow or logKaw values. Existing values are preserved. "
@@ -941,13 +1022,35 @@ def batch_page() -> None:
                     mime="text/csv",
                     width="stretch",
                 )
-    else:
+    elif not example:
         st.info(
             "Add a DTXSID, CAS RN, or chemical-name column to enable EPA CompTox enrichment."
         )
-    st.caption(f"{len(data)} rows · recognized columns: {', '.join(map(str, data.columns))}")
+    st.caption(f"{len(data)} {'row' if len(data) == 1 else 'rows'} · {', '.join(map(str, data.columns))}")
     st.dataframe(data.head(50), width="stretch", hide_index=True)
     available = compatible_models(data.columns)
+    scope = "Plant cuticle" if example else st.radio(
+        "Model scope", ["Published models", "Plant cuticle", "All models"], horizontal=True
+    )
+    if scope == "Published models":
+        available = [m for m in available if not is_cuticle(m)]
+    else:
+        if scope == "Plant cuticle":
+            available = [m for m in available if is_cuticle(m)]
+        st.info(CUTICLE_NOTE)
+        st.caption(
+            "Use log_kow and log_kaw for both two-parameter models. The Abraham water model "
+            "uses E, S, B and V. The air model uses E, S, A, B and L. Enter log₁₀ of dimensionless "
+            "Kaw. Convert Henry constants before upload."
+        )
+        if ambiguous_partition_headers(raw.columns):
+            st.warning(
+                "A partition column does not specify a logarithm. To enable the two-parameter "
+                "cuticle models, supply explicit log_kow and log_kaw columns with base-10 values."
+            )
+            available = [m for m in available if not (
+                is_cuticle(m) and m["family"] == "Two-parameter LFER"
+            )]
     if not available:
         st.error(
             "No model has all required columns. Supply log_kow and log_kaw, or "
@@ -982,18 +1085,51 @@ def batch_page() -> None:
         if not selected:
             st.warning("Select at least one model.")
             return
+        cuticle = [m for m in selected if is_cuticle(m)]
+        if cuticle:
+            reserved = {"cuticle_source", "cuticle_version"}
+            for model in cuticle:
+                reserved.update([model["result_column"], model["result_column"] + "_range_flag"])
+            if reserved.intersection(data.columns):
+                st.error("Rename or remove the previous cuticle result columns before recalculating.")
+                return
         output = evaluate_table(data, selected, species=species)
-        st.success(f"Calculated {len(selected)} models for {len(output)} input rows.")
-        st.dataframe(output, width="stretch", hide_index=True)
+        if cuticle:
+            output = add_cuticle_metadata(output, cuticle)
+            st.caption(
+                "Range flags compare individual inputs with the fitted ranges. A blank result indicates "
+                "a missing or invalid input. Check applicability even if every input is within range."
+            )
+        st.success(f"Calculated {len(selected)} {'model' if len(selected) == 1 else 'models'} "
+                   f"for {len(output)} input {'row' if len(output) == 1 else 'rows'}.")
+        if example:
+            st.markdown("### Naphthalene · equilibrium partitioning")
+            comparison = {}
+            for model in selected:
+                column = model["result_column"]
+                label = "log Kcw · water" if column.startswith("log_Kcw_") else "log Kca · air"
+                comparison.setdefault(model["family"], {})[label] = output.iloc[0][column]
+            summary = pd.DataFrame.from_dict(comparison, orient="index")
+            summary = summary.reindex(columns=[c for c in ("log Kcw · water", "log Kca · air") if c in summary])
+            summary.index.name = "Model family"
+            st.dataframe(
+                summary.reset_index(), hide_index=True, width="stretch",
+                column_config={c: st.column_config.NumberColumn(format="%.4f") for c in summary},
+            )
+            st.caption("Both ratios use the cuticle concentration in the numerator. The example illustrates how the equations differ for the same compound.")
+            with st.expander("Full results and input range checks"):
+                st.dataframe(output, width="stretch", hide_index=True)
+        else:
+            st.dataframe(output, width="stretch", hide_index=True)
         st.download_button(
             "Download complete results as CSV", output.to_csv(index=False).encode("utf-8"),
-            file_name="chempartition_atlas_results.csv", mime="text/csv",
+            file_name="chempartition_atlas_results.csv", mime="text/csv", on_click="ignore",
             width="stretch",
         )
-        if len(output) == 1:
+        if len(output) == 1 and not example:
             rows = [
-                {"model": model["name"], "family": model["family"],
-                 "estimate": output.iloc[0][model["result_column"]]}
+                {"model": model["result_column"] if is_cuticle(model) else model["name"],
+                 "family": model["family"], "estimate": output.iloc[0][model["result_column"]]}
                 for model in selected
                 if pd.notna(output.iloc[0][model["result_column"]])
             ]
@@ -1013,7 +1149,8 @@ def model_library_page() -> None:
         "Property": model["name"], "Category": model["category"],
         "Input route": model["family"], "Response": model["response_label"],
         "Inputs": ", ".join(model["required_inputs"]), "n": model["n"],
-        "R2": model["r2"], "RMSE": model["rmse"],
+        "Fit R²": model["r2"], "Fit RMSE": model["rmse"],
+        "Status": "Unpublished preview" if is_cuticle(model) else "Published",
         "Source": reference_for(model)["short"],
     } for model in MODELS])
     categories = st.multiselect(
@@ -1024,12 +1161,13 @@ def model_library_page() -> None:
         "Filter input routes", sorted(table["Input route"].unique()),
         default=sorted(table["Input route"].unique()),
     )
-    st.dataframe(
-        table[table["Category"].isin(categories) & table["Input route"].isin(families)],
-        width="stretch", hide_index=True,
-    )
+    filtered = table[table["Category"].isin(categories) & table["Input route"].isin(families)]
+    st.dataframe(filtered, width="stretch", hide_index=True)
+    if filtered.empty:
+        st.info("Select at least one compatible category and input route.")
+        return
     model_id = st.selectbox(
-        "Inspect a model", [model["id"] for model in MODELS],
+        "Inspect a model", [MODELS[i]["id"] for i in filtered.index],
         format_func=lambda value: next(
             f"{model['name']} · {model['family']}"
             for model in MODELS if model["id"] == value

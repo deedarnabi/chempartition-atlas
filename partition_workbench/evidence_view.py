@@ -8,6 +8,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+from .models import load_registry
+
 
 STATUS_LABELS = {
     "exact_row_level_reproduction": "Equation reproduced from source rows",
@@ -45,9 +47,40 @@ def render_evidence_page(project_root: Path) -> None:
     metrics[2].metric("Normalized dataset files", summary["normalized_dataset_files"])
     metrics[3].metric("Source-linked datasets", summary["source_linked_nonredistributed_datasets"])
 
-    audit_tab, data_tab, provenance_tab = st.tabs(
-        ["Model-level audit", "Training & validation data", "Licensing & provenance"]
+    audit_tab, data_tab, preview_tab, provenance_tab = st.tabs(
+        ["Model-level audit", "Training & validation data", "Plant cuticle", "Licensing & provenance"]
     )
+    with preview_tab:
+        preview = manifest["research_preview"]
+        st.subheader("Plant cuticle · Unpublished research preview")
+        st.write(preview["source"])
+        st.caption("The published model counts and audit exclude these four models.")
+        models = [m for m in load_registry()["models"] if m["id"] in preview["models"]]
+        st.dataframe(pd.DataFrame([{
+            "Result": model["result_column"],
+            "Inputs": ", ".join(model["required_inputs"]),
+            "Full n": model["n"],
+            "Fit R²": model["r2"],
+            "Fit RMSE": model["rmse"],
+            "Training n": model["held_out"]["training_n"],
+            "Test n": model["held_out"]["test_n"],
+            "Test RMSE": model["held_out"]["rmse"],
+        } for model in models]), width="stretch", hide_index=True)
+        st.write(
+            "RMSE is in log units. The application uses full-data fits. Test errors come "
+            "from training-only fits evaluated on internal held-out compounds. Some air "
+            "reference values share log Kaw with the two-parameter model."
+        )
+        st.write(preview["checks"])
+        st.caption(
+            "The original compound tables remain outside this software distribution. "
+            "The dataset manifest identifies the source tables and checksums."
+        )
+        st.download_button(
+            "Download plant cuticle model specifications",
+            json.dumps(models, ensure_ascii=False, indent=2),
+            file_name="plant_cuticle_models.json", mime="application/json",
+        )
     with audit_tab:
         display = audit.copy()
         display["Evidence result"] = display["audit_class"].map(STATUS_LABELS).fillna(display["audit_class"])

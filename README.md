@@ -1,7 +1,56 @@
 # ChemPartition Atlas
-**Live application:** [Open ChemPartition Atlas](https://chempartition-atlas.streamlit.app/)
 
-[![DOI](https://zenodo.org/badge/1326969283.svg)](https://doi.org/10.5281/zenodo.21843526)
+[Open ChemPartition Atlas](https://chempartition-atlas.streamlit.app/) · **Version 1.1.0**
+
+The application includes 28 published equations and four new plant cuticle
+equations from a manuscript in preparation. The plant cuticle models are
+labeled as research previews.
+
+The [v1.0.0 archive](https://doi.org/10.5281/zenodo.21843527)
+preserves the original 28 models. The [all-versions DOI](https://doi.org/10.5281/zenodo.21843526)
+identifies the continuing project.
+
+## Plant cuticle models
+
+Choose **Single chemical**, select an input route, then choose **Plant
+cuticle** and the water or air endpoint. For a two-parameter calculation
+without a configured EPA connection, choose **Enter values manually**.
+The initial log values and Abraham descriptors illustrate naphthalene.
+For a comparison, open **Batch screening → Naphthalene example** and run
+the calculation. The separate CSV output columns retain full precision.
+
+| Input route | Required fields | Output | Naphthalene |
+| --- | --- | --- | ---: |
+| Two-parameter LFER | `log_kow`, `log_kaw` | `log_Kcw_PM` | 2.8655 |
+| Two-parameter LFER | `log_kow`, `log_kaw` | `log_Kca_PM` | 4.9864 |
+| Abraham pp-LFER | `E`, `S`, `B`, `V` | `log_Kcw_ASM` | 3.2496 |
+| Abraham pp-LFER | `E`, `S`, `A`, `B`, `L` | `log_Kca_ASM` | 5.2448 |
+
+Each output is a separately fitted base-10 logarithm of the equilibrium
+cuticle-to-water or cuticle-to-air concentration ratio on the study scale.
+Use these screening estimates for neutral organic compounds. The reference
+data include heterogeneous plant materials, measurement bases and some
+derived air values. The equations cannot predict uptake rates or distinguish
+plant species. The two routes can disagree and the independently fitted
+ratios need not satisfy exact thermodynamic closure.
+
+For your own file, upload the table in **Batch screening** and select
+**Plant cuticle** or **All models** under **Model scope**. The default
+batch selection retains the published models. Use explicit base-10
+`log_kow` and `log_kaw` columns. A Henry volatility constant requires a
+unit and temperature conversion. The single calculator provides this option.
+The CSV retains the input columns, model source, release version and a range
+check for each cuticle result. Missing or nonfinite inputs leave the
+affected result blank. Values outside observed individual predictor ranges
+are flagged and retained. These marginal checks cannot establish whether a
+new chemical falls within the multivariate applicability domain.
+
+**Model library** reports fitted statistics and describes the training-only
+comparison on an internal test subset. **Evidence & datasets → Plant
+cuticle** provides the full-precision equations and the evidence summary.
+The example inputs are in `sample_data/plant_cuticle_example.csv`.
+
+## Background
 
 ChemPartition Atlas is a Streamlit research application for
 estimating selected properties of neutral organic chemicals from either:
@@ -30,6 +79,14 @@ py -3.11 -m venv .venv
 ```
 
 ## EPA CompTox connection
+
+For cuticle estimates, open **Single chemical → Two-parameter LFER → Plant cuticle**.
+Select the water or air endpoint and **Retrieve from EPA CompTox**. Enter a
+chemical identifier and check the returned identity, input values, temperature
+and sources before calculating. Batch screening can retrieve missing inputs
+for up to 50 rows per request. The Abraham route requires separate descriptors.
+The worked example uses fixed study inputs. Current database values may differ.
+
 
 The single-chemical calculator can retrieve an exact chemical match by name,
 CAS RN, DTXSID, DTXCID, or InChIKey. The batch workspace can fill missing
@@ -141,6 +198,11 @@ Run the scientific and interface regression tests with:
 ```powershell
 py -3.11 -m unittest discover -s tests -v
 ```
+
+With the original cuticle project available locally, the optional
+`tests/verify_cuticle_archive.py` script accepts the project root as its
+only argument and compares all 490 single and batch estimates with the
+archived calculations. The unit tests run without access to that project.
 
 ## Citation and licence
 

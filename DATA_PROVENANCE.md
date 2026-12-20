@@ -53,3 +53,29 @@ recorded in partition_workbench/tissue_distribution.py. Because the protein
 supporting information does not tabulate all three vectors as a standalone
 table, their status and the cross-check against the published panel are
 reported in evidence/protein_figure4_validation.md.
+
+## Plant cuticle research preview (1.1.0)
+
+The four unpublished equations come from *From molecules to mixtures:
+estimating plant cuticle–water and cuticle–air partitioning*, manuscript
+in preparation. They are tracked separately in the `research_preview`
+entry of `evidence/dataset_manifest.json`. The audit CSV continues to
+describe the original published equations.
+
+The two-parameter equations use the full-data "All eligible" water and
+air rows of `PM_logKow_comparison/outputs/equations.csv` with
+`a_both`, `b_Kow_both` and `b_Kaw_both`. The reference inputs are in
+`PM_logKow_comparison/inputs/matched_compounds.csv`. The Abraham equations
+use the submitted baseline S00 rows of `pass2_analysis/coefficients.csv`,
+selecting "ASM manuscript selected" for water and "ASM full" for air.
+The checks against T20 use its four-decimal coefficient precision.
+
+Individual ranges use T03 for descriptors and the corresponding unrounded
+matched inputs for partition coefficients. T19 provides the full-data fit
+statistics. The T22 internal test errors come from training-only fits.
+The model choices preceded those splits. Some air reference values were
+derived from water partitioning and log Kaw, which limits independence.
+All 490 single and batch results agree with the archived T26 predictions
+at four decimal places. This comparison checks the numerical implementation.
+The software includes one worked example and summary metadata. The
+full compound records remain in the study project.

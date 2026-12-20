@@ -1,3 +1,16 @@
+# ChemPartition Atlas 1.1.0
+
+The plant cuticle equations are research previews from a manuscript in preparation.
+
+- The evidence manifest uses the line endings of the archived CSVs. The data are unchanged.
+- Four fixed-coefficient plant cuticle models with distinct outputs for water and air.
+- Manual and batch calculations, optional EPA inputs, and a naphthalene example.
+- Per-model checks for missing or extrapolated inputs and provenance in CSV exports.
+- Separate manuscript evidence with fit and internal test statistics. The original
+  28 published model definitions and tissue composition calculations are retained.
+- Henry unit selection now appears before the manual form so that conversion inputs
+  are visible before calculation.
+
 # ChemPartition Atlas 1.0.0
 
 Released 7 August 2026.

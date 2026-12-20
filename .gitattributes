@@ -1,0 +1,2 @@
+# Preserve the repository bytes used in the dataset integrity manifest.
+evidence/datasets/*.csv text eol=lf

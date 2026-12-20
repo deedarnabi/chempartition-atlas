@@ -50,6 +50,15 @@ ALIASES = {
 }
 
 
+def ambiguous_partition_headers(columns) -> bool:
+    """Keep ambiguous legacy imports out of the explicit-log cuticle models."""
+    ambiguous = {
+        "octanolwaterpartitioncoefficient", "airwaterpartitioncoefficient",
+        "dimensionlesshenryconstant",
+    }
+    return any(_normalise_header(column) in ambiguous for column in columns)
+
+
 def canonicalise_columns(data: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
     """Rename recognized input columns without overwriting duplicates."""
 

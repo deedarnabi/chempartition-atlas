@@ -1,5 +1,5 @@
 {
-  "release": "1.0.0",
+  "release": "1.1.0",
   "scope": "Neutral organic chemicals; model-specific applicability limits apply.",
   "references": [
     {
@@ -25,7 +25,8 @@
       "short": "Endo et al. (2013)",
       "citation": "Endo, S.; Brown, T. N.; Goss, K.-U. General Model for Estimating Partition Coefficients to Organisms and Their Tissues Using the Biological Compositions and Polyparameter Linear Free Energy Relationships. Environmental Science & Technology 2013, 47 (12), 6630-6639. https://doi.org/10.1021/es401772m",
       "doi": "https://doi.org/10.1021/es401772m"
-    },    {
+    },
+    {
       "id": "aakash_2023_blood",
       "short": "Aakash et al. (2023)",
       "citation": "Aakash, A.; Kulsoom, R.; Khan, S.; Siddiqui, M. S.; Nabi, D. Novel Models for Accurate Estimation of Air-Blood Partitioning: Applications to Individual Compounds and Complex Mixtures of Neutral Organic Compounds. Journal of Chemical Information and Modeling 2023, 63 (22), 7056-7066. https://doi.org/10.1021/acs.jcim.3c01288",
@@ -42,6 +43,12 @@
       "short": "Khawar and Nabi (2021)",
       "citation": "Khawar, M. I.; Nabi, D. Relook on the Linear Free Energy Relationships Describing the Partitioning Behavior of Diverse Chemicals for Polyethylene-Water Passive Samplers. ACS Omega 2021, 6, 5221-5232. https://doi.org/10.1021/acsomega.0c05179",
       "doi": "https://doi.org/10.1021/acsomega.0c05179"
+    },
+    {
+      "id": "cuticle_manuscript",
+      "short": "Plant cuticle study (unpublished)",
+      "citation": "From molecules to mixtures: estimating plant cuticle–water and cuticle–air partitioning. Manuscript in preparation.",
+      "status": "research_preview"
     }
   ],
   "models": [
@@ -845,6 +852,204 @@
       "source_id": "aakash_nabi_2023_sensory",
       "model_location": "Table 1, SABL model",
       "applicability": "Neutral organic chemicals; experimental Abraham descriptors are preferred."
+    },
+    {
+      "id": "tp_cuticle_water",
+      "category": "Plant cuticle",
+      "name": "Plant cuticle–water (Kcw)",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(Kcw)",
+      "result_column": "log_Kcw_PM",
+      "output_type": "log_partition",
+      "units": "log10 on the study reference scale",
+      "direction": "cuticle / water",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -0.253302623495079,
+      "coefficients": {
+        "log_kow": 0.874846880768447,
+        "log_kaw": -0.133477034790053
+      },
+      "n": 151,
+      "r2": 0.8386,
+      "rmse": 0.8484,
+      "held_out": {
+        "training_n": 121,
+        "test_n": 30,
+        "rmse": 0.873
+      },
+      "input_bounds": {
+        "log_kow": [
+          -7.36,
+          8.91
+        ],
+        "log_kaw": [
+          -27.7674273849919,
+          1.92081875395238
+        ]
+      },
+      "source_id": "cuticle_manuscript",
+      "status": "research_preview",
+      "model_location": "Table T20, log10(Kcw), PM (log Kow + log Kaw). Full-data fit.",
+      "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates. Supply log10 of the dimensionless air-to-water ratio."
+    },
+    {
+      "id": "tp_cuticle_air",
+      "category": "Plant cuticle",
+      "name": "Plant cuticle–air (Kca)",
+      "family": "Two-parameter LFER",
+      "response_label": "log10(Kca)",
+      "result_column": "log_Kca_PM",
+      "output_type": "log_partition",
+      "units": "log10 on the study reference scale",
+      "direction": "cuticle / air",
+      "required_inputs": [
+        "log_kow",
+        "log_kaw"
+      ],
+      "intercept": -0.42043694109997,
+      "coefficients": {
+        "log_kow": 1.11601451023599,
+        "log_kaw": -0.992652674960643
+      },
+      "n": 94,
+      "r2": 0.9479,
+      "rmse": 0.7294,
+      "held_out": {
+        "training_n": 74,
+        "test_n": 20,
+        "rmse": 0.8763
+      },
+      "input_bounds": {
+        "log_kow": [
+          -0.77,
+          7.6
+        ],
+        "log_kaw": [
+          -9.97027811838031,
+          1.92081875395238
+        ]
+      },
+      "source_id": "cuticle_manuscript",
+      "status": "research_preview",
+      "model_location": "Table T20, log10(Kca), PM (log Kow + log Kaw). Full-data fit.",
+      "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates. Some air reference values were derived using log Kaw. Supply log10 of the dimensionless air-to-water ratio."
+    },
+    {
+      "id": "ab_cuticle_water",
+      "category": "Plant cuticle",
+      "name": "Plant cuticle–water (Kcw)",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(Kcw)",
+      "result_column": "log_Kcw_ASM",
+      "output_type": "log_partition",
+      "units": "log10 on the study reference scale",
+      "direction": "cuticle / water",
+      "required_inputs": [
+        "E",
+        "S",
+        "B",
+        "V"
+      ],
+      "intercept": 0.037927452175631926,
+      "coefficients": {
+        "E": 1.2464804083788512,
+        "S": -0.5245814812492012,
+        "B": -2.2614591726045528,
+        "V": 2.281422977358263
+      },
+      "n": 151,
+      "r2": 0.9019,
+      "rmse": 0.6613,
+      "held_out": {
+        "training_n": 121,
+        "test_n": 30,
+        "rmse": 0.6769
+      },
+      "input_bounds": {
+        "E": [
+          -0.1,
+          4.07
+        ],
+        "S": [
+          0.0,
+          3.74
+        ],
+        "B": [
+          0.0,
+          4.96
+        ],
+        "V": [
+          0.3082,
+          3.4014
+        ]
+      },
+      "source_id": "cuticle_manuscript",
+      "status": "research_preview",
+      "model_location": "Table T20, log10(Kcw), ASM (ESBV). Full-data fit.",
+      "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates."
+    },
+    {
+      "id": "ab_cuticle_air",
+      "category": "Plant cuticle",
+      "name": "Plant cuticle–air (Kca)",
+      "family": "Abraham pp-LFER",
+      "response_label": "log10(Kca)",
+      "result_column": "log_Kca_ASM",
+      "output_type": "log_partition",
+      "units": "log10 on the study reference scale",
+      "direction": "cuticle / air",
+      "required_inputs": [
+        "E",
+        "S",
+        "A",
+        "B",
+        "L"
+      ],
+      "intercept": -0.39809388258605116,
+      "coefficients": {
+        "E": 0.4414932405501708,
+        "S": 1.0075833232577955,
+        "A": 3.2859784752650927,
+        "B": 0.9616185754527159,
+        "L": 0.7618631189535501
+      },
+      "n": 94,
+      "r2": 0.9947,
+      "rmse": 0.2327,
+      "held_out": {
+        "training_n": 74,
+        "test_n": 20,
+        "rmse": 0.2008
+      },
+      "input_bounds": {
+        "E": [
+          -0.1,
+          4.07
+        ],
+        "S": [
+          0.0,
+          2.0
+        ],
+        "A": [
+          0.0,
+          0.82
+        ],
+        "B": [
+          0.0,
+          1.46
+        ],
+        "L": [
+          0.97,
+          13.264
+        ]
+      },
+      "source_id": "cuticle_manuscript",
+      "status": "research_preview",
+      "model_location": "Table T20, log10(Kca), ASM (ESABL). Full-data fit.",
+      "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates. Some air reference values were derived using log Kaw."
     }
   ],
   "evidence_audit": {
@@ -854,4 +1059,3 @@
     "manifest": "evidence/dataset_manifest.json"
   }
 }
-

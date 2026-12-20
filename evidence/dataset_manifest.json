@@ -29,7 +29,7 @@
         "reported_prediction",
         "role"
       ],
-      "sha256": "b1d55711e65d32c67216d2888e052b9f4d12d3e07c3005f3e4a396b19d732d1f",
+      "sha256": "a4d67f2428e7c13886016a1901aa4b4023eb6934086fad9c04e2dc2c02de7910",
       "model_ids": [
         "tp_skin"
       ],
@@ -59,7 +59,7 @@
         "reported_prediction",
         "role"
       ],
-      "sha256": "fd52a146ebe26629eb6d093eba826f8de564694e876269ac38fe7b75eb8ec34c",
+      "sha256": "94f43c4772a1abcb2583d895853eb3bf0d3ac0276b7055d28cd873587e92ecf7",
       "model_ids": [
         "tp_skin"
       ],
@@ -90,7 +90,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "814ae6a38f10fd3e0d5e14c21f2944b0c499870d755df93fc44b595ca5d21563",
+      "sha256": "a3fee2c0ea84c296f19aef8db537f600596f5e09c548d6f7f38a37b2735525ee",
       "model_ids": [
         "tp_storage_lipid"
       ],
@@ -121,7 +121,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "1f4cb39e021a271b58a64adedc13cdd961f47ca77f3ae3ef09dc39cc0914882e",
+      "sha256": "5c154458b91ef54206ffcb333c03b581704457f68c65f0c4560f2d8f661f7c44",
       "model_ids": [
         "tp_storage_lipid"
       ],
@@ -152,7 +152,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "64868da13a3e36dbd3b2a4485062ff05ff54b8ccea200ef05bf04afebcc4ecd4",
+      "sha256": "914d08dc1d5ac67a4343ac66ec48d51f8de7a2ba8253c59b47331bd9f08f589e",
       "model_ids": [
         "tp_phospholipid"
       ],
@@ -183,7 +183,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "9703dc74c958e256a6226a309f16f9357f902fedb1de6347acc495978797b7b4",
+      "sha256": "a1bcbbb3e9be60c10f16d0791c16f01a09f2e2ec92510962172802eaa8e56e02",
       "model_ids": [
         "tp_phospholipid"
       ],
@@ -214,7 +214,7 @@
         "reported_residual",
         "role"
       ],
-      "sha256": "feb1216313f1395a6367b95d7f534e04a6250ccf7f913637f00b3b18ad9103f8",
+      "sha256": "941d3f119d666d942e44f6ce774fd4861d4eb04b242d9a0bb57dbda869f20700",
       "model_ids": [
         "tp_storage_lipid"
       ],
@@ -242,7 +242,7 @@
         "reported_residual",
         "role"
       ],
-      "sha256": "19c73957fb95408e110aa15983d70876a824189bc03026b995d637cada21d289",
+      "sha256": "9327ca0b70e3d552fb977b290e25bef0f6d3e89c42f1305798a1b5d3346e3a70",
       "model_ids": [
         "tp_phospholipid"
       ],
@@ -286,7 +286,7 @@
         "log_kaw_basis",
         "role"
       ],
-      "sha256": "9639d1b367f01b34c705391321e10757d85977032775e2356b5ff31e5cf9639e",
+      "sha256": "260cc61a04b1b1359ae07c1145ecafaadd8ff615760699a66927cd6c06e948c7",
       "model_ids": [
         "tp_air_blood"
       ],
@@ -336,7 +336,7 @@
         "log_kaw_basis",
         "role"
       ],
-      "sha256": "b4f2e95fd4d4af3865bd3808fb391bfbbef80b82355f2a466997c2e4fce00ef0",
+      "sha256": "3b0950e79971bec88f2fb2d0116125dee95ab6a37654f4c2182e54068945fca9",
       "model_ids": [],
       "role": "published_experimental_input_subset",
       "source_file": "SI_Blood_paper.xlsx",
@@ -379,7 +379,7 @@
         "reported_sabvl_prediction",
         "role"
       ],
-      "sha256": "9c54cfa75d02969d703cfc16f54cc3bd0c2d5bbce9d1165867a1082d26b63205",
+      "sha256": "cbb8d7bba3c71dfacfee252cf61020d6dac529a2304a3f2010e7a39af221244c",
       "model_ids": [
         "ab_air_blood_esabl",
         "ab_air_blood_sabvl"
@@ -424,7 +424,7 @@
         "partition_input_basis",
         "role"
       ],
-      "sha256": "0b144c19702c3be410ef4079a14ba60a729dc85d166f78f88b2bd5ce23686426",
+      "sha256": "48af6a2b060ee111f1d3a961b18e1b69664738ffad54eac46fac3ccc1a306d18",
       "model_ids": [
         "tp_skin"
       ],
@@ -462,7 +462,7 @@
         "L",
         "role"
       ],
-      "sha256": "181948eaf304fadf34c51aaf9f6f1c77a7fa0d5a5e0d7cfc0693ff851b54fe19",
+      "sha256": "1edb45d3732a29c9b66a1e088fba842c654c3722fe80f89e7b87f059d6050e05",
       "model_ids": [
         "tp_storage_lipid"
       ],
@@ -500,7 +500,7 @@
         "L",
         "role"
       ],
-      "sha256": "2af11faf1fcf818a28f4cc8a1f3af3a94dd4577d85cc0b63b02604a460b7bdfc",
+      "sha256": "cdd90ce77b44d983f8fb71bb8a6991c2f3f352a3e539a5db2c45370809cec474",
       "model_ids": [
         "tp_phospholipid"
       ],
@@ -533,7 +533,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "138a0a3b7701506270ee2dbe97a8ff5e00e02552b3c67939959b7193af85d303",
+      "sha256": "067b8720bdcbc5ffa884bedb7612c0b9a96ebf742ecafb4dfde3a0ce9051898d",
       "model_ids": [
         "tp_structural_protein"
       ],
@@ -564,7 +564,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "c07a1fc2e5a59899aa987afcd9e4fb49b198d5ba251a80fe669e9e755555a4cb",
+      "sha256": "c6160bf7543501afa274e0a8a7fd9aa2a08edc29ef8327c887d8e157300bd34f",
       "model_ids": [
         "tp_structural_protein"
       ],
@@ -595,7 +595,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "f7480de16d6076fb6ecfc3cfd41e06f6e49a47f01ae447f8796f064b4d319398",
+      "sha256": "85adfff79ee1908339baf0feee5e8eda883ba204ac6a6a5fb03820bd383b6e32",
       "model_ids": [
         "tp_structural_protein"
       ],
@@ -626,7 +626,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "594d6324d5481d7490a00b2cae3c5d42c53ade330da7e51d6da4113fd057de0c",
+      "sha256": "4e7f9c48f8e08ed0d54b1aef62ff23fa21da999cfade0166855213d42ec8187d",
       "model_ids": [
         "tp_bsa"
       ],
@@ -657,7 +657,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "7a3b9243f8b1838fcebaa088af2588c350b369fae491e31ae1fe20d80f8b85a0",
+      "sha256": "badc31dbb9142ec0242a78e4847f3e52118f352c2549a5a65d11e6b498c359f7",
       "model_ids": [
         "tp_bsa"
       ],
@@ -688,7 +688,7 @@
         "log_kaw",
         "role"
       ],
-      "sha256": "401caa0d4f14d4d61930b3f55a288a827cc51a198d2a18dae4fdb3083717d762",
+      "sha256": "4fda89d7536aa0099ed46a77a698b1f5cce868b236eff9b422bac09f26eca423",
       "model_ids": [
         "tp_bsa"
       ],
@@ -1103,5 +1103,35 @@
       "license": "CC BY-NC-ND",
       "row_data_redistributed": false
     }
-  ]
+  ],
+  "research_preview": {
+    "source": "From molecules to mixtures: estimating plant cuticle–water and cuticle–air partitioning. Manuscript in preparation.",
+    "models": [
+      "tp_cuticle_water",
+      "tp_cuticle_air",
+      "ab_cuticle_water",
+      "ab_cuticle_air"
+    ],
+    "model_registry_version": "1.1.0",
+    "checks": "Full-precision predictions compared with the archived rounded predictions for 151 water records and 94 air records per model family. This checks implementation only.",
+    "source_tables": {
+      "T03": "Marginal predictor ranges in the extended data",
+      "T19": "Full-data model fit",
+      "T20": "Rounded coefficients",
+      "T22": "Internal held-out tests using training-only fits",
+      "T26": "Archived full-data predictions"
+    },
+    "sha256": {
+      "T03_data_summary.csv": "182e516c6e400247f6296a39c7f4868fcd1867009efe28a5febd90fd633b6985",
+      "T19_final_model_statistics.csv": "e49f95bec656fa04c92fc94764357f3a758a6e1936d1bfa4b49c815861be86e4",
+      "T20_final_model_coefficients.csv": "54669ff6c95ab8485e21b12fdb7c9ebc4c8463c6299f0fea4bfe029b8595a7cf",
+      "T22_external_validation.csv": "05814a4a07fa9d17185f65de79f14688c709e2a3da530079fe7da6d36405ddf7",
+      "T26_predictions_all_chemicals.csv": "be0024553ffa609571b8317968007eec063042c583a74111b4a7664202b962a4",
+      "equations.csv": "efc309dd9d933f0e7f62a87e6191f3ba46758cb03090f5d7493081eff29076fa",
+      "coefficients.csv": "bc141be0fee1ece20606d2b91ed5f2765e21aa1ed63a753b68f393e1f99add47",
+      "matched_compounds.csv": "614ef5b4cc091f66befb382df9dace605968ec92000661a0cc1c9c6c2bd60112"
+    },
+    "row_data_redistributed": false,
+    "download_enabled": false
+  }
 }
