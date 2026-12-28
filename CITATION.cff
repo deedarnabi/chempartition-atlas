@@ -7,7 +7,7 @@ type: software
 authors:
   - family-names: Nabi
     given-names: Deedar
-    orcid: "https://orcid.org/0000-0002-4651-6235"
+    orcid: "https://orcid.org/0000-0002-0188-0404"
 version: 1.1.1
 repository-code: "https://github.com/deedarnabi/chempartition-atlas"
 url: "https://chempartition-atlas.streamlit.app/"
