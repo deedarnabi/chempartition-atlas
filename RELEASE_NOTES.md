@@ -1,3 +1,12 @@
+# ChemPartition Atlas 1.1.1
+
+- Both plant cuticle–air models use the study calibration based on 94
+  references, including 50 directly measured matrix–air values.
+- The naphthalene example gives 4.9928 for the two-parameter model and
+  5.2512 for the Abraham model on the log10 scale.
+- The cuticle–water results, 28 published equations and EPA CompTox
+  input workflow are unchanged at the reported precision.
+
 # ChemPartition Atlas 1.1.0
 
 The plant cuticle equations are research previews from a manuscript in preparation.

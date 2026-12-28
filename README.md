@@ -1,8 +1,8 @@
 # ChemPartition Atlas
 
-[Open ChemPartition Atlas](https://chempartition-atlas.streamlit.app/) · **Version 1.1.0**
+[Open ChemPartition Atlas](https://chempartition-atlas.streamlit.app/) · **Version 1.1.1**
 
-The application includes 28 published equations and four new plant cuticle
+The application includes 28 published equations and four plant cuticle
 equations from a manuscript in preparation. The plant cuticle models are
 labeled as research previews.
 
@@ -11,6 +11,13 @@ preserves the original 28 models. The [all-versions DOI](https://doi.org/10.5281
 identifies the continuing project.
 
 ## Plant cuticle models
+
+Version 1.1.1 updates both air equations using 94 reference values, including
+50 direct measurements in dewaxed tomato fruit cuticular matrix at 25 °C.
+The water predictions agree with the prior values to four decimal places.
+The EPA CompTox input workflow is unchanged.
+The [1.1.0 release](https://doi.org/10.5281/zenodo.25463055)
+preserves the earlier coefficients.
 
 Choose **Single chemical**, select an input route, then choose **Plant
 cuticle** and the water or air endpoint. For a two-parameter calculation
@@ -22,9 +29,9 @@ the calculation. The separate CSV output columns retain full precision.
 | Input route | Required fields | Output | Naphthalene |
 | --- | --- | --- | ---: |
 | Two-parameter LFER | `log_kow`, `log_kaw` | `log_Kcw_PM` | 2.8655 |
-| Two-parameter LFER | `log_kow`, `log_kaw` | `log_Kca_PM` | 4.9864 |
+| Two-parameter LFER | `log_kow`, `log_kaw` | `log_Kca_PM` | 4.9928 |
 | Abraham pp-LFER | `E`, `S`, `B`, `V` | `log_Kcw_ASM` | 3.2496 |
-| Abraham pp-LFER | `E`, `S`, `A`, `B`, `L` | `log_Kca_ASM` | 5.2448 |
+| Abraham pp-LFER | `E`, `S`, `A`, `B`, `L` | `log_Kca_ASM` | 5.2512 |
 
 Each output is a separately fitted base-10 logarithm of the equilibrium
 cuticle-to-water or cuticle-to-air concentration ratio on the study scale.
@@ -199,10 +206,14 @@ Run the scientific and interface regression tests with:
 py -3.11 -m unittest discover -s tests -v
 ```
 
-With the original cuticle project available locally, the optional
-`tests/verify_cuticle_archive.py` script accepts the project root as its
-only argument and compares all 490 single and batch estimates with the
-archived calculations. The unit tests run without access to that project.
+To compare all 490 estimates with the corresponding study calculations,
+pass the extracted study archive directory to the optional verification script.
+
+```sh
+python tests/verify_cuticle_archive.py /path/to/Cuticle_partitioning_data_and_code
+```
+
+The built-in tests run offline without the study archive.
 
 ## Citation and licence
 

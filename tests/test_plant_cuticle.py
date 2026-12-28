@@ -27,8 +27,8 @@ from partition_workbench.models import (
 MODELS = {m["id"]: m for m in load_registry()["models"] if is_cuticle(m)}
 SAMPLE = pd.read_csv(ROOT / "sample_data/plant_cuticle_example.csv")
 EXPECTED = {
-    "log_Kcw_PM": 2.865509466473312, "log_Kca_PM": 4.986408978210618,
-    "log_Kcw_ASM": 3.249560901757775, "log_Kca_ASM": 5.244782989158164,
+    "log_Kcw_PM": 2.865509466473312, "log_Kca_PM": 4.992795649455022,
+    "log_Kcw_ASM": 3.2495609017577736, "log_Kca_ASM": 5.251215959953551,
 }
 
 
@@ -36,6 +36,9 @@ class PlantCuticleTests(unittest.TestCase):
     def test_preview_metadata_separate_from_published(self):
         manifest = json.loads((ROOT / "evidence/dataset_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(len(MODELS), 4)
+        self.assertEqual(manifest["research_preview"]["model_registry_version"], load_registry()["release"])
+        self.assertEqual(MODELS["tp_cuticle_air"]["held_out"]["rmse"], 0.8825)
+        self.assertEqual(MODELS["ab_cuticle_air"]["held_out"]["rmse"], 0.2051)
         self.assertEqual(set(MODELS), set(manifest["research_preview"]["models"]))
         self.assertFalse(manifest["research_preview"]["row_data_redistributed"])
         self.assertEqual({m["result_column"] for m in MODELS.values()}, set(EXPECTED))

@@ -1,59 +1,50 @@
-"""Reproduce the local study estimates without exposing compound data in the app.
-
-Run from the app root with the local Cuticle_Project directory as the sole argument.
-This optional check does not train models or modify the original inputs.
-"""
+"""Check all study predictions against the extracted plant cuticle study archive."""
 
 from pathlib import Path
 import sys
 
 import numpy as np
 import pandas as pd
-from openpyxl import load_workbook
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from partition_workbench.cuticle import add_cuticle_metadata, is_cuticle
 from partition_workbench.models import evaluate_model, evaluate_table, load_registry
 
 
-def verify(project: Path) -> None:
-    analysis = project / "review_work/data_audit/Kcw_Kca_statistics"
-    archive = pd.read_csv(analysis / "outputs/tables/T26_predictions_all_chemicals.csv")
-    pm = pd.read_csv(
-        project / "Version_2/Project_checked/PM_logKow_comparison/inputs/matched_compounds.csv",
-        float_precision="round_trip",
-    )
-    book = load_workbook(analysis / "data/Kcw_Kca_data_final.xlsx", read_only=True, data_only=True)
-    try:
-        records = book["data"].values
-        labels = next(records)
-        source = pd.DataFrame(records, columns=labels).set_index("CAS", verify_integrity=True)
-    finally:
-        book.close()
-    preview = [m for m in load_registry()["models"] if is_cuticle(m)]
-    assert len(preview) == 4
+def verify(archive: Path) -> None:
+    def read(name):
+        return pd.read_csv(archive / name, float_precision="round_trip", dtype={"CAS": str})
+
+    ref = read("06_figures_and_examples/study_equations/equation_checks.csv")
+    inputs = read("01_reference_data/model_input.csv").set_index("CAS")
+    assert inputs.index.is_unique
+    pm = read("02_identified_models/05_predictor_comparisons/matched_compounds.csv")
+    models = [m for m in load_registry()["models"] if is_cuticle(m)]
+    assert len(models) == 4
     for target, n, phase in [("Kcw", 151, "water"), ("Kca", 94, "air")]:
-        expected = archive[archive.Response == "log " + target].set_index("CAS", verify_integrity=True)
-        pair = pm[pm.response == "log" + target].set_index("CAS", verify_integrity=True)
-        assert len(expected) == len(pair) == n and set(expected.index) == set(pair.index)
-        table = source.loc[expected.index, list("ESABVL")].copy()
-        table["log_kow"] = pair.logKow
-        table["log_kaw"] = pair.logKaw
-        models = [m for m in preview if m["direction"] == "cuticle / " + phase]
-        assert len(models) == 2
-        batch = add_cuticle_metadata(evaluate_table(table, models), models)
-        for model in models:
+        pair = pm[pm.response == "log" + target].set_index("CAS")
+        assert pair.index.is_unique and len(pair) == n
+        data = inputs.loc[pair.index, list("ESABVL")].copy()
+        data["log_kow"] = pair.logKow
+        data["log_kaw"] = pair.logKaw
+        selected = [m for m in models if m["direction"] == "cuticle / " + phase]
+        assert len(selected) == 2
+        batch = add_cuticle_metadata(evaluate_table(data, selected), selected)
+        for model in selected:
             column = model["result_column"]
-            method = column.split("_")[-1]
-            single = table.apply(lambda row: evaluate_model(model, row)["estimate"], axis=1)
+            expected = ref[ref.equation == column].set_index("CAS")
+            assert expected.index.is_unique
+            assert len(expected) == n and set(expected.index) == set(data.index)
+            expected = expected.loc[data.index]
+            single = data.apply(lambda row: evaluate_model(model, row)["estimate"], axis=1)
             np.testing.assert_array_equal(single.to_numpy(), batch[column].to_numpy())
-            np.testing.assert_array_equal(np.round(single, 4), expected[method + "_predicted"])
-            error = (single - expected[method + "_predicted"]).abs()
-            assert np.isfinite(error).all() and error.max() < 0.00005
-            statuses = sorted(batch[column + "_range_flag"].unique())
-            print(f"{column}: {n} matched, max difference {error.max():.10g}, {statuses}")
-            assert statuses == ["Within individual input ranges"]
+            np.testing.assert_allclose(single, expected.estimate, rtol=0, atol=1e-12)
+            np.testing.assert_array_equal(single.round(4), expected.reference)
+            assert set(batch[column + "_range_flag"]) == {"Within individual input ranges"}
+            print(f"{column}  n={n}  max absolute difference={(single - expected.estimate).abs().max():.3g}")
 
 
 if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("Supply the extracted study archive as the only argument.")
     verify(Path(sys.argv[1]).resolve())

@@ -54,28 +54,23 @@ supporting information does not tabulate all three vectors as a standalone
 table, their status and the cross-check against the published panel are
 reported in evidence/protein_figure4_validation.md.
 
-## Plant cuticle research preview (1.1.0)
+## Plant cuticle research preview (1.1.1)
 
-The four unpublished equations come from *From molecules to mixtures:
-estimating plant cuticle–water and cuticle–air partitioning*, manuscript
-in preparation. They are tracked separately in the `research_preview`
-entry of `evidence/dataset_manifest.json`. The audit CSV continues to
-describe the original published equations.
+The cuticle models estimate equilibrium partitioning from molecular
+properties or Abraham descriptors. The models use 151 cuticle–water and
+94 cuticle–air references. The air data include 50 directly measured
+partition coefficients for dewaxed tomato fruit cuticle at 25 °C.
+The corresponding primary tables are [Welke et al., Table 1](https://doi.org/10.1021/es970763v)
+and [Merk and Riederer, Table 2](https://doi.org/10.1093/jxb/48.5.1095).
+Other air values may share inputs with the predictive models.
 
-The two-parameter equations use the full-data "All eligible" water and
-air rows of `PM_logKow_comparison/outputs/equations.csv` with
-`a_both`, `b_Kow_both` and `b_Kaw_both`. The reference inputs are in
-`PM_logKow_comparison/inputs/matched_compounds.csv`. The Abraham equations
-use the submitted baseline S00 rows of `pass2_analysis/coefficients.csv`,
-selecting "ASM manuscript selected" for water and "ASM full" for air.
-The checks against T20 use its four-decimal coefficient precision.
+The study archive provides unrounded coefficients in T20, fitted statistics
+in T19 and internal test results in T22. T03 and the matched predictor
+table document the individual input ranges. Module 06 supplies the full
+equations and corresponding example outputs. The data manifest records
+the file checksums. The application includes a worked example and summary
+statistics. It does not redistribute the full compound records.
 
-Individual ranges use T03 for descriptors and the corresponding unrounded
-matched inputs for partition coefficients. T19 provides the full-data fit
-statistics. The T22 internal test errors come from training-only fits.
-The model choices preceded those splits. Some air reference values were
-derived from water partitioning and log Kaw, which limits independence.
-All 490 single and batch results agree with the archived T26 predictions
-at four decimal places. This comparison checks the numerical implementation.
-The software includes one worked example and summary metadata. The
-full compound records remain in the study project.
+The verification script checks the 490 molecular estimates in single and
+batch calculations against the study results. Agreement establishes
+numerical reproducibility. Predictive performance requires separate tests.

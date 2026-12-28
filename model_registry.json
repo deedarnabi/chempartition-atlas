@@ -1,5 +1,5 @@
 {
-  "release": "1.1.0",
+  "release": "1.1.1",
   "scope": "Neutral organic chemicals; model-specific applicability limits apply.",
   "references": [
     {
@@ -47,7 +47,7 @@
     {
       "id": "cuticle_manuscript",
       "short": "Plant cuticle study (unpublished)",
-      "citation": "From molecules to mixtures: estimating plant cuticle–water and cuticle–air partitioning. Manuscript in preparation.",
+      "citation": "Plant cuticle partitioning, study calibration. Unpublished research preview.",
       "status": "research_preview"
     }
   ],
@@ -892,7 +892,7 @@
       },
       "source_id": "cuticle_manuscript",
       "status": "research_preview",
-      "model_location": "Table T20, log10(Kcw), PM (log Kow + log Kaw). Full-data fit.",
+      "model_location": "Study archive, T20 (unrounded), log10(Kcw), PM (log Kow + log Kaw). Full-data fit.",
       "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates. Supply log10 of the dimensionless air-to-water ratio."
     },
     {
@@ -909,18 +909,18 @@
         "log_kow",
         "log_kaw"
       ],
-      "intercept": -0.42043694109997,
+      "intercept": -0.404120501239568,
       "coefficients": {
-        "log_kow": 1.11601451023599,
-        "log_kaw": -0.992652674960643
+        "log_kow": 1.11377726563959,
+        "log_kaw": -0.991186229653349
       },
       "n": 94,
-      "r2": 0.9479,
-      "rmse": 0.7294,
+      "r2": 0.9475,
+      "rmse": 0.7306,
       "held_out": {
         "training_n": 74,
         "test_n": 20,
-        "rmse": 0.8763
+        "rmse": 0.8825
       },
       "input_bounds": {
         "log_kow": [
@@ -934,7 +934,7 @@
       },
       "source_id": "cuticle_manuscript",
       "status": "research_preview",
-      "model_location": "Table T20, log10(Kca), PM (log Kow + log Kaw). Full-data fit.",
+      "model_location": "Study archive, T20 (unrounded), log10(Kca), PM (log Kow + log Kaw). Full-data fit.",
       "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates. Some air reference values were derived using log Kaw. Supply log10 of the dimensionless air-to-water ratio."
     },
     {
@@ -953,12 +953,12 @@
         "B",
         "V"
       ],
-      "intercept": 0.037927452175631926,
+      "intercept": 0.0379274521756313,
       "coefficients": {
-        "E": 1.2464804083788512,
-        "S": -0.5245814812492012,
-        "B": -2.2614591726045528,
-        "V": 2.281422977358263
+        "E": 1.24648040837885,
+        "S": -0.524581481249198,
+        "B": -2.26145917260455,
+        "V": 2.28142297735826
       },
       "n": 151,
       "r2": 0.9019,
@@ -988,7 +988,7 @@
       },
       "source_id": "cuticle_manuscript",
       "status": "research_preview",
-      "model_location": "Table T20, log10(Kcw), ASM (ESBV). Full-data fit.",
+      "model_location": "Study archive, T20 (unrounded), log10(Kcw), ASM (ESBV). Full-data fit.",
       "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates."
     },
     {
@@ -1008,21 +1008,21 @@
         "B",
         "L"
       ],
-      "intercept": -0.39809388258605116,
+      "intercept": -0.384621373572719,
       "coefficients": {
-        "E": 0.4414932405501708,
-        "S": 1.0075833232577955,
-        "A": 3.2859784752650927,
-        "B": 0.9616185754527159,
-        "L": 0.7618631189535501
+        "E": 0.436507378018721,
+        "S": 1.02287856010568,
+        "A": 3.27683926034708,
+        "B": 0.952400815396577,
+        "L": 0.759424338036164
       },
       "n": 94,
       "r2": 0.9947,
-      "rmse": 0.2327,
+      "rmse": 0.2329,
       "held_out": {
         "training_n": 74,
         "test_n": 20,
-        "rmse": 0.2008
+        "rmse": 0.2051
       },
       "input_bounds": {
         "E": [
@@ -1048,7 +1048,7 @@
       },
       "source_id": "cuticle_manuscript",
       "status": "research_preview",
-      "model_location": "Table T20, log10(Kca), ASM (ESABL). Full-data fit.",
+      "model_location": "Study archive, T20 (unrounded), log10(Kca), ASM (ESABL). Full-data fit.",
       "applicability": "Use for neutral organic compounds at equilibrium. The reference set combines plant materials and measurement bases. Estimates cannot resolve plant-specific differences or uptake rates. Some air reference values were derived using log Kaw."
     }
   ],

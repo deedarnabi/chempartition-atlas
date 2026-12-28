@@ -1105,31 +1105,31 @@
     }
   ],
   "research_preview": {
-    "source": "From molecules to mixtures: estimating plant cuticle–water and cuticle–air partitioning. Manuscript in preparation.",
+    "source": "Plant cuticle partitioning, study calibration. Unpublished research preview.",
     "models": [
       "tp_cuticle_water",
       "tp_cuticle_air",
       "ab_cuticle_water",
       "ab_cuticle_air"
     ],
-    "model_registry_version": "1.1.0",
+    "model_registry_version": "1.1.1",
     "checks": "Full-precision predictions compared with the archived rounded predictions for 151 water records and 94 air records per model family. This checks implementation only.",
     "source_tables": {
       "T03": "Marginal predictor ranges in the extended data",
       "T19": "Full-data model fit",
-      "T20": "Rounded coefficients",
+      "T20": "Unrounded molecular coefficients",
       "T22": "Internal held-out tests using training-only fits",
       "T26": "Archived full-data predictions"
     },
     "sha256": {
-      "T03_data_summary.csv": "182e516c6e400247f6296a39c7f4868fcd1867009efe28a5febd90fd633b6985",
-      "T19_final_model_statistics.csv": "e49f95bec656fa04c92fc94764357f3a758a6e1936d1bfa4b49c815861be86e4",
-      "T20_final_model_coefficients.csv": "54669ff6c95ab8485e21b12fdb7c9ebc4c8463c6299f0fea4bfe029b8595a7cf",
-      "T22_external_validation.csv": "05814a4a07fa9d17185f65de79f14688c709e2a3da530079fe7da6d36405ddf7",
-      "T26_predictions_all_chemicals.csv": "be0024553ffa609571b8317968007eec063042c583a74111b4a7664202b962a4",
-      "equations.csv": "efc309dd9d933f0e7f62a87e6191f3ba46758cb03090f5d7493081eff29076fa",
-      "coefficients.csv": "bc141be0fee1ece20606d2b91ed5f2765e21aa1ed63a753b68f393e1f99add47",
-      "matched_compounds.csv": "614ef5b4cc091f66befb382df9dace605968ec92000661a0cc1c9c6c2bd60112"
+      "T03_data_summary.csv": "c64382b657a6a2629c10aa530cff489304e9b2f9a3e4e7d5beffde83fdfc0e29",
+      "T19_final_model_statistics.csv": "51ddd0dae4b4cdec4524e4bb261c721184ca19e2b75fb4c8b32688c2d3419e77",
+      "T20_final_model_coefficients_unrounded.csv": "4f3e7ad8c6762ba7facf143e4e6b8598559b15380f9b146e2fa36356d72e1ef8",
+      "T22_internal_holdout.csv": "c54d0ee725af97ac643768021247cc012111c2d8478f2a64d02fc80f915931e2",
+      "T26_predictions_all_chemicals.csv": "fc8f3e6d3352b34f7cd7addb826abaf9a76ea2b5edc7ea4f50f08d8a58c35ee9",
+      "matched_compounds.csv": "bec5ca61875551db5198d4fe8d1cf20059827842049ba684f7543279613a96cd",
+      "study_models.json": "c37eeacd93895bd39c5a6acdb5eec6bde925845c771449d25fc8bbcbca02ba27",
+      "equation_checks.csv": "51a510fe87107163f8e91b91472491ffabcda4b0a6bb195074f509ce7791aa0a"
     },
     "row_data_redistributed": false,
     "download_enabled": false
